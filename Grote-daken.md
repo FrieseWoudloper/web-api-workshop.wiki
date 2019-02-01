@@ -101,7 +101,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 :arrow_forward: Verifieer dat voor het eerste dak in het geretourneerde JSON bestand geldt: `OBJECTID = 1001`.
 
-:arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat betekent dit?
+:arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat kun je hieruit afleiden?
 
 `exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste rij op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
 
