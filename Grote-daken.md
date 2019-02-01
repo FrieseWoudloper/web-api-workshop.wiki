@@ -72,7 +72,7 @@ Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee
 
 ## Paginering
 
-Voor paginering maken we slim gebruik van de parameters `orderByFields`, `resultOffset` en `recordCount`.   
+Voor paginering maken we gebruik van de parameters `orderByFields`, `resultOffset` en `recordCount`.   
 
 Met `orderByFields` sorteren we de rijen op `OBJECTID`. Dit is de standaardinstelling. We kunnen de parameter dus ook weglaten.    
 
@@ -103,7 +103,9 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 :arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat betekent dit?
 
-> `exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn. 
-> Als we `resultOffset` steeds met 1000 ophogen, vragen bij `resultoffset=19000` de laatste rij op.
-> Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het antwoord van de server.
+`exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn.     
+Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste rij op.    
+Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
+
+>Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken of `exceededTransferLimit=true` kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle rijen op te halen die voldoen aan de query.
 
