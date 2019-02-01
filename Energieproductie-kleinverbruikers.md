@@ -46,6 +46,7 @@ Het request wordt dan:
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&f=geojson
 
 :arrow_forward: Vraag alle gegevens van de energieproductie door kleinverbruikers op.    
+
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
 ## Energieproductie door kleinverbruikers per gemeente in JSON   
@@ -71,7 +72,7 @@ Request:
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&f=pjson  
 
 :arrow_forward: Vraag de energieproductie door kleinverbruikers per gemeente op. 
-> Valt je ook iets vreemds op in de cijfers in het resultaat dat je terugkrijgt?
+> Valt je ook iets raars op in de cijfers in het resultaat dat je terugkrijgt?
 
 ## Gemeentes met een negatieve energieproductie door kleinverbruikers
 
