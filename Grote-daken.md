@@ -15,3 +15,36 @@ Maar wat is het layer ID?
 
 Je hebt nu de request URL achterhaald. Nu de juiste query parameters nog!    
 
+:arrow_forward: Raadpleeg de ArcGIS REST API documentatie voor [meer informatie over de beschikbare query parameters](https://developers.arcgis.com/rest/services-reference/query-feature-service-layer-.htm#GUID-62EE7495-8688-4BD0-B433-89F7E4476673).
+
+## Attribuutgegevens in JSON 
+
+Laten we beginnen met een eenvoudig request. Vraag alle attribuutgegevens op in JSON formaat.
+
+Request parameters:    
+
+```
+    where:             1=1 	
+    outFields:         *
+    returnGeometry:    false
+    f:                 pjson	
+```
+
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outFields=*&f=pjson
+
+Tot zo ver niets nieuws onder de zon. Of toch wel?   
+ 
+:arrow_forward: Ga naar het einde van het JSON bestand dat de service retourneert. 
+
+Daar zie je staan:
+
+```
+    "exceededTransferLimit": true
+```
+
+Merk bovendien op dat voor het laatste dak in het JSON bestand geldt: `OBJECTID = 1000`.
+
+Er is een limiet aan het aantal rijen dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
+Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rijen zijn er dan wel in totaal?   
+
