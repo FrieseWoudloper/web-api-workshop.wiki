@@ -14,4 +14,4 @@ De services directory geeft een overzicht van alle beschikbare webservices
 
 Als je meer wilt weten over de services directory, lees dan [Using the Services Directory](https://developers.arcgis.com/rest/services-reference/using-the-services-directory.htm) of [Get started with the services directory](https://developers.arcgis.com/rest/services-reference/get-started-with-the-services-directory.htm)
 
-:arrow_right: Aan de slag met de  **[[Zonnewijzer]]**
+:arrow_right: Aan de slag met de gegevens uit de  **[[Zonnewijzer]]**
