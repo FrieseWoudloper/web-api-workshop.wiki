@@ -89,3 +89,27 @@ Request:
 [https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=opbrengst_kv_mwh<0&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&f=json](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=opbrengst_kv_mwh<0&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&f=json)
 
 :arrow_forward: Vraag de namen van de gemeenten op met een negatieve energieproductie.
+
+## Top 3 van gemeentes met de hoogste energieproductie door kleinverbruikers 
+
+Wat zijn eigenlijk de gemeentes met de hoogste energieproductie? We kunnen dit in twee stappen achterhalen:
+1. Sorteer de dataset aflopend op energieproductie door kleinverbruikers.
+1. Selecteer alleen de eerste drie rijen.
+
+Met de `orderByFields` parameter geven we aan op welk attribuut we willen sorteren. Dat kan oplopend (`ASC`) of aflopend (`DESC`).    
+
+Het aantal rijen dat de service retourneert, beperken we met de parameter `resultRecordCount`.    
+
+Request parameters:
+```
+    where:             1=1
+    outFields:	       gm_naam,opbrengst_kv_mwh
+    returnGeometry:    false
+    orderByFields:     opbrengst_kv_mwh DESC
+    resultRecordCount: 3
+    f:	               pjson
+```	
+Request:    
+[https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&orderByFields=opbrengst_kv_mwh DESC&resultRecordCount=3&f=json](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&orderByFields=opbrengst_kv_mwh+DESC&resultRecordCount=3&f=pjson)
+
+:arrow_forward: Bepaal de top 3 gemeentes met de hoogste energieproductie door kleinverbruikers.
