@@ -155,7 +155,7 @@ Request parameters:
     f                           geojson
 ```
 
-Request:
+Request:     
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometryType=esriGeometryPoint&geometry=4.313,52.080&inSR=4326&distance=1000&units=esriSRUnit_Meter&f=geojson
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
