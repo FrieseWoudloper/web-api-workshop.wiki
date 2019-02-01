@@ -4,11 +4,11 @@
 
 ## **Workshop**
 
-1. [[ArcGIS REST API]]
+1. ArcGIS REST API
     * [[Zonnewijzer service]]
     * [[Leaflet deel 3]]
 
-1. [[PDOK LocatieServer]]
+1. PDOK LocatieServer
     * [[dasfdsaf]]
     * [[adfasdf]]
     * [[adfasdf]]
