@@ -126,7 +126,7 @@ Request parameters:
 ```	
 
 Request:    
-https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"count", "onStatisticField":"OBJECTID", "outStatisticFieldName":"aantal_grote_daken"}]&groupByFieldsForStatistics=gemeentenaam&f=pjson
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"count", "onStatisticField":"OBJECTID","outStatisticFieldName":"aantal_grote_daken"}]&groupByFieldsForStatistics=gemeentenaam&f=pjson
 
 :arrow_forward: Bepaal het aantal grote daken per gemeente door bovenstaand request uit te voeren.
 
