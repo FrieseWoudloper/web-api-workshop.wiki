@@ -6,7 +6,7 @@
 
 1. [[ArcGIS REST API]]
     * [[Zonnewijzer]]
-    * [[Leaflet deel 3]]
+    * [[Energieproductie kleinverbruikers]]
 
 1. PDOK LocatieServer
     * [[dasfdsaf]]
