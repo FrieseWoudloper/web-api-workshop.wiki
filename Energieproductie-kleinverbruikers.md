@@ -1,8 +1,6 @@
 In deze oefening gaan we aan de slag met gegevens over de energieproductie door kleinverbruikers per gemeente. 
 
-We gaan de gegevens opvragen via de ArcGIS REST API. We moeten eerst uitzoeken wat de URL is voor onze requests.
-
-Hiervoor hebben we drie stukjes informatie nodig:
+We gaan de gegevens opvragen via de ArcGIS REST API. We moeten eerst uitzoeken wat de URL is voor onze requests. Hiervoor hebben we drie stukjes informatie nodig:
 1. de URL van de Zonnewijzer service,
 2. het identificatienummer (_ID_) van de layer,
 3. de _operation_ die we willen uitvoeren.
