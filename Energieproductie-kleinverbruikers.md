@@ -21,3 +21,29 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 Voor een geldig request, moeten we aan de URL ook nog request parameters toevoegen. 
 
 Hierna volgt een aantal voorbeelden van requests. Je kunt de requests in de browser, maar ook in Postman uitvoeren.
+
+## Dataset met alle attributen en geometrie in GeoJSON 
+
+In ons eerste request vragen we de hele dataset op, alle rijen en alle attributen. De geometrie willen we in GeoJSON. GeoJSON is een handig, omdat veel software er standaard ondersteuning voor biedt. Dat scheelt een hoop gedoe met ingewikkelde conversies.
+
+Voor deze bevraging breidt je de request URL uit met drie parameters: `where`, `outFields`, en `f`.
+
+Met de `where` parameter kun je rijen filteren. De parameter is verplicht. Als je alle rijen wilt, geef je de waarde `1=1` op. 
+
+Attributen selecteer je met de `outFields` parameter. Met een wildcard (`*`) krijg je alle attributen.
+
+De `f` parameter gebruik je voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.   
+
+Request parameters:    
+
+```
+    where:                 1=1	
+    outFields:             *
+    f:                     geojson	
+```
+	
+Het request wordt dan:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&f=geojson
+
+:arrow_forward: Vraag alle gegevens van de energieproductie door kleinverbruikers op.    
+:arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.    
