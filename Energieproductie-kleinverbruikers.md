@@ -113,3 +113,25 @@ Request:
 [https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&orderByFields=opbrengst_kv_mwh DESC&resultRecordCount=3&f=json](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&orderByFields=opbrengst_kv_mwh+DESC&resultRecordCount=3&f=pjson)
 
 :arrow_forward: Bepaal de top 3 gemeentes met de hoogste energieproductie door kleinverbruikers.
+
+## Totale energieproductie door kleinverbruikers in Zuid-Holland
+
+Wat is nu eigenlijk de totale energieproductie door kleinverbruikers in Zuid-Holland? Ook deze vraag kunnen we beantwoorden met één enkel request. Hierbij maken we gebruik van de parameter `outStatistics`.
+
+Met de parameter `outStatistics` kun je statistieken opvragen. Per statistiek geven we aan:
+* het type statistiek (bijvoorbeeld `max`, `count` of `sum`), 
+* het attribuut waarvoor de statistiek berekend moet worden en 
+* het attribuut waarin het resultaat van de berekening opgeslagen wordt.
+
+Request parameters:    
+```
+    where:              1=1
+    outStatistics:      [{"statisticType":"sum",       
+                         "onStatisticField":"opbrengst_kv_mwh",      
+                         "outStatisticFieldName":"tot_opbrengst_kv_mwh"}]
+    f:                  pjson
+```	
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outStatistics=[{"statisticType":"sum","onStatisticField":"opbrengst_kv_mwh","outStatisticFieldName":"tot_opbrengst_kv_mwh"}]&f=pjson
+
+:arrow_forward: Vraag de totale energieproductie door kleinverbruikers in Zuid-Holland op.
