@@ -196,3 +196,5 @@ Request:
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometry={"rings": [[[4.342777729,52.07860947],[4.324999809,52.08027649],[4.322500229,52.06972122],[4.342777729,52.07860947]]]}&geometryType=esriGeometryPolygon&inSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
+
+Wat is het maximale vermogen dat extra opgewekt zou kunnen worden middels zonnepanelen op de grote daken tussen de intercity stations?
