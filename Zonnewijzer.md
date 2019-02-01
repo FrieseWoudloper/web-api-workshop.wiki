@@ -1,4 +1,4 @@
-In deze workshop gaan we aan de slag met de gegevens uit de [Zonnewijzer](https://www.arcgis.com/apps/webappviewer/index.html?id=3b6236d6aa6349699a9165b0d64b6299). 
+In deze workshop gaan we aan de slag met gegevens uit de [Zonnewijzer](https://www.arcgis.com/apps/webappviewer/index.html?id=3b6236d6aa6349699a9165b0d64b6299). 
 
 De Zonnewijzer is een webapplicatie in de cloud. De gegevens komen echter uit de database van het Geo-team. Deze database staat 'gewoon' op de servers in het netwerk van Zuid-Holland. De Zonnewijzer vraagt de gegevens over het internet op bij Zuid-Holland met behulp van de ArcGIS REST API. 
 
