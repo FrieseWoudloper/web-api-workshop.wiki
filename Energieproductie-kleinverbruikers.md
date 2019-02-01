@@ -188,3 +188,9 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 :arrow_forward: Vraag de gemeente op waar de GPS-coördinaten van het Binnenhof in vallen.
 
 :arrow_forward: Verifieer of je de juiste gemeente terugkrijgt op de website http://geojson.io. 
+
+In deze oefening hebben we gezien dat het vrij eenvoudig is met de ArcGIS REST API - als je maar weet hoe je het request moet samenstellen.
+
+In de volgende oefening maken we het iets ingewikkelder.
+
+:arrow_right: Ga door naar [[Grote daken]].
