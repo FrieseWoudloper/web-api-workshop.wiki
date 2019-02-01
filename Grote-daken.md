@@ -193,7 +193,7 @@ Request parameters:
 ```
 
 Request:    
-[hier komt nog wat](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometry={"rings": %5B%5B%5B4.343,52.079%5D,%5B4.325,52.080%5D,%5B4.323,52.070%5D,%5B4.343,52.079%5D%5D%5D}&geometryType=esriGeometryPolygon&inSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson)
+[hier komt nog wat](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometry={"rings"%3A%5B%5B%5B4.343,52.079%5D,%5B4.325,52.080%5D,%5B4.323,52.070%5D,%5B4.343,52.079%5D%5D%5D}&geometryType=esriGeometryPolygon&inSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson)
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
 
