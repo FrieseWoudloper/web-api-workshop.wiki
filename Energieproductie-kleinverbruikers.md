@@ -71,6 +71,7 @@ Request:
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&f=pjson  
 
 :arrow_forward: Vraag de energieproductie door kleinverbruikers per gemeente op. 
+> Valt je ook iets vreemds op in de cijfers in het resultaat dat je terugkrijgt?
 
 ## Gemeentes met een negatieve energieproductie door kleinverbruikers
 
