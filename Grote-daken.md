@@ -131,3 +131,31 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 :arrow_forward: Bepaal het aantal grote daken per gemeente door bovenstaand request uit te voeren.
 
 :arrow_forward: Pas het request aan, zodat de totale `oppervlakte` per `functie` opgevraagd wordt.
+
+## Grote daken binnen één kilometer van het Binnenhof
+
+Hoeveel grote daken zijn er binnen een straal van één kilometer van het Binnenhof?
+
+Ook dit is een voorbeeld van een ruimtelijke analyse die we met een request kunnen laten uitvoeren.
+
+We specificeren de locatie van het Binnenhof met behulp van de parameters `geometryType`, `geometry` en `inSR`, zoals we dat in een vorige oefening ook deden.
+
+De straal van de cirkel waarbinnen we willen zoeken, geven we op in de parameterwaarde voor `distance`. 
+
+`units` bevat de eenheid waarin de straal is gedefinieerd. In ons voorbeeld zijn dat meters.
+
+Request parameters:    
+```
+    where                       1=1
+    geometryType                esriGeometryPoint
+    geometry                    4.313273, 52.0795998
+    inSR                        4326
+    distance                    1000
+    units                       esriSRUnit_Meter
+    f                           geojson
+```
+
+Request:
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometryType=esriGeometryPoint&geometry=4.313273, 52.0795998&inSR=4326&distance=1000&units=esriSRUnit_Meter&f=geojson
+
+:arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
