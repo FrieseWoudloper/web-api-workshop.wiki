@@ -49,9 +49,9 @@ Wat is er aan de hand?
 Er is een limiet aan het aantal rijen dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
 Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rijen zijn er dan wel in totaal?   
 
-## Totaal aantal rijen
+## Totaal aantal grote daken
 
-Door `returnCountOnly=true` op te nemen in ons request, vragen we het totaal aantal rijen op. We krijgen dan maar één getal terug, en niet de eerste 1.000 rijen in de layer.
+Met `returnCountOnly=true` vragen we het aantal rijen op dat voldoet aan de query die we hebben gespecificeerd in ons request. We krijgen dan maar één getal terug, en niet de rijen zelf.
 
 Request parameters:    
 
@@ -126,7 +126,7 @@ Request parameters:
 ```	
 
 Request:    
-https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outStatistics=[{"statisticType":"count","onStatisticField":"OBJECTID","outStatisticFieldName":"aantal_grote_daken"}]&groupByFieldsForStatistics=gemeentenaam&f=pjson
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"count", "onStatisticField":"OBJECTID", "outStatisticFieldName":"aantal_grote_daken"}]&groupByFieldsForStatistics=gemeentenaam&f=pjson
 
 :arrow_forward: Bepaal het aantal grote daken per gemeente door bovenstaand request uit te voeren.
 
