@@ -103,9 +103,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 :arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat betekent dit?
 
-`exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn.     
-Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste rij op.    
-Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
+`exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste rij op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken of `exceededTransferLimit=true` kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle rijen op te halen die voldoen aan de query.
 
