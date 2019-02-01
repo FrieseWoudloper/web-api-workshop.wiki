@@ -90,7 +90,7 @@ Request:
 
 :arrow_forward: Vraag de namen van de gemeenten op met een negatieve energieproductie.
 
-## Top 3 van gemeentes met de hoogste energieproductie door kleinverbruikers 
+## Top 3 hoogste energieproductie door kleinverbruikers
 
 Wat zijn eigenlijk de gemeentes met de hoogste energieproductie? We kunnen dit in twee stappen achterhalen:
 1. Sorteer de dataset aflopend op energieproductie door kleinverbruikers.
