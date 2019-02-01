@@ -15,11 +15,11 @@ Maar wat is het layer ID?
 
 Je hebt nu de request URL achterhaald. Nu de juiste query parameters nog!    
 
-:arrow_forward: Raadpleeg de ArcGIS REST API documentatie voor [meer informatie over de beschikbare query parameters](https://developers.arcgis.com/rest/services-reference/query-feature-service-layer-.htm#GUID-62EE7495-8688-4BD0-B433-89F7E4476673).
+>Je kunt ook de ArcGIS REST API documentatie raadplegen voor meer informatie over de [beschikbare query parameters](https://developers.arcgis.com/rest/services-reference/query-feature-service-layer-.htm#GUID-62EE7495-8688-4BD0-B433-89F7E4476673).
 
 ## Attribuutgegevens in JSON 
 
-Laten we beginnen met een eenvoudig request. Vraag alle attribuutgegevens op in JSON formaat.
+Laten we beginnen met een eenvoudig request: Vraag alle attribuutgegevens op in JSON formaat.
 
 Request parameters:    
 
@@ -45,6 +45,7 @@ Daar zie je staan:
 
 Merk bovendien op dat voor het laatste dak in het JSON bestand geldt: `OBJECTID = 1000`.
 
+Wat is er aan de hand?     
 Er is een limiet aan het aantal rijen dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
 Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rijen zijn er dan wel in totaal?   
 
