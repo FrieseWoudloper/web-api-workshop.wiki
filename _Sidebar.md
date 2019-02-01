@@ -5,7 +5,7 @@
 ## **Workshop**
 
 1. [[ArcGIS REST API]]
-    * [[Zonnewijzer service]]
+    * [[Zonnewijzer]]
     * [[Leaflet deel 3]]
 
 1. PDOK LocatieServer
