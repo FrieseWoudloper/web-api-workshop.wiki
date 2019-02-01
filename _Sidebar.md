@@ -8,13 +8,9 @@
     * [[Zonnewijzer]]
     * [[Energieproductie kleinverbruikers]]
 
-1. PDOK LocatieServer
-    * [[dasfdsaf]]
-    * [[adfasdf]]
-    * [[adfasdf]]
+1. [[PDOK LocatieServer]]
 
 ## **Voor als je het nodig hebt**
 
-* [[dfafsdaf]]
-* [[dfafdasf]]
-* [[dafadsff]]
+* [ArcGIS services Directory](https://geoservices.zuid-holland.nl/arcgis/rest/services)
+* [ArcGIS REST API documentatie](https://developers.arcgis.com/documentation/core-concepts/rest-api/)
