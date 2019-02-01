@@ -4,9 +4,9 @@ De Zonnewijzer is een webapplicatie in de cloud. De gegevens komen echter uit de
 
 Het gaat hierbij om de Zonnewijzer service, om precies te zijn. De Zonnewijzer service staat in de services directory in de map [Ruimte](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte).
 
-De Zonnewijzer ontsluit verschillende datasets. In het ESRI jargon worden dit _layers_ genoemd. In de beschrijving van de service kun je opzoeken welke layers er zijn.
+De Zonnewijzer ontsluit verschillende datasets. In het ESRI jargon worden dit _layers_ genoemd. In de beschrijving van de service kun je zien dat de Zonnewijzer service toegang biedt tot meer dan twintig kaartlagen.
 
-:arrow_forward: Bekijk de layers in de Zonnewijzer service: https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer
+:arrow_forward: Bekijk welke layers de Zonnewijzer service bevat: https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer
 
 We gaan nu eerst aan de slag met de layer met gegevens van de energieproductie door kleinverbruikers.
 
