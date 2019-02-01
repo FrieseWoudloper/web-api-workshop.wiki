@@ -4,7 +4,7 @@
 
 ## **Workshop**
 
-1. ArcGIS REST API
+1. [[ArcGIS REST API]]
     * [[Zonnewijzer service]]
     * [[Leaflet deel 3]]
 
