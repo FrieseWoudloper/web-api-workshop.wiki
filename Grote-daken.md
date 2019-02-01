@@ -167,11 +167,22 @@ Den Haag heeft drie grote intercity stations:
 * Centraal Station (4.325, 52.080) en 
 * Holland Spoor (4.323, 52.070). 
 
-Tussen haakjes staan de GPS-coördinaten (respectievelijk lengte- en breedtegraad.    
+Tussen haakjes staan de GPS-coördinaten (respectievelijk lengte- en breedtegraad).    
 
 Welke grote daken bevinden zich in het gebied tussen de drie intercity stations?
 
 Ook deze analyse is eenvoudig uit te voeren met een request.
 
+Request parameters:    
+```
+    where                       1=1
+    geometry                    {"rings": [[[4.342777729,52.07860947],
+                                            [4.324999809,52.08027649],
+                                            [4.322500229,52.06972122],
+                                            [4.342777729,52.07860947]]]}
+    geometryType                esriGeometryPolygon
+    inSR                        28992
+    f                           geojson
+```
 
 
