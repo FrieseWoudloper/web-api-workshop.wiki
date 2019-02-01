@@ -49,3 +49,23 @@ Wat is er aan de hand?
 Er is een limiet aan het aantal rijen dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
 Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rijen zijn er dan wel in totaal?   
 
+## Aantal rijen in de dataset
+
+Door `returnCountOnly=true` op te nemen in ons request, vragen we het totaal aantal rijen op. We krijgen dan maar één getal terug, en niet de eerste 1.000 rijen in de layer.
+
+Request parameters:    
+
+```
+    where:             1=1 	
+    returnCountOnly:   true
+    f:                 pjson	
+```
+
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&returnCountOnly=true&f=pjson
+
+Het zijn er bijna 20.000! 
+
+Hoe kunnen we dan alle rijen opvragen als de service er nooit meer dan 1.000 per request retourneert?     
+
+Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee we steeds een ander deel van de dataset opvragen, totdat we alle rijen hebben.
