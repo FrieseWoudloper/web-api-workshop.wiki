@@ -148,12 +148,43 @@ We kunnen een ander coördinatenstelsel opgeven met de `outSR` parameter, bijvoo
 
 Request parameters:    
 ```
-    where              1=1                     
-    outSR              28992
-    f                  geojson
+    where:             1=1                     
+    outSR:             28992
+    f:                 geojson
 ```	
 Request:    
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outSR=28992&f=geojson
 
 :arrow_forward: Vraag de geometrie van alle gemeenten in de dataset op in Rijksdriehoekscoördinaten.
 
+## Gemeente waarin het punt met breedtegraad 52.080 en lengtegraad 4.313 valt
+
+In welke gemeente ligt het punt met breedtegraad 52.080 en lengtegraad 4.313? Spoiler: dit zijn de GPS-coördinaten van het Binnenhof.
+
+Dit is in de praktijk natuurlijk niet zo'n zinvolle bevraging. Maar het laat wel zien, dat we met een request ook een eenvoudige ruimtelijke analyse kunnen laten uitvoeren.
+
+Voor het beantwoorden van onze vraag, moeten we twee dingen meegeven in het request:
+* de geometrie waarop we willen filteren (het geometrietype, de coördinaten en het coördinatenstelsel),
+* het soort ruimtelijk filter dat we willen toepassen.
+
+Het geometrietype, de coördinaten en het coördinatenstelsel specificeren we met behulp van de parameters `geometryType`, `geometry` en `inSR`. 
+
+Met `spatialRel` geven we aan wat voor soort ruimtelijk filter we willen toepassen. Voorbeelden van geldige waarden zijn 
+`esriSpatialRelIntersects`, `esriSpatialRelContains`, en `esriSpatialRelWithin`.
+
+Request parameters:    
+```
+    where:             1=1 
+    geometryType:      esriGeometryPoint 
+    geometry:          4.313,52.080
+    inSR               4326
+    spatialRel         esriSpatialRelWithin
+    f                  geojson	
+```
+
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&geometryType=esriGeometryPoint&geometry=4.313273,52.0795985&inSR=4326&spatialRel=esriSpatialRelWithin&f=geojson
+
+:arrow_forward: Vraag de gemeente op waar de GPS-coördinaten van het Binnenhof in vallen.
+
+:arrow_forward: Verifieer of je de juiste gemeente terugkrijgt op de website http://geojson.io. 
