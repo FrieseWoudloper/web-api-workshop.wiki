@@ -107,3 +107,27 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle rijen op te halen die voldoen aan de query.
 
+## Aantal grote daken per gemeente
+
+Hoeveel grote daken zijn er eigenlijk per gemeente?
+
+Met de parameter `outStatistics` kun je aangeven dat je een telling (`count`) op een bepaald attribuut wilt. `OBJECTID` is een verplicht attribuut. Het is altijd gevuld en daarom geschikt om onze telling op te baseren.    
+
+Door in `groupByFieldsForStatistics` het attribuut `gemeentenaam` op te nemen, geeft de service een telling per gemeente terug.     
+
+Request parameters:    
+```
+    where:                      1=1
+    outStatistics:              [{"statisticType":"count",       
+                                 "onStatisticField":"OBJECTID",      
+                                 "outStatisticFieldName":"aantal_grote_daken"}]
+    groupByFieldsForStatistics: gemeentenaam				 
+    f:                          pjson
+```	
+
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outStatistics=[{"statisticType":"count","onStatisticField":"OBJECTID","outStatisticFieldName":"aantal_grote_daken"}]&f=pjson
+
+:arrow_forward: Bepaal het aantal grote daken per gemeente door bovenstaand request uit te voeren.
+
+:arrow_forward: Pas het request aan, zodat de totale `oppervlakte` per `functie` opgevraagd wordt.
