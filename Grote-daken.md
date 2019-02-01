@@ -146,13 +146,13 @@ De straal van de cirkel waarbinnen we willen zoeken, geven we op in de parameter
 
 Request parameters:    
 ```
-    where                       1=1
-    geometryType                esriGeometryPoint
-    geometry                    4.313, 52.080
-    inSR                        4326
-    distance                    1000
-    units                       esriSRUnit_Meter
-    f                           geojson
+    where:                      1=1
+    geometryType:               esriGeometryPoint
+    geometry:                   4.313, 52.080
+    inSR:                       4326
+    distance:                   1000
+    units:                      esriSRUnit_Meter
+    f:                          geojson
 ```
 
 Request:     
