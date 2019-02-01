@@ -74,11 +74,11 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 :arrow_forward: Vraag de energieproductie door kleinverbruikers per gemeente op. 
 > Valt je ook iets raars op in de cijfers in het resultaat dat je terugkrijgt?
 
-## Gemeentes met een negatieve energieproductie door kleinverbruikers
+## Gemeenten met een negatieve energieproductie door kleinverbruikers
 
 Er lijkt iets vreemds aan de hand te zijn met de energieproductiecijfers. Sommige zijn negatief!
 
-Laten we ons vorige request uitbreiden en alleen de gemeentes opvragen met een energieproductie kleiner dan nul.
+Laten we ons vorige request uitbreiden en alleen de gemeenten opvragen met een energieproductie kleiner dan nul.
 
 Request parameters:
 ```
@@ -94,7 +94,7 @@ Request:
 
 ## Top 3 hoogste energieproductie door kleinverbruikers
 
-Wat zijn eigenlijk de gemeentes met de hoogste energieproductie? We kunnen dit in twee stappen achterhalen:
+Wat zijn eigenlijk de gemeenten met de hoogste energieproductie? We kunnen dit in twee stappen achterhalen:
 1. Sorteer de dataset aflopend op energieproductie door kleinverbruikers.
 1. Selecteer alleen de eerste drie rijen.
 
@@ -114,7 +114,7 @@ Request parameters:
 Request:    
 [https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&orderByFields=opbrengst_kv_mwh DESC&resultRecordCount=3&f=json](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&orderByFields=opbrengst_kv_mwh+DESC&resultRecordCount=3&f=pjson)
 
-:arrow_forward: Bepaal de top 3 gemeentes met de hoogste energieproductie door kleinverbruikers.
+:arrow_forward: Bepaal de top 3 van gemeenten met de hoogste energieproductie door kleinverbruikers.
 
 ## Totale energieproductie door kleinverbruikers in Zuid-Holland
 
@@ -139,3 +139,21 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 :arrow_forward: Vraag de totale energieproductie door kleinverbruikers in Zuid-Holland op.
 
 >Het request wordt al best lang en knap ingewikkeld! Als je de bevragingen nog niet in Postman uitvoert, kun je dat vanaf dit punt misschien beter wel doen.
+
+## Geometrie in RD New 
+
+Wanneer we `f=geojson` specificeren, wordt geometrie automatisch in het WGS84 (EPSG:4326) coördinatenstelsel geretourneerd. 
+
+We kunnen een ander coördinatenstelsel opgeven met de `outSR` parameter, bijvoorbeeld het [Rijksdriehoekstel](https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten). Als parameterwaarde geven we dan de EPSG-code van het Rijksdriehoekstel op (EPSG:28992).    
+
+Request parameters:    
+```
+    where              1=1                     
+    outSR              28992
+    f                  geojson
+```	
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outSR=28992&f=geojson
+
+:arrow_forward: Vraag de geometrie van alle gemeenten in de dataset op in Rijksdriehoekscoördinaten.
+
