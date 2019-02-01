@@ -46,4 +46,28 @@ Het request wordt dan:
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&f=geojson
 
 :arrow_forward: Vraag alle gegevens van de energieproductie door kleinverbruikers op.    
-:arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.    
+:arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
+
+## Energieproductie door kleinverbruikers per gemeente in JSON   
+
+Stel dat we alleen maar een overzicht willen van de energieproductie door kleinverbruikers per gemeente, en helemaal niet geïnteresseerd zijn in de andere attributen, ook niet de geometrie. Wat wordt dan het request?
+
+We gebruiken de `outFields` parameter om aan te geven in welke attributen we geïnteresseerd zijn. 
+
+In de response op het vorige request kunnen we nagaan welke attributen de layer heeft. We kunnen ook de [beschrijving van de layer](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3) in de services directory raadplegen.
+
+Door voor de parameter `returnGeometry` de waarde `false` te specificeren, geven we aan dat we geen geometrie willen. 
+
+Voor de parameter `f` kiezen we in dit geval `json` of `pjson`. In beide gevallen krijg je hetzelfde JSON bestand. `pjson` staat echter voor 'pretty' JSON en is beter leesbaar.
+
+Request parameters:
+```
+    where:             1=1    
+    outFields:	       gm_naam,opbrengst_kv_mwh	
+    returnGeometry:    false	
+    f:                 pjson
+```
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=gm_naam,opbrengst_kv_mwh&returnGeometry=false&f=pjson  
+
+:arrow_forward: Vraag de energieproductie door kleinverbruikers per gemeente op. 
