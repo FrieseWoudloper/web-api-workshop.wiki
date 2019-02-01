@@ -69,3 +69,41 @@ Het zijn er bijna 20.000!
 Hoe kunnen we dan alle rijen opvragen als de service er nooit meer dan 1.000 per request retourneert?     
 
 Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee we steeds een ander deel van de dataset opvragen, totdat we alle rijen hebben.
+
+## Paginering
+
+Voor paginering maken we slim gebruik van de parameters `orderByFields`, `resultOffset` en `recordCount`.   
+
+Met `orderByFields` sorteren we de rijen op `OBJECTID`. Dit is de standaardinstelling. We kunnen de parameter dus ook weglaten.    
+
+Daarna geven we met `resultOffset` aan wat het volgnummer is van de eerste rij die opgehaald moet worden.    
+
+Met `recordCount` specificeren we hoeveel rijen het request maximaal retourneert. Bij paginering is dit meestal gelijk aan het maximum aantal rijen dat de service retourneert.
+
+Laten we nu een request samenstellen dat de volgende batch ophaalt uit de layer met grote daken. Het gaat om de daken met `OBJECTID=1001` tot en met `OBJECTID=2000`.
+
+Request parameters:    
+
+```
+    where:             1=1 	
+    outFields:         *
+    returnGeometry:    false
+    orderByFields:     OBJECTID
+    resultOffset:      1000
+    recordCount:       1000
+    f:                 pjson	
+```
+
+Request:    
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outFields=*&returnGeometry=false&orderByFields=OBJECTID&resultOffset=1000&recordCount=1000&f=pjson
+
+:arrow_forward: Voer bovenstaand request uit en vraag de tweede batch van duizend daken in de layer op.
+
+:arrow_forward: Verifieer dat voor het eerste dak in het geretourneerde JSON bestand geldt: `OBJECTID = 1001`.
+
+:arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat betekent dit?
+
+> `exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn. 
+> Als we `resultOffset` steeds met 1000 ophogen, vragen bij `resultoffset=19000` de laatste rij op.
+> Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het antwoord van de server.
+
