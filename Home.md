@@ -10,11 +10,6 @@ Deze API's worden binnen de provincie Zuid-Holland gebruikt voor het opvragen, a
 
 We beginnen met wat eenvoudige bevragingen en maken het stap-voor-stap een beetje ingewikkelder. 
 
-
-## Doel 
-
-
-
 ## Wat heb je nodig?
 
 Een computer met:
@@ -22,7 +17,7 @@ Een computer met:
 * een web browser, zoals Firefox, Chrome of Edge,
 * verbinding met het internet.
 
-Als je wat meer wilt experimenteren en ook de geavanceerde oefeningen wilt doen:
+Als je wat meer wilt experimenteren en ook de wat moeilijkere oefeningen wilt doen:
 
 * een Postman account,
 * de Postman app,
@@ -30,20 +25,13 @@ Als je wat meer wilt experimenteren en ook de geavanceerde oefeningen wilt doen:
 
 ## Hoe werkt deze workshop?
 
-Volg de links. Aan het einde van elke stap is de link naar de volgende stap. De stappen kan je ook zien in de inhoudsopgave aan de rechterkant van het scherm. 
+Volg de links. Aan het einde van elke oefening is er een link naar de volgende. De oefeningen kun je ook zien in de inhoudsopgave aan de rechterkant van het scherm. 
 
-:arrow_right: Ga naar de volgende stap. 
+:arrow_right: Ga naar de volgende oefeningen. 
 
 :arrow_forward: Dit zijn de dingen die jij moet uitvoeren! Aan de slag!
 
-:information_source: Dit is uitleg over een stukje code. 
-
-De code staat in blokken of in de tekst, `dit is in-line code` 
-
-``` html
-<h1> Dit is een blok code </h1>
-```
-Wat achtergrondinformatie, of extra uitleg, debugging en tips worden in het grijs weergegeven: 
+Achtergrondinformatie of tips worden in het grijs weergegeven: 
 
 > Dit is achtergrond informatie
 > of
@@ -52,15 +40,9 @@ Wat achtergrondinformatie, of extra uitleg, debugging en tips worden in het grij
 
 ## Voorbereiding
 
-:arrow_forward: adsfadsfadsf
-
-	fasfasdf
-
-fagdfdsafasd
-
 
 ## Klaar? 
 
-:arrow_right: Als op je computer nog geen Postman staat, begin dan met **[[Postman installeren]]** 
+:arrow_right: Wil je Postman gebruiken, maar staat het nog niet op je computer? Begin dan met **[[Postman installeren]]** 
 
 :arrow_right: Heb je al wel Postman, begin dan met **[[ArcGIS REST API]]**
