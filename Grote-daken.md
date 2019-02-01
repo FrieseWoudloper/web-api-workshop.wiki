@@ -171,18 +171,25 @@ Tussen haakjes staan de GPS-coördinaten (respectievelijk lengte- en breedtegraa
 
 Welke grote daken bevinden zich in het gebied tussen de drie intercity stations?
 
-Ook deze analyse is eenvoudig uit te voeren met een request.
+Ook deze ruimtelijke analyse is eenvoudig uit te voeren met een request.
+
+We specificeren eerst het gebied tussen de drie intercity stations in de parameterwaarden voor `geometryType`, `geometry` en `inSR`.
+
+Helaas kun je de geometrie van het vlak niet in GeoJSON opgeven, alleen in [het specifieke JSON formaat van ESRI voor geometrie](https://developers.arcgis.com/documentation/common-data-types/geometry-objects.htm).
+
+Vervolgens kiezen we `spatialRel=esriSpatialRelIntersects`, omdat we alle daken willen die voor deels of geheel binnen het gebied tussen de intercity stations vallen.
 
 Request parameters:    
 ```
-    where                       1=1
-    geometry                    {"rings": [[[4.342777729,52.07860947],
+    where:                      1=1
+    geometry:                   {"rings": [[[4.342777729,52.07860947],
                                             [4.324999809,52.08027649],
                                             [4.322500229,52.06972122],
                                             [4.342777729,52.07860947]]]}
-    geometryType                esriGeometryPolygon
-    inSR                        28992
-    f                           geojson
+    geometryType:               esriGeometryPolygon
+    inSR:                       4326
+    spatialRel:                 esriSpatialRelIntersects
+    f:                          geojson
 ```
 
-
+:arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
