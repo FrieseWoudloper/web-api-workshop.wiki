@@ -11,5 +11,7 @@ Maar wat is het layer ID?
 
 :arrow_forward: Zoek in de service beschrijving naar de laag _Grote daken [meer dan 180 panelen]_ en noteer het laag ID. 
 
-Je hebt nu alle informatie die nodig is om de request URL samen te stellen. Nu de juiste request parameters nog!    
+:arrow_forward: Bedenk wat de volledige request URL is voor het bevragen van de layer met grote daken.
+
+Je hebt nu de request URL achterhaald. Nu de juiste query parameters nog!    
 
