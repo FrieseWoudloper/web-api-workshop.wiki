@@ -45,4 +45,4 @@ Achtergrondinformatie of tips worden in het grijs weergegeven:
 
 :arrow_right: Wil je Postman gebruiken, maar staat het nog niet op je computer? Begin dan met **[[Postman installeren]]** 
 
-:arrow_right: Heb je al wel Postman, begin dan met **[[ArcGIS REST API]]**
+:arrow_right: Of begin meteen met het eerste onderdeel van de workshop: **[[ArcGIS REST API]]**
