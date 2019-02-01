@@ -148,7 +148,7 @@ Request parameters:
 ```
     where                       1=1
     geometryType                esriGeometryPoint
-    geometry                    4.313273, 52.0795998
+    geometry                    4.313, 52.080
     inSR                        4326
     distance                    1000
     units                       esriSRUnit_Meter
@@ -156,6 +156,6 @@ Request parameters:
 ```
 
 Request:
-https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometryType=esriGeometryPoint&geometry=4.313273, 52.0795998&inSR=4326&distance=1000&units=esriSRUnit_Meter&f=geojson
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&geometryType=esriGeometryPoint&geometry=4.313, 52.080&inSR=4326&distance=1000&units=esriSRUnit_Meter&f=geojson
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
