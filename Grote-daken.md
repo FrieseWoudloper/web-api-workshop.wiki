@@ -49,7 +49,7 @@ Wat is er aan de hand?
 Er is een limiet aan het aantal rijen dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
 Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rijen zijn er dan wel in totaal?   
 
-## Aantal rijen in de dataset
+## Totaal aantal rijen
 
 Door `returnCountOnly=true` op te nemen in ons request, vragen we het totaal aantal rijen op. We krijgen dan maar één getal terug, en niet de eerste 1.000 rijen in de layer.
 
