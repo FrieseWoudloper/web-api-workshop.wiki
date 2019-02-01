@@ -1,1 +1,1 @@
-Workshop developed by: Willy Tadema
+Workshop ontwikkeld door: Willy Tadema
