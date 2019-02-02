@@ -197,4 +197,8 @@ Request:
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
 
-Wat is het maximale vermogen dat extra opgewekt zou kunnen worden middels zonnepanelen op de grote daken tussen de intercity stations?
+> GitHub interpreteert de blokhaken in de parameterwaarde van `geometry` onjuist en maakt er een ongeldige hyperlink van.
+> Dit kun je voorkomen door [HTML encoding](https://www.w3schools.com/tags/ref_urlencode.asp) toe te passen op de 'vreemde tekens' in de parameterwaarden.
+> Daarvoor kun je bijvoorbeeld deze [handige online tool](https://meyerweb.com/eric/tools/dencoder/) gebruiken. 
+
+:arrow_forward: Wat is het maximale vermogen dat er opgewekt kan worden met zonnepanelen op de grote daken tussen de intercity stations in Den Haag?
