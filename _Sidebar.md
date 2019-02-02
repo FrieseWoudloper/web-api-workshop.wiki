@@ -2,6 +2,10 @@
 
 ### [[Home]]
 
+## **Voorbereiding**
+1. Get Postman
+1. Importeer de workshop Postman collectie
+
 ## **Workshop**
 
 1. [[ArcGIS REST API]]
