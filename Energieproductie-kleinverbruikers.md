@@ -34,7 +34,7 @@ Attributen selecteer je met de `outFields` parameter. Met een wildcard (`*`) kri
 
 De `f` parameter gebruik je voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.   
 
-Request parameters:    
+Query parameters:    
 
 ```
     where:                 1=1	
@@ -61,7 +61,7 @@ Door voor de parameter `returnGeometry` de waarde `false` te specificeren, geven
 
 Voor de parameter `f` kiezen we in dit geval `json` of `pjson`. In beide gevallen krijg je hetzelfde JSON bestand. `pjson` staat echter voor 'pretty' JSON en is beter leesbaar.
 
-Request parameters:
+Query parameters:
 ```
     where:             1=1    
     outFields:	       gm_naam,opbrengst_kv_mwh	
@@ -80,7 +80,7 @@ Er lijkt iets vreemds aan de hand te zijn met de energieproductiecijfers. Sommig
 
 Laten we ons vorige request uitbreiden en alleen de gemeenten opvragen met een energieproductie kleiner dan nul.
 
-Request parameters:
+Query parameters:
 ```
     where:             opbrengst_kv_mwh<0    
     outFields:	       gm_naam,opbrengst_kv_mwh	
@@ -102,7 +102,7 @@ Met de `orderByFields` parameter geven we aan op welk attribuut we willen sorter
 
 Het aantal rijen dat de service retourneert, beperken we met de parameter `resultRecordCount`.    
 
-Request parameters:
+Query parameters:
 ```
     where:             1=1
     outFields:	       gm_naam,opbrengst_kv_mwh
@@ -125,7 +125,7 @@ Met de parameter `outStatistics` kun je statistieken opvragen. Per statistiek ge
 * het attribuut waarvoor de statistiek berekend moet worden en 
 * het attribuut waarin het resultaat van de berekening opgeslagen wordt.
 
-Request parameters:    
+Query parameters:    
 ```
     where:              1=1
     outStatistics:      [{"statisticType":"sum",       
@@ -146,7 +146,7 @@ Wanneer we `f=geojson` specificeren, wordt geometrie automatisch in het WGS84 (E
 
 We kunnen een ander coördinatenstelsel opgeven met de `outSR` parameter, bijvoorbeeld het [Rijksdriehoekstel](https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten). Als parameterwaarde geven we dan de EPSG-code van het Rijksdriehoekstel op (EPSG:28992).    
 
-Request parameters:    
+Query parameters:    
 ```
     where:             1=1                     
     outSR:             28992
@@ -172,7 +172,7 @@ Het geometrietype, de coördinaten en het coördinatenstelsel specificeren we me
 Met `spatialRel` geven we aan wat voor soort ruimtelijk filter we willen toepassen. Voorbeelden van geldige waarden zijn 
 `esriSpatialRelIntersects`, `esriSpatialRelContains`, en `esriSpatialRelWithin`.
 
-Request parameters:    
+Query parameters:    
 ```
     where:             1=1 
     geometryType:      esriGeometryPoint 
