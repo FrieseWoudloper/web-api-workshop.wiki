@@ -21,7 +21,7 @@ Je hebt nu de request URL achterhaald. Nu de juiste query parameters nog!
 
 Laten we beginnen met een eenvoudig request: Vraag alle attribuutgegevens op in JSON formaat.
 
-Request parameters:    
+Query parameters:    
 
 ```
     where:             1=1 	
@@ -53,7 +53,7 @@ Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rije
 
 Met `returnCountOnly=true` vragen we het aantal rijen op dat voldoet aan de query die we hebben gespecificeerd in ons request. We krijgen dan maar één getal terug, en niet de rijen zelf.
 
-Request parameters:    
+Query parameters:    
 
 ```
     where:             1=1 	
@@ -82,7 +82,7 @@ Met `recordCount` specificeren we hoeveel rijen het request maximaal retourneert
 
 Laten we nu een request samenstellen dat de volgende batch ophaalt uit de layer met grote daken. Het gaat om de daken met `OBJECTID=1001` tot en met `OBJECTID=2000`.
 
-Request parameters:    
+Query parameters:    
 
 ```
     where:             1=1 	
@@ -115,7 +115,7 @@ Met de parameter `outStatistics` kun je aangeven dat je een telling (`count`) op
 
 Door in `groupByFieldsForStatistics` het attribuut `gemeentenaam` op te nemen, geeft de service een telling per gemeente terug.     
 
-Request parameters:    
+Query parameters:    
 ```
     where:                      1=1
     outStatistics:              [{"statisticType":"count",       
@@ -144,7 +144,7 @@ De straal van de cirkel waarbinnen we willen zoeken, geven we op in de parameter
 
 `units` bevat de eenheid waarin de straal is gedefinieerd. In ons voorbeeld zijn dat meters.
 
-Request parameters:    
+Query parameters:    
 ```
     where:                      1=1
     geometryType:               esriGeometryPoint
@@ -179,7 +179,7 @@ Helaas kun je de geometrie van het vlak niet in GeoJSON opgeven, alleen in [het 
 
 Vervolgens kiezen we `spatialRel=esriSpatialRelIntersects`, omdat we alle daken willen die voor deels of geheel binnen het gebied tussen de intercity stations vallen.
 
-Request parameters:    
+Query parameters:    
 ```
     where:                      1=1
     geometry:                   {"rings": [[[4.343,52.079],
