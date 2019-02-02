@@ -195,10 +195,10 @@ Request parameters:
 Request:    
 [https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1%3D1&geometry=%7B%22rings%22%3A%20%5B%5B%5B4.343%2C52.079%5D%2C%5B4.325%2C52.080%5D%2C%5B4.323%2C52.070%5D%2C%5B4.343%2C52.079%5D%5D%5D%7D&geometryType=esriGeometryPolygon&inSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1%3D1&geometry=%7B%22rings%22%3A%20%5B%5B%5B4.343%2C52.079%5D%2C%5B4.325%2C52.080%5D%2C%5B4.323%2C52.070%5D%2C%5B4.343%2C52.079%5D%5D%5D%7D&geometryType=esriGeometryPolygon&inSR=4326&spatialRel=esriSpatialRelIntersects&f=geojson)
 
-:arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
-
 > GitHub interpreteert de blokhaken in de parameterwaarde van `geometry` onjuist en maakt er een ongeldige hyperlink van.
 > Dit kun je voorkomen door [HTML encoding](https://www.w3schools.com/tags/ref_urlencode.asp) toe te passen op de 'vreemde tekens' in de parameterwaarden.
 > Daarvoor kun je bijvoorbeeld deze [handige online tool](https://meyerweb.com/eric/tools/dencoder/) gebruiken. 
+
+:arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
 
 :arrow_forward: Wat is het maximale vermogen dat er opgewekt kan worden met zonnepanelen op de grote daken tussen de intercity stations in Den Haag?
