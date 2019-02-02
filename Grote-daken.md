@@ -127,7 +127,7 @@ Query parameters:
 ```
 
 Request:    
-[https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"max", "onStatisticField":"oppervlakte", "outStatisticFieldName":"grootste_opp"},{"statisticType":"min", "onStatisticField":"oppervlakte", "outStatisticFieldName":"kleinste_opp"}]&f=pjson](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"max","onStatisticField":"oppervlakte","outStatisticFieldName":"grootste_opp"},{"statisticType":"min", "onStatisticField":"oppervlakte","outStatisticFieldName":"kleinste_opp"}]&f=pjson)
+[https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"max", "onStatisticField":"oppervlakte", "outStatisticFieldName":"grootste_opp"},{"statisticType":"min", "onStatisticField":"oppervlakte", "outStatisticFieldName":"kleinste_opp"}]&f=pjson](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outStatistics=[{"statisticType":"max","onStatisticField":"oppervlakte","outStatisticFieldName":"grootste_opp"},{"statisticType":"min","onStatisticField":"oppervlakte","outStatisticFieldName":"kleinste_opp"}]&f=pjson)
 
 :arrow_forward: Bepaal het aantal grote daken per gemeente door bovenstaand request uit te voeren.
 
