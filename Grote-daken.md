@@ -132,7 +132,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 :arrow_forward: Bepaal het aantal grote daken per gemeente door bovenstaand request uit te voeren.
 
-:arrow_forward: Pas het request aan, zodat de totale `oppervlakte` per `functie` opgevraagd wordt.
+:arrow_forward: Pas het request aan, zodat het (potentieel) aantal `panelen` op grote daken per `functie` opgevraagd wordt.
 
 ## Grote daken binnen één kilometer van het Binnenhof
 
