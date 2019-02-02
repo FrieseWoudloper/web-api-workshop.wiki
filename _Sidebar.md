@@ -4,7 +4,7 @@
 
 ## **Voorbereiding**
 1. Get Postman
-1. Importeer de workshop Postman collectie
+1. [[Importeer workshop collectie]]
 
 ## **Workshop**
 
