@@ -107,7 +107,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle rijen op te halen die voldoen aan de query.
 
-:arrow_forward: Pas de waarden van de query parameters in het laatste request aan, zodat de laatste drie rijen uit de dataset worden opgehaald. Komt de key `exceededTransferLimit` nog voor in het antwoord van de service?
+:arrow_forward: Pas de waarden van de query parameters in het laatste request aan, zodat de laatste 908 rijen uit de dataset worden opgehaald. Komt de key `exceededTransferLimit` nog voor in het antwoord van de service?
 
 ## Aantal grote daken per gemeente
 
