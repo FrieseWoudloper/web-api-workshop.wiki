@@ -110,6 +110,6 @@ Query parameters:
     fq:    type:woonplaats
     fl:    weergavenaam, type
 ```
-https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Haag"&fq=type:woonplaats
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Haag"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:%22Den%20Haag%22&fq=type:woonplaats)
 
 
