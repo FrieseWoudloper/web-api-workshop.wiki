@@ -146,7 +146,7 @@ Query parameters:
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Bosch"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:%22Den%20Bosch%22&fq=type:woonplaats)
 
-:arrow_forward: Maak een request om het BAG-identificatienummer en de RD-coördinaten van het provinciehuis in Zuid-Holland  op te halen. Het adres is Zuid-Hollandplein 1 in Den Haag.
+:arrow_forward: Maak een request om het BAG-identificatienummer en de RD-coördinaten van Zuid-Hollandplein 1 in Den Haag op te halen.
 
 ## Zoeken naar objecten in de buurt
 
