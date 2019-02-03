@@ -81,7 +81,6 @@ Query parameters:
     q:     Sint Jansstraat AND provincienaam:Zuid-Holland
     fq:    type:weg
     fl:    weergavenaam, type, provincienaam, score
-    rows:  1 
 ```
 
 Request:    
@@ -95,10 +94,21 @@ Query parameters:
     q:     Sint Jansstraat AND provincienaam:"Zuid-Holland"
     fq:    type:weg
     fl:    weergavenaam, type, provincienaam, score
-    rows:  1 
 ```
 
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat and type:weg and provincienaam:"Zuid-Holland"&fl=weergavenaam, type, provincienaam, score](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20and%20type:weg%20and%20provincienaam:%22Zuid-Holland%22&fl=weergavenaam,%20type,%20provincienaam,%20score)
 
 Er is dus géén Sint Jansstraat in Zuid-Holland.
+
+LocatieServer negeert leestekens, diakrieten en hoofdletters. Straatnamen kunnen worden ingekort en postcodes wel of geen spatie hebben, het maakt LocatieServer niet uit. Voor een aantal woonplaatsen kent LocatieServer synoniemen.
+
+Query parameters:
+``` 
+    q:     woonplaats:"Den Haag"
+    fq:    type:woonplaats
+    fl:    weergavenaam, type
+```
+https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Haag"&fq=type:woonplaats
+
+
