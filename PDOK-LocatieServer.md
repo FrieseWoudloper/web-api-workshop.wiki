@@ -132,7 +132,9 @@ Er is dus géén Sint Jansstraat in Zuid-Holland.
 
 ## Zoeken met behulp van synoniemen
 
-LocatieServer negeert leestekens, diakrieten en hoofdletters. Straatnamen kunnen worden ingekort en postcodes mogen wel of geen spatie hebben, het maakt LocatieServer niet uit. Voor een aantal woonplaatsen kent LocatieServer synoniemen.
+LocatieServer negeert leestekens, diakrieten en hoofdletters. Straatnamen kunnen worden ingekort en postcodes mogen wel of geen spatie hebben, het maakt LocatieServer niet uit. 
+
+LocatieServer heeft nog meer handigheidjes: Voor een aantal woonplaatsen werkt LocatieServer met synoniemen.
 
 Query parameters:
 ``` 
