@@ -41,4 +41,21 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres&rows=1)
 
+LocatieServer vindt ook resultaten zonder _exacte_ match.
+
+Query parameters:
+``` 
+    q:     St Jansstr 4 Groningen 
+    fq:    type:adres
+    rows:  1 
+```
+
+Request:     
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St Janstr 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St%20Janstr%204%20Groningen&fq=type:adres&rows=1)
+
+
+We kunnen ook zoeken op postcode en huisnummer.
+
+https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres
+
 
