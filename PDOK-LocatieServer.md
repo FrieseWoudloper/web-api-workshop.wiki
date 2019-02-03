@@ -86,8 +86,10 @@ Query parameters:
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat and type:weg and provincienaam:Zuid-Holland&fl=weergavenaam, type, provincienaam, score](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20and%20type:weg%20and%20provincienaam:Zuid-Holland&fl=weergavenaam,%20type,%20provincienaam,%20score)
 
-Dit gaat niet goed! We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland.
-Wat is er aan de hand? LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht tot provincies met 'Zuid' _of_ 'Holland' in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen.
+Dit gaat niet goed!     
+We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland.    
+Wat is er aan de hand?     
+LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht tot provincies met 'Zuid' _of_ 'Holland' in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen.
 
 Query parameters:
 ``` 
