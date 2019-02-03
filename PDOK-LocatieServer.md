@@ -25,14 +25,25 @@ LocatieServer doorzoekt meerdere bronnen:
 * CBS: Centraal Bureau voor de Statistiek,
 * HWH: Het Waterschapshuis.
 
-Als we alléén willen zoeken op adressen, kunnen we dat aangeven door het request uit te breiden:
+De eerste twee zoekresultaten van het vorige request, waren wegen uit BAG/NWB.
+
+Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen retourneert.
+
+Met `rows=1` geven we aan dat we alleen het resultaat met de hoogste score willen ontvangen.
 
 Query parameters:
 ``` 
-    q:     Sint Jansstraat 4 Groningen and type:adres
+    q:     Sint Jansstraat 4 Groningen 
+    fq:    type:adres
+    rows:  1 
 ```
 
 Request:     
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres&rows=1)
+
+Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen and type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen%20and%20type:adres)
+
+type:(gemeente OR woonplaats OR weg OR postcode OR adres)
 
 
