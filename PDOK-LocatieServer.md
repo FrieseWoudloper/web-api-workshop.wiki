@@ -61,9 +61,9 @@ Request:
 
 We kunnen `bron:BAG` ook weglaten. De BAG is immers de authentieke registratie voor adressen. Alle adressen die LocatieServer retourneert, komen uit de BAG.
 
-## 
+## Resultaten vinden zonder exacte match
 
-LocatieServer vindt ook resultaten zonder _exacte_ match, zoals in onderstaand voorbeeld.
+LocatieServer vindt ook resultaten zonder _exacte_ match, zoals in onderstaand voorbeeld. 
 
 Query parameters:
 ``` 
@@ -76,6 +76,8 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St Jansstr 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St%20Jansstr%204%20Groningen&fq=type:adres&rows=1)
 
 De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 29.31, maar ondanks dat de straatnaam is afgekort, vinden we nog steeds het juiste adres. 
+
+## Adressen vinden op basis van postcode en huisnummer
 
 We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
 
@@ -91,6 +93,8 @@ Query parameters:
 
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres&fl=weergavenaam, buurtnaam, score&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fq=type:adres&fl=weergavenaam,%20buurtnaam,%20score&rows=1)
+
+## Zoekopdracht beperken tot één provincie
 
 Is er eigenlijk ook in Sint Jansstraat in Zuid-Holland? Laten we dat eens uitzoeken.
 
@@ -126,6 +130,8 @@ Er is dus géén Sint Jansstraat in Zuid-Holland.
 
 :arrow_forward: Zoek nu zelf via een request uit hoe vaak de woonplaatsnaam _Hoogeveen_ voorkomt in Nederland. In welke provincie(s) ligt Hoogeveen?
 
+## Zoeken met behulp van synoniemen
+
 LocatieServer negeert leestekens, diakrieten en hoofdletters. Straatnamen kunnen worden ingekort en postcodes mogen wel of geen spatie hebben, het maakt LocatieServer niet uit. Voor een aantal woonplaatsen kent LocatieServer synoniemen.
 
 Query parameters:
@@ -137,6 +143,8 @@ Query parameters:
 
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Haag"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:%22Den%20Haag%22&fq=type:woonplaats)
+
+## Zoeken naar objecten in de buurt
 
 Het is ook mogelijk om te zoeken naar objecten in de buurt van een specifieke locatie, bijvoorbeeld naar de dichtstbijzijnde hectometerpaal. De hectometerpalen komen uit het NWB. De locatie specificeren we met de parameters `lat`en `lon`. 
 
