@@ -51,7 +51,7 @@ Query parameters:
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St Janstr 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St%20Janstr%204%20Groningen&fq=type:adres&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St Jansstr 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St%20Jansstr%204%20Groningen&fq=type:adres&rows=1)
 
 De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 21.6, maar ondanks dat de straatnaam is afgekort, vinden we nog steeds het juiste adres. 
 
