@@ -9,6 +9,8 @@ Query parameters:
     q:     Sint Jansstraat 4 Groningen
 ```
 
+HIER AL FILTEREN OP ATTRIBUUT?
+
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen)
 
