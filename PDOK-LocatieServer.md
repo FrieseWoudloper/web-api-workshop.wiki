@@ -150,5 +150,5 @@ Query parameters:
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
 
-:arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag via een request de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
+:arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag met een request de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
 
