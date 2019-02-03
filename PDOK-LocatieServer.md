@@ -68,6 +68,16 @@ Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. We
         "centroide_ll":"POINT(6.57079049 53.21977555)",
         "centroide_rd":"POINT(234055.579 582111.908)",
 
+## Geometrie 
+
+Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. Wel zo overzichtelijk!
+
+        "centroide_ll":"POINT(6.57079049 53.21977555)",
+        "centroide_rd":"POINT(234055.579 582111.908)",
+
+geometrie_ll en geometrie_rd
+
+
 ## Zoekresultaten vinden zonder exacte match
 
 LocatieServer vindt ook resultaten zonder _exacte_ match, zoals in onderstaand voorbeeld. 
