@@ -122,6 +122,8 @@ Request:
 
 Er is dus géén Sint Jansstraat in Zuid-Holland.
 
+:arrow_forward: Zoek nu zelf via een request uit hoe vaak de woonplaatsnaam _Hoogeveen_ voorkomt in Nederland. In welke provincie(s) ligt Hoogeveen?
+
 LocatieServer negeert leestekens, diakrieten en hoofdletters. Straatnamen kunnen worden ingekort en postcodes mogen wel of geen spatie hebben, het maakt LocatieServer niet uit. Voor een aantal woonplaatsen kent LocatieServer synoniemen.
 
 Query parameters:
@@ -146,11 +148,7 @@ Query parameters:
 ```
 
 Request:    
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.196551&lon=6.524544&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.196551&lon=6.524544&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
 
-Hoeveel woonplaatsen zijn er met de naam _Hoogeveen_ en in welke provincies?
-
-Wat voor wegen liggen er eigenlijk rondom het Binnenhof?
-
-https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=bron:NWB and type:weg&lat=52.080&lon=4.313&fl=weergavenaam
+:arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag via een request de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
 
