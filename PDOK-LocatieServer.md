@@ -41,6 +41,8 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres&rows=1)
 
+:arrow_forward:  Maak een request om het antwoord te vinden op de vraag: Hoeveel woonplaatsen zijn er in Nederland met de naam Hoogeveen?
+
 LocatieServer vindt ook resultaten zonder _exacte_ match.
 
 Query parameters:
