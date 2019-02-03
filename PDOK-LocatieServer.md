@@ -61,6 +61,13 @@ Request:
 
 We kunnen `bron:BAG` ook weglaten. De BAG is immers de authentieke registratie voor adressen. Alle adressen die LocatieServer retourneert, komen uit de BAG.
 
+## Geometrie 
+
+Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. Wel zo overzichtelijk!
+
+        "centroide_ll":"POINT(6.57079049 53.21977555)",
+        "centroide_rd":"POINT(234055.579 582111.908)",
+
 ## Zoekresultaten vinden zonder exacte match
 
 LocatieServer vindt ook resultaten zonder _exacte_ match, zoals in onderstaand voorbeeld. 
@@ -80,8 +87,6 @@ De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 29.31, maar 
 ## Adressen vinden op basis van postcode en huisnummer
 
 We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
-
-Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. Wel zo overzichtelijk!
 
 Query parameters:
 ``` 
