@@ -81,7 +81,7 @@ De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 29.31, maar 
 
 We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
 
-Met de `fl` parameter selecteren we de attributen die terugkomen in het zoekresultaat.
+Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. Wel zo overzichtelijk!
 
 Query parameters:
 ``` 
