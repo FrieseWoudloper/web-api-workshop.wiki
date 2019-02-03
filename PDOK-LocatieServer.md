@@ -1,4 +1,4 @@
-## Free
+## Zoeken op adres
 
 Laten we beginnen met een simpel request: zoeken op _Sint Jansstraat 4 Groningen_. 
 
@@ -60,6 +60,8 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres%20AND%20bron:BAG&rows=1)
 
 We kunnen `bron:BAG` ook weglaten. De BAG is immers de authentieke registratie voor adressen. Alle adressen die LocatieServer retourneert, komen uit de BAG.
+
+## 
 
 LocatieServer vindt ook resultaten zonder _exacte_ match, zoals in onderstaand voorbeeld.
 
