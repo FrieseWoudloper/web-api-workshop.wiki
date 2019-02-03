@@ -20,8 +20,7 @@ Een computer met:
 Als je wat meer wilt experimenteren en ook de wat moeilijkere oefeningen wilt doen:
 
 * een Postman account,
-* de Postman app,
-* een ArcGIS Online account.
+* de Postman app.
 
 ## Hoe werkt deze workshop?
 
