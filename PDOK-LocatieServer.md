@@ -16,7 +16,25 @@ Request:
 
 LocatieServer heeft tien zoekresultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe kan dit?
 
-LocatieServer doorzoekt meerdere bronnen:
+Naast inhoudelijke attributen, zijn er ook attributen die metadata bevatten. Het gaat om het objecttype (`type`) en de `bron`.
+
+Geldige waarden voor `type` zijn:
+
+* provincie,
+* gemeente,
+* woonplaats,
+* weg,
+* postcode,
+* adres,
+* perceel,
+* hectometerpaal,
+* wijk,
+* buurt,
+* waterschapsgrens,
+* appartementsrecht.
+
+Geldige waarden voor `bron` zijn:
+
 * BAG: Basisregistratie Adressen en Gebouwen,
 * NWB: Nationaal Wegen Bestand,
 * BAG/NWB: BAG openbare ruimtes die gekoppeld zijn met NWB wegen,
@@ -27,19 +45,21 @@ LocatieServer doorzoekt meerdere bronnen:
 
 De eerste twee zoekresultaten van het vorige request waren wegen uit BAG/NWB.
 
-Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen retourneert.
+Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen uit de BAG retourneert.
 
 Met `rows=1` geven we aan dat we alleen het resultaat met de hoogste score willen ontvangen.
 
 Query parameters:
 ``` 
     q:     Sint Jansstraat 4 Groningen 
-    fq:    type:adres
+    fq:    type:adres AND bron:BAG
     rows:  1 
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres%20AND%20bron:BAG&rows=1)
+
+We kunnen `bron:BAG` ook weglaten. De BAG is immers de authentieke registratie voor adressen. Alle adressen die LocatieServer retourneert, komen uit de BAG.
 
 LocatieServer vindt ook resultaten zonder _exacte_ match.
 
@@ -53,7 +73,7 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St Jansstr 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=St%20Jansstr%204%20Groningen&fq=type:adres&rows=1)
 
-De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 21.6, maar ondanks dat de straatnaam is afgekort, vinden we nog steeds het juiste adres. 
+De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 29.31, maar ondanks dat de straatnaam is afgekort, vinden we nog steeds het juiste adres. 
 
 We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
 
@@ -110,7 +130,25 @@ Query parameters:
     fq:    type:woonplaats
     fl:    weergavenaam, type
 ```
+
+Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Haag"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:%22Den%20Haag%22&fq=type:woonplaats)
+
+Het is ook mogelijk om te zoeken naar objecten in de buurt van een specifieke locatie, bijvoorbeeld naar de dichtstbijzijnde hectometerpaal. De hectometerpalen komen uit het NWB. De locatie specificeren we met de parameters `lat`en `lon`. 
+
+Query parameters:
+``` 
+    fq:    type:hectometerpaal
+    lat:   53.197
+    lon:   6.525
+    fl:    bron, hectometernummer, wegnummer, weergavenaam
+    rows:  1
+```
+
+Request:    
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.196551&lon=6.524544&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.196551&lon=6.524544&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
+
+Hoeveel woonplaatsen zijn er met de naam _Hoogeveen_ en in welke provincies?
 
 Wat voor wegen liggen er eigenlijk rondom het Binnenhof?
 
