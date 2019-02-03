@@ -57,19 +57,9 @@ Request:
 
 De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 21.6, maar ondanks dat de straatnaam is afgekort, vinden we nog steeds het juiste adres. 
 
-We kunnen ook zoeken op postcode en huisnummer.
+We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
 
-Query parameters:
-``` 
-    q:     9712JN 4 
-    fq:    type:adres
-    rows:  1 
-```
-
-Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fq=type:adres&rows=1)
-
-Met de `fl` parameter kunnen we de attributen in het zoekresultaat beperken.
+Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat.
 
 Query parameters:
 ``` 
