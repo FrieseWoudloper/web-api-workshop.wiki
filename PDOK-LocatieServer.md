@@ -112,4 +112,7 @@ Query parameters:
 ```
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Haag"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:%22Den%20Haag%22&fq=type:woonplaats)
 
+Wat voor wegen liggen er eigenlijk rondom het Binnenhof?
+
+https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=bron:NWB and type:weg&lat=52.080&lon=4.313&fl=weergavenaam
 
