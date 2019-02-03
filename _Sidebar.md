@@ -13,7 +13,9 @@
     * [[Energieproductie kleinverbruikers]]
     * [[Grote daken]]
 
-1. [[PDOK LocatieServer]]
+1. [[PDOK]]
+    * [[PDOK LocatieServer]]
+    * [[BAG REST API]]
 
 ## **Handige links**
 
