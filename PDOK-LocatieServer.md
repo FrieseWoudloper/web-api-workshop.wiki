@@ -61,7 +61,7 @@ Request:
 
 We kunnen `bron:BAG` ook weglaten. De BAG is immers de authentieke registratie voor adressen. Alle adressen die LocatieServer retourneert, komen uit de BAG.
 
-## Resultaten vinden zonder exacte match
+## Zoekresultaten vinden zonder exacte match
 
 LocatieServer vindt ook resultaten zonder _exacte_ match, zoals in onderstaand voorbeeld. 
 
