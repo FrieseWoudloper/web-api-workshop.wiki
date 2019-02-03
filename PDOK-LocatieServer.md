@@ -14,7 +14,7 @@ Request:
 
 :arrow_forward: Stuur bovenstaand request naar LocatieServer en bekijk het antwoord dat je terugkrijgt. Wat valt je op?
 
-LocatieServer heeft tien resultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe is dit mogelijk?
+LocatieServer heeft tien zoekresultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe kan dit?
 
 LocatieServer doorzoekt meerdere bronnen:
 * BAG: Basisregistratie Adressen en Gebouwen,
@@ -25,7 +25,7 @@ LocatieServer doorzoekt meerdere bronnen:
 * CBS: Centraal Bureau voor de Statistiek,
 * HWH: Het Waterschapshuis.
 
-De eerste twee zoekresultaten van het vorige request, waren wegen uit BAG/NWB.
+De eerste twee zoekresultaten van het vorige request waren wegen uit BAG/NWB.
 
 Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen retourneert.
 
@@ -40,10 +40,5 @@ Query parameters:
 
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres&rows=1)
-
-Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen and type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen%20and%20type:adres)
-
-type:(gemeente OR woonplaats OR weg OR postcode OR adres)
 
 
