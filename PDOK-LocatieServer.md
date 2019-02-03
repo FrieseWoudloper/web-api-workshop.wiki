@@ -41,8 +41,6 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres&rows=1)
 
-:arrow_forward:  Maak een request om het antwoord te vinden op de vraag: Hoeveel woonplaatsen zijn er in Nederland met de naam Hoogeveen?
-
 LocatieServer vindt ook resultaten zonder _exacte_ match.
 
 Query parameters:
@@ -72,4 +70,35 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres&fl=weergavenaam, buurtnaam, score&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fq=type:adres&fl=weergavenaam,%20buurtnaam,%20score&rows=1)
 
+Is er eigenlijk ook in Sint Jansstraat in Zuid-Holland? Laten we dat eens uitzoeken.
 
+We breiden de `q` parameterwaarde uit met `provincienaam:Zuid-Holland` om aan te geven dat we alleen resultaten in deze provincie willen.
+
+Met `fq=type:weg` geven we aan dat we op zoek zijn naar wegen.
+
+Query parameters:
+``` 
+    q:     Sint Jansstraat AND provincienaam:Zuid-Holland
+    fq:    type:weg
+    fl:    weergavenaam, type, provincienaam, score
+    rows:  1 
+```
+
+Request:    
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat and type:weg and provincienaam:Zuid-Holland&fl=weergavenaam, type, provincienaam, score](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20and%20type:weg%20and%20provincienaam:Zuid-Holland&fl=weergavenaam,%20type,%20provincienaam,%20score)
+
+Dit gaat niet goed! We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland.
+Wat is er aan de hand? LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht tot provincies met 'Zuid' _of_ 'Holland' in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen.
+
+Query parameters:
+``` 
+    q:     Sint Jansstraat AND provincienaam:"Zuid-Holland"
+    fq:    type:weg
+    fl:    weergavenaam, type, provincienaam, score
+    rows:  1 
+```
+
+Request:    
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat and type:weg and provincienaam:"Zuid-Holland"&fl=weergavenaam, type, provincienaam, score](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20and%20type:weg%20and%20provincienaam:%22Zuid-Holland%22&fl=weergavenaam,%20type,%20provincienaam,%20score)
+
+Er is dus géén Sint Jansstraat in Zuid-Holland.
