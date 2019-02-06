@@ -27,36 +27,36 @@ Request:
 
 :arrow_forward: Wat valt je op aan de zoekresultaten die je terugkrijgt? 
 
-LocatieServer heeft tien zoekresultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe kan dit?
+LocatieServer heeft tien zoekresultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe kan dat?
 
-Naast inhoudelijke attributen, zijn er ook attributen die metadata bevatten. Het gaat om het objecttype (`type`) en de `bron`.
-
-Geldige waarden voor `type` zijn:
-
-* provincie,
-* gemeente,
-* woonplaats,
-* weg,
-* postcode,
-* adres,
-* perceel,
-* hectometerpaal,
-* wijk,
-* buurt,
-* waterschapsgrens,
-* appartementsrecht.
+LocatieServer zoekt in meerdere bronregistraties op verschillende objecttypes. Als we - zoals in ons voorbeeld - niet specifiek aangeven in welke `bron` we willen zoeken of op welk `type`, kunnen we allerlei soorten objecten terugkrijgen.
 
 Geldige waarden voor `bron` zijn:
 
-* BAG: Basisregistratie Adressen en Gebouwen,
-* NWB: Nationaal Wegen Bestand,
-* BAG/NWB: BAG openbare ruimtes die gekoppeld zijn met NWB wegen,
-* DKK: Digitale Kadastrale Kaart,
-* Bestuurlijke Grenzen,
-* CBS: Centraal Bureau voor de Statistiek,
-* HWH: Het Waterschapshuis.
+* `BAG`: Basisregistratie Adressen en Gebouwen,
+* `NWB`: Nationaal Wegen Bestand,
+* `BAG/NWB`: BAG openbare ruimtes die gekoppeld zijn met NWB wegen,
+* `DKK`: Digitale Kadastrale Kaart,
+* `Bestuurlijke Grenzen`,
+* `CBS`: Centraal Bureau voor de Statistiek,
+* `HWH`: Het Waterschapshuis.
 
-De eerste twee zoekresultaten van het vorige request waren wegen uit BAG/NWB.
+Geldige waarden voor `type` zijn:
+
+* `provincie`,
+* `gemeente`,
+* `woonplaats`,
+* `weg`,
+* `postcode`,
+* `adres`,
+* `perceel`,
+* `hectometerpaal`,
+* `wijk`,
+* `buurt`,
+* `waterschapsgrens`,
+* `appartementsrecht`.
+
+De eerste twee zoekresultaten van het vorige request waren dus wegen uit BAG/NWB. 
 
 Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen uit de BAG retourneert.
 
@@ -65,31 +65,30 @@ Met `rows=1` geven we aan dat we alleen het resultaat met de hoogste score wille
 Query parameters:
 ``` 
     q:     Sint Jansstraat 4 Groningen 
+    fl:    weergavenaam, buurtnaam, wijknaam, gemeentenaam, provincienaam, type, score
     fq:    type:adres AND bron:BAG
     rows:  1 
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fq=type:adres%20AND%20bron:BAG&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, buurtnaam, wijknaam, gemeentenaam, provincienaam, type, score&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20buurtnaam,%20wijknaam,%20gemeentenaam,%20provincienaam,%20type,%20score&fq=type:adres%20AND%20bron:BAG&rows=1)
 
-We kunnen `bron:BAG` ook weglaten. De BAG is immers de authentieke registratie voor adressen. Alle adressen die LocatieServer retourneert, komen uit de BAG.
-
-## Geometrie 
-
-Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. Wel zo overzichtelijk!
-
-        "centroide_ll":"POINT(6.57079049 53.21977555)",
-        "centroide_rd":"POINT(234055.579 582111.908)",
+We kunnen `bron:BAG` ook weglaten. Dat maakt voor het zoekresultaat niet uit. Adressen die LocatieServer retourneert, komen namelijk per definitie uit de BAG.
 
 ## Geometrie 
 
-Met de `fl` parameter beperken we het aantal attributen in het zoekresultaat. Wel zo overzichtelijk!
+Wat zijn de coördinaten van het adres dat LocatieServer heeft gevonden? Hiervoor raadplegen we het attribuut `centroide_ll` (WGS 84) of `centroide_rd`. 
 
-        "centroide_ll":"POINT(6.57079049 53.21977555)",
-        "centroide_rd":"POINT(234055.579 582111.908)",
+Query parameters:
+``` 
+    q:     Sint Jansstraat 4 Groningen 
+    fl:    weergavenaam, centroide_ll, centroide_rd, type
+    fq:    type:adres AND bron:BAG
+    rows:  1 
+```
 
-geometrie_ll en geometrie_rd
-
+Request:     
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, centroide_ll, centroide_rd, type&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=%20weergavenaam,%20buurtnaam,%20wijknaam,%20gemeentenaam,%20provincienaam,%20type,%20score&fq=type:adres%20AND%20bron:BAG&rows=1)
 
 ## Zoekresultaten vinden zonder exacte match
 
