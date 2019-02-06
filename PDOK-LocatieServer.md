@@ -160,7 +160,7 @@ Request:
 
 Dit gaat niet goed! We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland. Wat is er aan de hand?     
     
-LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht tot provincies met _Zuid_ __of__ _Holland_ in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen.
+LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht tot provincies met _Zuid_ <u>f</u> _Holland_ in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen.
 
 Query parameters:
 ``` 
