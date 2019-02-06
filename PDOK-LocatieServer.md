@@ -192,7 +192,7 @@ Query parameters:
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:"Den Bosch"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaats:%22Den%20Bosch%22&fq=type:woonplaats)
 
-LocatieServer weet dus dat _Den Bosch_ en _'s-Hertogenbosch_ verschillende namen zijn voor dezelfde woonplaats.
+LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonplaats wordt bedoeld.
 
 :arrow_forward: Maak een request om de woonplaatscode en de RD-coördinaten van Zuid-Hollandplein 1 in Den Haag uit de BAG op te halen.
 
