@@ -77,7 +77,7 @@ We kunnen `bron:BAG` ook weglaten. Dat maakt voor het zoekresultaat niet uit. Ad
 
 ## Geometrie 
 
-Wat zijn de coördinaten van het adres dat LocatieServer heeft gevonden? Hiervoor raadplegen we het attribuut `centroide_ll` (WGS 84) of `centroide_rd`. 
+Wat zijn de coördinaten van het adres dat LocatieServer heeft gevonden? Hiervoor raadplegen we het attribuut `centroide_ll` of `centroide_rd`. 
 
 Query parameters:
 ``` 
@@ -89,6 +89,10 @@ Query parameters:
 
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, centroide_ll, centroide_rd, type&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20type&fq=type:adres%20AND%20bron:BAG&rows=1)
+
+De geometrie is in [Well-Known Text (WKT)](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry) formaat. `centroide_ll` een punt in het WGS84 coördinatenstelsel, `centroide_rd` in RD New.
+
+
 
 ## Zoekresultaten vinden zonder exacte match
 
