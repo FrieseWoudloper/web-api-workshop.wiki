@@ -23,4 +23,5 @@
 
 * [ArcGIS services directory](https://geoservices.zuid-holland.nl/arcgis/rest/services)
 * [ArcGIS REST API documentatie](https://developers.arcgis.com/documentation/core-concepts/rest-api/)
+* [Documentatie LocatieServer](https://www.pdok.nl/restful-api?articleid=1984305)
 * [LocatieServer op GitHub](https://github.com/PDOK/locatieserver)
