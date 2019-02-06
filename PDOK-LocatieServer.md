@@ -90,8 +90,9 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, centroide_ll, centroide_rd, type&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20type&fq=type:adres%20AND%20bron:BAG&rows=1)
 
-De geometrie is in [Well-Known Text (WKT)](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry) formaat. `centroide_ll` een punt in het WGS84 coördinatenstelsel, `centroide_rd` in RD New.
+`centroide_ll` bevat een punt in het WGS84 coördinatenstelsel, `centroide_rd` in RD New. De geometrie is in [Well-Known Text (WKT)](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry) formaat. 
 
+:arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/) en verifieer of we de juiste coördinaten terug hebben gekregen.
 
 
 ## Zoekresultaten vinden zonder exacte match
