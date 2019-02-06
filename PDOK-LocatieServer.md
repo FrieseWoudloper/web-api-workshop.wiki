@@ -88,7 +88,7 @@ Query parameters:
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, centroide_ll, centroide_rd, type&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=%20weergavenaam,%20buurtnaam,%20wijknaam,%20gemeentenaam,%20provincienaam,%20type,%20score&fq=type:adres%20AND%20bron:BAG&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, centroide_ll, centroide_rd, type&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20type&fq=type:adres%20AND%20bron:BAG&rows=1)
 
 ## Zoekresultaten vinden zonder exacte match
 
