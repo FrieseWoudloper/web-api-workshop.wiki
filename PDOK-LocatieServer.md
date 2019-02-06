@@ -94,17 +94,20 @@ Request:
 
 :arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/) en verifieer of we de juiste coördinaten terug hebben gekregen.
 
+LocatieServer retourneert standaard alleen een centroÏde. We kunnen echter ook de volledige geometrie opvragen. Voor woonplaatsen krijg je dan een vlak, en voor wegen een lijn. 
+
 Query parameters:
 ``` 
     q:     Sint Jansstraat Groningen 
-    fl:    weergavenaam, centroide_ll, centroide_rd, geometry_ll, geometry_rd, type
+    fl:    weergavenaam, centroide_ll, centroide_rd, geometrie_ll, geometrie_rd, boundingbox_ll, boundingbox_rd, type
     fq:    type:weg
     rows:  1 
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat Groningen&fl=weergavenaam, centroide_ll, centroide_rd, geometry_ll, geometry_rd, type&fq=type:weg&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20type&fq=type:adres%20AND%20bron:BAG&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat Groningen&fl=weergavenaam, centroide_ll, centroide_rd, geometrie_ll, geometrie_rd, boundingbox_ll, boundingbox_rd, type&fq=type:weg&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20geometrie_ll,%20geometrie_rd,%20boundingbox_ll,%20boundingbox_rd,%20type&fq=type:weg&rows=1)
 
+:arrow_forward: Check de ligging van de Sint Jansstraat in [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/).
 
 ## Zoekresultaten vinden zonder exacte match
 
