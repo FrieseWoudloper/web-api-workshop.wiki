@@ -194,11 +194,11 @@ Request:
 
 LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonplaats wordt bedoeld.
 
-:arrow_forward: Maak een request om de woonplaatscode en de RD-coördinaten van Zuid-Hollandplein 1 in Den Haag uit de BAG op te halen.
+:arrow_forward: Maak een request om de woonplaatscode en coördinaten van Zuid-Hollandplein 1 in Den Haag uit de BAG op te halen.
 
 ## Zoeken naar objecten in de buurt
 
-Het is ook mogelijk om te zoeken naar objecten in de buurt van een specifieke locatie, bijvoorbeeld naar de dichtstbijzijnde hectometerpaal. De hectometerpalen komen uit het NWB. De locatie specificeren we met de parameters `lat`en `lon`. 
+We kunnen ook zoeken naar objecten in de buurt van een specifieke locatie, bijvoorbeeld naar de dichtstbijzijnde hectometerpaal. De hectometerpalen komen uit het Nationaal Wegen Bestand (NWB). De locatie specificeren we met de parameters `lat`en `lon`. 
 
 Query parameters:
 ``` 
@@ -213,4 +213,3 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
 
 :arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag met een request de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
-
