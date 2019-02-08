@@ -60,7 +60,9 @@ Geldige waarden voor `type` zijn:
 * `waterschapsgrens`,
 * `appartementsrecht`.
 
-De eerste twee zoekresultaten van het vorige request waren dus wegen uit BAG/NWB. 
+Naast adressen komen er in ons zoekresultaat ook wegen en postcodes voor.
+
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-2.png)
 
 Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen uit de BAG retourneert.
 
