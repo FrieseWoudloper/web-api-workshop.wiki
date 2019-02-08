@@ -47,5 +47,8 @@ Query parameters:
 
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c](https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c)
 
+De lookup service geeft ons alle informatie terug die we nodig hebben! 
+
+
 
 
