@@ -54,7 +54,7 @@ Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup
 * (PDOK viewer](https://www.pdok.nl/viewer/)
 * (BAG viewer)[https://bagviewer.kadaster.nl/lvbag/bag-viewer]
 
-De workshop repository bevat ook [voorbeeldcode](https://github.com/FrieseWoudloper/web-api-workshop/tree/master/viewer) van [Niene Boeijen](http://www.github.com/nieneb) voor het toepassen van de suggest en lookup service in een JavaScript web applicatie voor het zoeken naar woonplaats.
+:arrow_forward: Download en probeer de [voorbeeldcode](https://github.com/FrieseWoudloper/web-api-workshop/tree/master/viewer) van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.
 
 
 
