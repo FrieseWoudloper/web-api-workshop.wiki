@@ -153,9 +153,9 @@ Request:
 
 Is er eigenlijk ook in Sint Jansstraat in Zuid-Holland? Laten we dat eens uitzoeken.
 
-We breiden de `q` parameterwaarde uit met `provincienaam:Zuid-Holland` om aan te geven dat we alleen resultaten in deze provincie willen.
+Om aan te geven dat we alleen resultaten in Zuid-Holland willen, breiden we de waarde van `q` uit met `provincienaam:Zuid-Holland`.
 
-Met `fq=type:weg` geven we aan dat we op zoek zijn naar wegen.
+Met `fq=type:weg` geven we aan dat we alleen op zoek zijn naar wegen.
 
 Query parameters:
 ``` 
