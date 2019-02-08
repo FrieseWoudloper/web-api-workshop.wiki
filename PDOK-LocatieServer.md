@@ -1,6 +1,6 @@
 ## Zoeken op adres
 
-Laten we beginnen met een simpel request: zoeken op _Sint Jansstraat 4 Groningen_. 
+Laten we beginnen met een simpele bevraging: zoeken op _Sint Jansstraat 4 Groningen_. 
 
 De waarde van de parameter `q` bevat de tekst waarop we willen zoeken. In dit geval het adres van het provinciehuis in Groningen.
 
