@@ -228,4 +228,5 @@ Request:
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-06.png)
 
-:arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
+:arrow_forward: Zoek nu zelf uit welke wegen er rondom het Binnenhof liggen. 
+:arrow_forward: Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (`lat=52.080`, `lon=4.313`).
