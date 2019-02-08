@@ -13,3 +13,5 @@ Er zijn drie _endpoints_:
 * `suggest`: voor het interactief zoeken naar locaties, bijvoorbeeld voor _autocomplete_ functionaliteit in zoekscherm van een webapplicatie,
 * `lookup`: voor het opvragen van gedetailleerde informatie over één object op basis van een identificatienummer.
 
+:arrow_right: Ga door naar [[free]].
+
