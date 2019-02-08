@@ -26,20 +26,26 @@ Query parameters:
 
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan&fq=type:adres)
 
-Het is ook mogelijk om alleen te zoeken op adressen binnen de provincie Groningen:
+Het is ook mogelijk om alleen te zoeken op adressen binnen de stad Groningen:
 
 Query parameters:
 ``` 
-    q:     Jan AND provincienaam:Groningen
+    q:     Sint Jan 4 AND woonplaatsnaam:Groningen
     fq:    type:adres
 ```
 
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan AND provincienaam:Groningen&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan%20AND%20provincienaam:Groningen&fq=type:adres)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Sint Jan 4 AND woonplaatsnaam:Groningen&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Sint%20Jan%204%20AND%20woonplaatsnaam:Groningen&fq=type:adres)
 
-We kunnen in ons request alle parameters gebruiken die we eerder ook zagen bij de free service.    
-De zoekresultaten zijn echter veel beknopter dan bij de free service. Ieder resultaat bevat een ID waarmee je detailinformatie over het gevonden object kunt opvragen bij de lookup service.
+We kunnen in ons request alle parameters gebruiken die we eerder ook zagen bij de free service. De zoekresultaten zijn echter veel beknopter dan bij de free service. Ieder resultaat bevat een identificatienummer waarmee je detailinformatie over het gevonden object kunt opvragen bij de lookup service.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-12.png) 
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-13.png) 
+
+Query parameters:
+``` 
+    ID:     adr-ddd2067f9f58de177db654e421cee64c
+```
+
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c](https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c)
 
 
 
