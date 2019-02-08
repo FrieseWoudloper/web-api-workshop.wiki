@@ -189,7 +189,7 @@ Er is dus géén Sint Jansstraat in Zuid-Holland.
 
 LocatieServer negeert leestekens, diakrieten en hoofdletters. Straatnamen kunnen worden ingekort en postcodes mogen wel of geen spatie hebben, het maakt LocatieServer niet uit. 
 
-LocatieServer heeft nog meer handigheidjes: Voor een aantal woonplaatsen kent LocatieServer synoniemen.
+LocatieServer heeft nog meer handigheidjes. Voor een aantal woonplaatsen kent LocatieServer bijvoorbeeld synoniemen.
 
 Query parameters:
 ``` 
@@ -203,7 +203,7 @@ Request:
 
 LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonplaats wordt bedoeld.
 
-:arrow_forward: Maak een request om de woonplaatscode en coördinaten van Zuid-Hollandplein 1 in Den Haag uit de BAG op te halen.
+:arrow_forward: Probeer nu zelf de woonplaatscode en coördinaten van Zuid-Hollandplein 1 in Den Haag op te vragen uit de BAG.
 
 ## Zoeken naar objecten in de buurt
 
