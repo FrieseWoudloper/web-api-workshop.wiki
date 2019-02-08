@@ -51,8 +51,8 @@ De lookup service geeft ons alle informatie terug die we nodig hebben!
 
 Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup service:
 
-* (PDOK viewer](https://www.pdok.nl/viewer/)
-* (BAG viewer)[https://bagviewer.kadaster.nl/lvbag/bag-viewer]
+* [PDOK viewer](https://www.pdok.nl/viewer/)
+* [BAG viewer](https://bagviewer.kadaster.nl/lvbag/bag-viewer)
 
 :arrow_forward: Download en probeer de [voorbeeldcode](https://github.com/FrieseWoudloper/web-api-workshop/tree/master/viewer) van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.
 
