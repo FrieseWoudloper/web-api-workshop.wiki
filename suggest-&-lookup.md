@@ -1,6 +1,42 @@
 De suggest service geeft ons de mogelijkheid om de gebruikersvriendelijkheid van web applicaties te verbeteren. Met de service kunnen we een gebruiker die een zoekterm intypt namelijk interactief suggesties geven. In onderstaande afbeelding zien we een voorbeeld. 
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-10.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-11.png)
 
 De suggest service en lookup service worden eigenlijk altijd samen gebruikt. Zodra de gebruiker een keuze heeft gemaakt uit de lijst met suggesties van de suggest service, haalt de lookup service de detailinformatie op.
+
+Laten we opnieuw op zoek gaan naar _Sint Jansstraat 4 Groningen, maar ditmaal met behulp van de suggest service.
+
+Query parameters:
+``` 
+    q:     Jan
+```
+
+Request:     
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan)
+
+In het zoekresultaat zien we woonplaatsen en wegen staan. We kunnen dezelfde parameters als bij de free service gebruiken om nauwkeuriger aan te geven wat voor type objecten we terug willen krijgen.
+
+We kunnen bijvoorbeeld alleen zoeken op adressen:
+
+Query parameters:
+``` 
+    q:     Jan
+    fq:    type:adres
+```
+
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan&fq=type:adres)
+
+Het is ook mogelijk om alleen te zoeken op adressen binnen de provincie Groningen:
+
+Query parameters:
+``` 
+    q:     Jan AND provincienaam:Groningen
+    fq:    type:adres
+```
+
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan AND provincienaam:Groningen&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan%20AND%20provincienaam:Groningen&fq=type:adres)
+
+
+
+
 
