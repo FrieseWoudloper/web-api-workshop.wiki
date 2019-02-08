@@ -14,7 +14,7 @@ Request:
 
 :arrow_forward: Stuur bovenstaand request naar LocatieServer en bekijk het antwoord dat je terugkrijgt. 
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/locatieserver-1.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-1.png)
 
 Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl`.
 
