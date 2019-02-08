@@ -232,4 +232,4 @@ Request:
 :arrow_forward: Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (`lat=52.080`, `lon=4.313`).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e4/Guicciardini_Binnenhof.jpg)    
-Kaart: Het Binnenhof, circa 1600, door Lodovico Guicciardini.
+_Het Binnenhof, circa 1600, door Lodovico Guicciardini_
