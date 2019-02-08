@@ -224,8 +224,8 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
 
 :arrow_forward: Verifieer op [HMpaal.nl](http://www.HMpaal.nl) of we de juiste hectometerpaal hebben gevonden.
->Let op: LocatieServer retourneert het aantal hectometers vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven!
+>Let op: het hectometerpunt in het zoekresultaat is uitgedrukt als het aantal _hectometers_ vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven!
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-04.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-05.png)
 
 :arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
