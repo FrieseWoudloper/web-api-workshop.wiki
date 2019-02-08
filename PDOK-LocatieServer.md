@@ -78,7 +78,7 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, buurtnaam, wijknaam, gemeentenaam, provincienaam, type, score&fq=type:adres AND bron:BAG&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20buurtnaam,%20wijknaam,%20gemeentenaam,%20provincienaam,%20type,%20score&fq=type:adres%20AND%20bron:BAG&rows=1)
 
-We kunnen `bron:BAG` ook weglaten. Dat maakt voor het zoekresultaat niet uit. Adressen die LocatieServer retourneert, komen namelijk per definitie uit de BAG.
+We kunnen `bron:BAG` ook weglaten. Dat maakt voor het zoekresultaat niet uit. De adressen die LocatieServer teruggeeft, komen namelijk per definitie uit de BAG.
 
 ## Geometrie 
 
