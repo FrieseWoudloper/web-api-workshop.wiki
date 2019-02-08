@@ -234,3 +234,5 @@ Request:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e4/Guicciardini_Binnenhof.jpg)    
 _Het Binnenhof, circa 1600, door Lodovico Guicciardini._
+
+> Sinds vorig jaar heeft LocatieServer ook een _reverse_ geocoder. We kunnen de laatste twee vragen ook hiermee beantwoorden. Het zoekresultaat bevat dan ook de afstand van het punt tot het gevonden object. Meer informatie over de reverse geocoder vind je in de [API documentatie](http://geodata.nationaalgeoregister.nl/locatieserver/revgeo).
