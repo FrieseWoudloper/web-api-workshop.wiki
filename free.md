@@ -236,3 +236,11 @@ Request:
 _Het Binnenhof, circa 1600, door Lodovico Guicciardini._
 
 > Sinds vorig jaar heeft LocatieServer ook een _reverse_ geocoder. We kunnen de laatste twee vragen ook hiermee beantwoorden. Het zoekresultaat bevat dan ook de afstand van het punt tot het gevonden object. Meer informatie over de reverse geocoder vind je in de [API documentatie](http://geodata.nationaalgeoregister.nl/locatieserver/revgeo).
+
+## Toepassingen van de free service
+
+Voorbeelden van het gebruik van de free service van LocatieServer:
+* [PDOK BAG Geocoder plugin voor QGIS]
+* [Excel-bestand voor geocoderen](https://www.pleio.nl/file/download/57897511) van [Jeroen Baltussen](https://www.linkedin.com/in/jeroenbaltussen/)
+* [PDOKLocatieServer template voor FME Desktop](https://hub.safe.com/templates/pdoklocatiserver) van [Itay Bar-on](https://www.linkedin.com/in/etlsolution/)
+* [Excel E-Maps PDOK](https://www.element.nl/2017/08/17/pdok-kaart-excel-e-maps/)
