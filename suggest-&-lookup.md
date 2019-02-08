@@ -24,6 +24,7 @@ Query parameters:
     fq:    type:adres
 ```
 
+Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan&fq=type:adres)
 
 Het is ook mogelijk om alleen te zoeken op adressen binnen de stad Groningen:
@@ -34,6 +35,7 @@ Query parameters:
     fq:    type:adres
 ```
 
+Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Sint Jan 4 AND woonplaatsnaam:Groningen&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Sint%20Jan%204%20AND%20woonplaatsnaam:Groningen&fq=type:adres)
 
 We kunnen in ons request alle parameters gebruiken die we eerder ook zagen bij de free service. De zoekresultaten zijn echter veel beknopter dan bij de free service. Ieder resultaat bevat een identificatienummer waarmee je detailinformatie over het gevonden object kunt opvragen bij de lookup service.
@@ -45,6 +47,7 @@ Query parameters:
     ID:     adr-ddd2067f9f58de177db654e421cee64c
 ```
 
+Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c](https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c)
 
 De lookup service geeft ons alle informatie terug die we nodig hebben! 
@@ -55,6 +58,3 @@ Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup
 * [BAG viewer](https://bagviewer.kadaster.nl/lvbag/bag-viewer)
 
 :arrow_forward: Download en probeer de [voorbeeldcode](https://github.com/FrieseWoudloper/web-api-workshop/tree/master/viewer) van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.
-
-
-
