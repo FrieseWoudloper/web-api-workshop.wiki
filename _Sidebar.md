@@ -15,7 +15,6 @@
 
 1. [[PDOK LocatieServer]]
     * free 
-    * [[Reverse geocoder]]
     * suggest & lookup
 
 1. [[BAG REST API]]
