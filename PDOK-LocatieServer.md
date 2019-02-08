@@ -207,7 +207,9 @@ LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonpl
 
 ## Zoeken naar objecten in de buurt
 
-We kunnen ook zoeken naar objecten in de buurt van een specifieke locatie, bijvoorbeeld naar de dichtstbijzijnde hectometerpaal. De hectometerpalen komen uit het Nationaal Wegen Bestand (NWB). De locatie specificeren we met de parameters `lat`en `lon`. 
+We kunnen ook zoeken naar objecten in de buurt van een specifieke locatie, bijvoorbeeld naar de dichtstbijzijnde hectometerpaal. De hectometerpalen komen uit het Nationaal Wegen Bestand (NWB). De locatie specificeren we met `lat`en `lon`. 
+
+In onderstaand voorbeeld zijn we op zoek naar een hectometerpaal langs de A7 vlak voor de stad Groningen.
 
 Query parameters:
 ``` 
@@ -220,5 +222,10 @@ Query parameters:
 
 Request:    
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
+
+:arrow_forward: Verifieer op [HMpaal.nl](http://www.HMpaal.nl) of we de juiste hectometerpaal hebben gevonden.
+>Let op: LocatieServer retourneert het aantal hectometers vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven!
+
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-04.png)
 
 :arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
