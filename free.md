@@ -245,4 +245,5 @@ Voorbeelden van het gebruik van de free service van LocatieServer:
 * [Excel-bestand voor geocoderen](https://www.pleio.nl/file/download/57897511) van [Jeroen Baltussen](https://www.linkedin.com/in/jeroenbaltussen/)
 * [Excel E-Maps PDOK](https://www.element.nl/2017/08/17/pdok-kaart-excel-e-maps/)
 
+
 :arrow_right: Ga door naar het deel over de [[suggest en lookup]] services van LocatieServer.
