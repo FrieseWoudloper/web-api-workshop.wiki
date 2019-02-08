@@ -92,7 +92,8 @@ Request:
 
 `centroide_ll` bevat een punt in het WGS84 coördinatenstelsel, `centroide_rd` in RD New. De geometrie is in [Well-Known Text (WKT)](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry) formaat. 
 
-:arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/) en verifieer of we de juiste coördinaten terug hebben gekregen.
+:arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/)
+:arrow_forward: Verifieer of we de juiste coördinaten terug hebben gekregen.
 
 LocatieServer retourneert standaard alleen een centroïde. We kunnen echter ook de volledige geometrie opvragen. Voor woonplaatsen krijg je dan een vlak, en voor wegen een lijn. 
 
