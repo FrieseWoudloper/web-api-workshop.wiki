@@ -18,20 +18,21 @@ Het eerste zoekresultaat is:
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-1.png)
 
-Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl`.
+Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl` en het aantal rijen met `rows`.
 
 Query parameters:
 ``` 
     q:     Sint Jansstraat 4 Groningen
-    fl:    weertgavenaam, type
+    fl:    weertgavenaam, type'
+    rows:  5
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, type](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20type)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, type&rows=5](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20type&rows=5)
 
 :arrow_forward: Wat valt je op aan de zoekresultaten die je terugkrijgt? 
 
-LocatieServer heeft tien zoekresultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe kan dat?
+LocatieServer heeft vijf zoekresultaten teruggestuurd. Ieder resultaat heeft een score. Het resultaat met de hoogste score staat bovenaan. Het is een weg, en niet het adres waar we naar op zoek waren! Dat verschijnt pas als derde in de lijst. Hoe kan dat?
 
 LocatieServer zoekt in meerdere bronregistraties op verschillende objecttypes. Als we - zoals in ons voorbeeld - niet specifiek aangeven in welke `bron` we willen zoeken of op welk `type`, kunnen we allerlei soorten objecten terugkrijgen.
 
