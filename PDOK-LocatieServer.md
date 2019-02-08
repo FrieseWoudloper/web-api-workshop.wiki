@@ -226,6 +226,6 @@ Request:
 :arrow_forward: Verifieer op [HMpaal.nl](http://www.HMpaal.nl) of we de juiste hectometerpaal hebben gevonden.
 >Let op: het hectometerpunt in het zoekresultaat is uitgedrukt als het aantal _hectometers_ vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven!
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-05.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-06.png)
 
 :arrow_forward: Wat voor wegen liggen er eigenlijk rondom het Binnenhof? Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (breedtegraad 52.080, lengtegraad 4.313)
