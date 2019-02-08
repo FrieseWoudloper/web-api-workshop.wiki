@@ -16,7 +16,7 @@ Request:
 
 Het eerste zoekresultaat is:
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-1.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-01.png)
 
 Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl` en het aantal rijen met `rows`.
 
@@ -63,11 +63,9 @@ Geldige waarden voor `type` zijn:
 
 Naast adressen komen er in ons zoekresultaat ook wegen en postcodes voor.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-2.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-02.png)
 
-Met `fq` kunnen we een filter query opgeven. Het default filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. We kunnen ook zelf een filter opgeven en afdwingen dat LocatieServer alleen adressen uit de BAG retourneert.
-
-Met `rows=1` geven we aan dat we alleen het resultaat met de hoogste score willen ontvangen.
+Met `fq` kunnen we een filter opgeven. Het standaard filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. LocatieServer zoekt standaard dus naar gemeenten, woonplaatsen, wegen, postcodes en adressen. Door het filter aan te passen, kunnen we afdwingen dat LocatieServer alleen adressen teruggeeft in het zoekresultaat.
 
 Query parameters:
 ``` 
