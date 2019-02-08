@@ -14,8 +14,8 @@
     * [[Grote daken]]
 
 1. [[PDOK LocatieServer]]
-    * [[free]] 
-    * [[suggest & lookup]]
+    * [[free service | free]] 
+    * [[suggest & lookup service | suggest & lookup]]
 
 1. [[BAG REST API]]
 
