@@ -97,8 +97,7 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen&fl=weergavenaam, centroide_ll, centroide_rd, type&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20type&fq=type:adres&rows=1)
 
-:arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/)
-
+:arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/)    
 :arrow_forward: Verifieer of we de juiste coördinaten terug hebben gekregen.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-03.png)
