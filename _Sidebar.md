@@ -15,7 +15,7 @@
 
 1. [[PDOK LocatieServer]]
     * [[free]] 
-    * [[suggest & lookup | suggest-en-lookup]]
+    * [[suggest & lookup | suggest-%26-lookup]]
 
 1. [[BAG REST API]]
 
