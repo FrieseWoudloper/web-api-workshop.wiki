@@ -228,8 +228,7 @@ Request:
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-06.png)
 
-
-:arrow_forward: Zoek nu zelf uit welke wegen er rondom het Binnenhof liggen.      
+   
 :arrow_forward: Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (`lat=52.080`, `lon=4.313`).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e4/Guicciardini_Binnenhof.jpg)    
