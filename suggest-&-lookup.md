@@ -1,3 +1,6 @@
-Het suggest endpoint
+De suggest service geeft ons de mogelijkheid om de gebruikersvriendelijkheid van web applicaties te verbeteren. Met de service kunnen we een gebruiker die een zoekterm intypt namelijk interactief suggesties geven. In onderstaande afbeelding zien we een voorbeeld. 
 
-Deze service is bedoeld voor het vinden van suggesties voor verschillende geo-referentieobjecten o.b.v. een opgegeven zoekterm. Deze service is specifiek bedoeld om te implementeren in combinatie met de lookup service in een zoekveld voor geo-referentieobjecten in een applicatie. In het zoekveld zullen dan steeds op basis van het al insuggesgetypte deel van de zoekterm enkele suggesties worden gegeven voor mogelijk gezochte objecten (wegen, adressen, plaatsen, gebieden e.d.). De lijst wordt verkort of meer exact naarmate een groter deel van het gezochte object wordt ingetypt. Vervolgens kan het gezochte object worden gekozen, waarna met behulp van de lookup service de details van het object worden opgehaald.
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-10.png)
+
+De suggest service en lookup service worden eigenlijk altijd samen gebruikt. Zodra de gebruiker een keuze heeft gemaakt uit de lijst met suggesties van de suggest service, haalt de lookup service de detailinformatie op.
+
