@@ -2,7 +2,7 @@ De suggest service geeft ons de mogelijkheid om de gebruikersvriendelijkheid van
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-11.png)
 
-:arrow_forward: Open de [PDOK-viewer](https://www.pdok.nl/viewer/) en probeer het uit met een willekeurige zoekopdracht.
+:arrow_forward: Open de [PDOK-viewer](https://www.pdok.nl/viewer/) en probeer het zelf uit met een willekeurige zoekopdracht.
 
 De suggest service en lookup service worden eigenlijk altijd samen gebruikt. Zodra de gebruiker een keuze heeft gemaakt uit de lijst met suggesties van de suggest service, haalt de lookup service de detailinformatie op.
 
