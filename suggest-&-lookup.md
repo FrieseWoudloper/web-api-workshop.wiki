@@ -6,7 +6,7 @@ De suggest service geeft ons de mogelijkheid om de gebruikersvriendelijkheid van
 
 :arrow_forward: Open de [PDOK-viewer](https://www.pdok.nl/viewer/) en probeer het zelf uit met een willekeurige zoekopdracht.
 
-## Suggesties voor zoeken op een adres
+## Suggesties bij het zoeken naar een adres
 
 Laten we opnieuw op zoek gaan naar _Sint Jansstraat 4 Groningen, maar ditmaal met behulp van de suggest service.
 
