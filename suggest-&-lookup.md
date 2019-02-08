@@ -1,10 +1,12 @@
+## Suggest service voor interactief zoeken
+
 De suggest service geeft ons de mogelijkheid om de gebruikersvriendelijkheid van web applicaties te verbeteren. Met de service kunnen we een gebruiker die een zoekterm intypt namelijk interactief suggesties geven. In onderstaande afbeelding zien we een voorbeeld. 
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-11.png)
 
 :arrow_forward: Open de [PDOK-viewer](https://www.pdok.nl/viewer/) en probeer het zelf uit met een willekeurige zoekopdracht.
 
-De suggest service en lookup service worden eigenlijk altijd samen gebruikt. Zodra de gebruiker een keuze heeft gemaakt uit de lijst met suggesties van de suggest service, haalt de lookup service de detailinformatie op.
+## Suggesties voor zoeken op een adres
 
 Laten we opnieuw op zoek gaan naar _Sint Jansstraat 4 Groningen, maar ditmaal met behulp van de suggest service.
 
@@ -44,6 +46,10 @@ We kunnen in ons request alle parameters gebruiken die we eerder ook zagen bij d
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-13.png) 
 
+## Detailinformatie opvragen met de lookup service
+
+De suggest service en lookup service worden eigenlijk altijd samen gebruikt. Zodra de gebruiker een keuze heeft gemaakt uit de lijst met suggesties van de suggest service, halen we met de lookup service de detailinformatie van het object op.
+
 Query parameters:
 ``` 
     ID:     adr-ddd2067f9f58de177db654e421cee64c
@@ -53,6 +59,8 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c](https://geodata.nationaalgeoregister.nl/locatieserver/v3/lookup?id=adr-ddd2067f9f58de177db654e421cee64c)
 
 De lookup service geeft ons alle informatie terug die we nodig hebben! 
+
+# Toepassingen van de suggest en lookup service
 
 Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup service:
 
