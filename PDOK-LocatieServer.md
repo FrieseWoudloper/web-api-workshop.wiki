@@ -183,7 +183,8 @@ Request:
 
 Er is dus géén Sint Jansstraat in Zuid-Holland.
 
-:arrow_forward: Zoek nu zelf via een request uit hoe vaak de woonplaatsnaam _Hoogeveen_ voorkomt in Nederland. In welke provincie(s) ligt Hoogeveen?
+:arrow_forward: Probeer zelf uit te zoeken hoe vaak de woonplaatsnaam _Hoogeveen_ voorkomt in Nederland.     
+:arrow_forward: In welke provincie(s) ligt Hoogeveen?
 
 ## Zoeken met behulp van synoniemen
 
