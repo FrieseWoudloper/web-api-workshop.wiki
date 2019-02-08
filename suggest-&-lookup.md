@@ -36,7 +36,10 @@ Query parameters:
 
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan AND provincienaam:Groningen&fq=type:adres](https://geodata.nationaalgeoregister.nl/locatieserver/v3/suggest?q=Jan%20AND%20provincienaam:Groningen&fq=type:adres)
 
+We kunnen in ons request alle parameters gebruiken die we eerder ook zagen bij de free service.    
+De zoekresultaten zijn echter veel beknopter dan bij de free service. Ieder resultaat bevat een ID waarmee je detailinformatie over het gevonden object kunt opvragen bij de lookup service.
 
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-12.png) 
 
 
 
