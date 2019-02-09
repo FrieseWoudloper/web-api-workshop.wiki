@@ -1,6 +1,6 @@
 Zuid-Holland beheert en publiceert haar geografische informatie met software van leverancier ESRI. Deze software bestaat uit veel verschillende onderdelen, die samen ArcGIS worden genoemd.
 
-De [ArcGIS REST API](https://developers.arcgis.com/rest/) geeft toegang tot de gegevens en functionaliteit in de ArcGIS software. De ArcGIS REST API wordt bijvoorbeeld veel gebruikt voor interactieve kaarten op [ArcGIS Online](https://www.esri.com/nl-nl/arcgis/products/arcgis-online/overview).
+De [ArcGIS REST API](https://developers.arcgis.com/rest/) geeft toegang tot de gegevens in en functionaliteit van de ArcGIS software. De ArcGIS REST API wordt bijvoorbeeld veel gebruikt voor interactieve kaarten op [ArcGIS Online](https://www.esri.com/nl-nl/arcgis/products/arcgis-online/overview).
 
 De ArcGIS REST API is echter niet alleen geschikt voor het tonen van gegevens in een kaart. Je kunt de API ook gebruiken om de ruwe gegevens op te vragen, selecties te maken of statistieken te berekenen. Daar hoef je niet per se ESRI software voor te gebruiken. Dat kan ook in JavaScript, Power BI, R of Tableau.   
 
