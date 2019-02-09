@@ -72,3 +72,5 @@ Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup
 De workshop repository bevat voorbeeldcode van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.   
   
 :arrow_forward: Probeer de [voorbeeldcode](https://github.com/FrieseWoudloper/web-api-workshop/tree/master/viewer) van Niene zelf uit.
+
+:arrow_right: Ga door naar het deel over de [[PDOK REST API's]].
