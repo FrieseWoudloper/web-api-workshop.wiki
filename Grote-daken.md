@@ -46,8 +46,7 @@ Daar zie je staan:
 Merk bovendien op dat voor het laatste dak in het JSON bestand geldt: `OBJECTID = 1000`.
 
 Wat is er aan de hand?     
-Er is een limiet aan het aantal features dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
-Het antwoord van de server bevat dus niet alle features in de layer!     
+Er is een limiet aan het aantal features dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000. Het antwoord van de server bevat dus niet alle features in de layer!     
 Wat is dan het totaal aantal features in de layer?   
 
 ## Totaal aantal grote daken
