@@ -19,6 +19,8 @@
 
 1. [[PDOK REST API's]]
 
+1. Dataloket API
+
 ## **Handige links**
 
 * [ArcGIS services directory](https://geoservices.zuid-holland.nl/arcgis/rest/services)
