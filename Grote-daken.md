@@ -164,7 +164,7 @@ Hoeveel grote daken zijn er binnen een straal van één kilometer van het Binnen
 
 Ook dit is een voorbeeld van een ruimtelijke analyse die we met een request kunnen laten uitvoeren.
 
-We specificeren de locatie van het Binnenhof met behulp van de parameters `geometryType`, `geometry` en `inSR`, zoals we dat in een vorige oefening ook deden.
+We specificeren de locatie van het Binnenhof met behulp van de parameters `geometryType`, `geometry` en `inSR`, zoals we dat in de vorige oefening ook deden.
 
 De straal van de cirkel waarbinnen we willen zoeken, geven we op in de parameterwaarde voor `distance`. 
 
