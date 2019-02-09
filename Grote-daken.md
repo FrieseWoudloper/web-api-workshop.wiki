@@ -1,4 +1,4 @@
-In het volgende deel van de workshop zijn we op zoek naar informatie over grote daken. De Zonnewijzer service bevat ook een layer met grote daken.
+In het volgende deel van de workshop zijn we op zoek naar informatie over grote daken. Ook hiervoor kunnen we de Zonnewijzer service raadplegen. De service bevat namelijk ook een layer _Grote daken [meer dan 180 panelen]_.
  
 De request URL is als volgt opgebouwd: `[URL Zonnewijzer service]/[layer ID]/[operation]`.     
 
