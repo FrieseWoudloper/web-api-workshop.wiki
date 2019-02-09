@@ -1,7 +1,7 @@
 PDOK ontsluit de volgende basisregistraties via een REST API:
-* Basisregistratie Adressen en Gebouwen (BAG)
-* Basisregistratie Kadaster (BRK)
-* Basisregistratie Topografie (BRT)
+* Basisregistratie Adressen en Gebouwen (BAG),
+* Basisregistratie Kadaster (BRK),
+* Basisregistratie Topografie (BRT).
 
 Met de REST API kun je bijvoorbeeld alle objecten binnen een bepaald gebied opvragen. Dat is functionaliteit die LocatieServer niet heeft.
 
@@ -16,9 +16,9 @@ Header parameter:
 
 In deze workshop besteden we verder geen aandacht aan de PDOK REST API's. PDOK heeft echter uitstekende documentatie en voorbeelden, waarmee je snel zelf aan de slag kunt:
 
-* BAG REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1948911) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/83b03ea0cf19e5c1edb0)
-* BRK REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1949811) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/36570d24a7d530b74f08)
-* BRT REST API [documentatie](https://brt.basisregistraties.overheid.nl/restful-api?articleid=1930029) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/303dd233bef728dfea71)
+* BAG REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1948911) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/83b03ea0cf19e5c1edb0),
+* BRK REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1949811) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/36570d24a7d530b74f08),
+* BRT REST API [documentatie](https://brt.basisregistraties.overheid.nl/restful-api?articleid=1930029) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/303dd233bef728dfea71).
 
 Mocht je hiermee tijdens de workshop aan de slag willen en nog geen token hebben, dan is een tijdelijk token beschikbaar.
 
