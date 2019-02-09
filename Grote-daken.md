@@ -76,7 +76,7 @@ Voor paginering maken we gebruik van de parameters `orderByFields`, `resultOffse
 
 Met `orderByFields` sorteren we de features op `OBJECTID`. Dit is de standaardinstelling. We kunnen de parameter dus ook weglaten.    
 
-Daarna geven we met `resultOffset` aan wat het volgnummer is van de eerste rij die opgehaald moet worden.    
+Daarna geven we met `resultOffset` aan wat het volgnummer is van de eerste feature die opgehaald moet worden.    
 
 Met `recordCount` specificeren we hoeveel features het request maximaal retourneert. Bij paginering is dit meestal gelijk aan het maximum aantal features dat de service retourneert.
 
@@ -103,7 +103,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 :arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat kun je hieruit afleiden?
 
-`exceededTransferLimit=true` betekent dat we nog niet bij de laatste feature zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste rij op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
+`exceededTransferLimit=true` betekent dat we nog niet bij de laatste feature zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste feature op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle features op te halen die voldoen aan de query.
 
