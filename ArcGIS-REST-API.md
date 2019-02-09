@@ -8,9 +8,7 @@ De ArcGIS REST API bestaat uit een verzameling web services. Elke webservice bie
 
 De services directory geeft een overzicht van alle beschikbare webservices
 
-:arrow_forward: Bekijk de services directory van Zuid-Holland. De hyperlink is https://geoservices.zuid-holland.nl/arcgis/rest/services. 
-
-:arrow_forward: Blader door de mappen om een indruk te krijgen van de gegevens die we via de ArcGIS REST API kunnen opvragen.
+:arrow_forward: Bekijk de services directory van Zuid-Holland om een indruk te krijgen van de gegevens die we via de ArcGIS REST API kunnen opvragen. De hyperlink is https://geoservices.zuid-holland.nl/arcgis/rest/services. 
 
 Als je meer wilt weten over de services directory, lees dan [Using the Services Directory](https://developers.arcgis.com/rest/services-reference/using-the-services-directory.htm) of [Get started with the services directory](https://developers.arcgis.com/rest/services-reference/get-started-with-the-services-directory.htm)
 
