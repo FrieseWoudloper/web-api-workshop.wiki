@@ -14,7 +14,7 @@ Header parameter:
     X-Api-Key:    vul hier het token in 
 ```` 
 
-In deze workshop besteden we verder geen aandacht aan de PDOK REST API's. PDOK stelt echter uitstekende documentatie en voorbeelden beschikbaar, waarmee je snel zelf aan de slag kunt.
+In deze workshop besteden we verder geen aandacht aan de PDOK REST API's. PDOK heeft echter uitstekende documentatie en voorbeelden, waarmee je snel zelf aan de slag kunt:
 
 * BAG REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1948911) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/83b03ea0cf19e5c1edb0)
 * BRK REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1949811) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/36570d24a7d530b74f08)
