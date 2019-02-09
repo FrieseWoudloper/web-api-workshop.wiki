@@ -229,3 +229,7 @@ Request:
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
 
 :arrow_forward: Wat is het maximale vermogen dat er opgewekt kan worden met zonnepanelen op de grote daken tussen de intercity stations in Den Haag?
+
+Tot zover het deel van de workshop over de ArcGIS REST API. Tot nu toe hebben we de API alleen gebruikt voor het opvragen van gegevens en het uitvoeren van eenvoudige analyses. Maar de API kan veel meer. We kunnen ook gegevens wijzigen, meer complexe analyses uitvoeren, locaties geocoderen en beheertaken uitvoeren. Raadpleeg voor meer informatie de [ArcGIS REST API documentatie](https://developers.arcgis.com/documentation/core-concepts/rest-api/).
+
+:arrow_right: Ga door naar het volgende onderdeel van de workshop over de [[PDOK LocatieServer]].
