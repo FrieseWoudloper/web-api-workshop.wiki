@@ -12,7 +12,9 @@ Het ID van de layer met de energieproductie door kleinverbruikers is 3.
 
 :arrow_forward: Verifieer het ID door de URL van de Zonnewijzer service te openen.
 
-We willen alleen maar gegevens opvragen, en geen wijzigingen doorvoeren. We willen een query doen. In ESRI taal: de _operation_ die we willen uitvoeren is een `query`.
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-09.png)   
+
+We willen alleen maar gegevens opvragen, en geen wijzigingen doorvoeren. We willen een query doen. De _operation_ die we willen uitvoeren is een `query`.
 
 De URL voor onze requests wordt dan uiteindelijk:     
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query
