@@ -113,7 +113,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 ## Grootste en kleinste dak
 
-Wat zijn het grootste en kleinste dak in de dataset?
+Wat zijn het grootste en kleinste dak in de layer?
 
 Query parameters:    
 
