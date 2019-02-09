@@ -8,7 +8,7 @@ De suggest service geeft ons de mogelijkheid om de gebruikersvriendelijkheid van
 
 ## Suggesties bij het zoeken naar een adres
 
-Laten we opnieuw op zoek gaan naar _Sint Jansstraat 4 Groningen, maar ditmaal met behulp van de suggest service.
+Laten we opnieuw op zoek gaan naar _Sint Jansstraat 4 Groningen_, maar ditmaal met behulp van de suggest service.
 
 Query parameters:
 ``` 
