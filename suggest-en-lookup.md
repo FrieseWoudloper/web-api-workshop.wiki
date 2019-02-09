@@ -66,6 +66,8 @@ Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup
 
 * [PDOK viewer](https://www.pdok.nl/viewer/)
 * [BAG viewer](https://bagviewer.kadaster.nl/lvbag/bag-viewer)
+* [Ruimtelijkeplannen.nl](https://www.ruimtelijkeplannen.nl/viewer)
+* [nlgeocoder package voor R](https://cran.r-project.org/web/packages/nlgeocoder/index.html)
 
 De workshop repository bevat voorbeeldcode van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.   
   
