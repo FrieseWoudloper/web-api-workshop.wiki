@@ -26,15 +26,17 @@ Hierna volgt een aantal voorbeelden van requests. Je kunt de requests in de brow
 
 ## Dataset met alle attributen en geometrie in GeoJSON 
 
-In ons eerste request vragen we de hele dataset op, alle rijen en alle attributen. De geometrie willen we in GeoJSON. GeoJSON is een handig, omdat veel software er standaard ondersteuning voor biedt. Dat scheelt een hoop gedoe met ingewikkelde conversies.
+Met ons eerste request vragen we alle gegevens in de layer op. Alle _features_ met alle attributen. Een feature is een object, vergelijkbaar met een rij in een tabel.
 
-Voor deze bevraging breidt je de request URL uit met drie parameters: `where`, `outFields`, en `f`.
+De geometrie willen we in GeoJSON formaat. GeoJSON is een handig, omdat veel software er standaard ondersteuning voor biedt. Dat scheelt een hoop gedoe met ingewikkelde conversies.
 
-Met de `where` parameter kun je rijen filteren. De parameter is verplicht. Als je alle rijen wilt, geef je de waarde `1=1` op. 
+Voor deze bevraging breiden we de request URL uit met drie parameters: `where`, `outFields`, en `f`.
 
-Attributen selecteer je met de `outFields` parameter. Met een wildcard (`*`) krijg je alle attributen.
+Met de `where` parameter kunnen we features filteren. De parameter is verplicht. Als we alle features willen, geven we de waarde `1=1` op. 
 
-De `f` parameter gebruik je voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.   
+Attributen selecteren we met de `outFields` parameter. Met een wildcard (`*`) krijgen we alle attributen.
+
+De `f` parameter gebruiken we voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.   
 
 Query parameters:    
 
