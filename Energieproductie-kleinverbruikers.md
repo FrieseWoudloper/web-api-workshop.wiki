@@ -53,7 +53,7 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
-## Energieproductie door kleinverbruikers per gemeente in JSON   
+## Energieproductie door kleinverbruikers per gemeente  
 
 Stel dat we alleen maar een overzicht willen van de energieproductie door kleinverbruikers per gemeente, en helemaal niet geïnteresseerd zijn in de andere attributen, ook niet de geometrie. Wat wordt dan het request?
 
