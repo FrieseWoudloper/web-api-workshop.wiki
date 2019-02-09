@@ -5,7 +5,7 @@ We gaan de gegevens opvragen via de ArcGIS REST API. We moeten eerst uitzoeken w
 2. het identificatienummer (_ID_) van de layer,
 3. de _operation_ die we willen uitvoeren.
 
-De URL van de Zonnewijzer service kunnen we opzoeken in de services directory:      
+De URL van de Zonnewijzer service kunnen we opzoeken in de services directory. De URL is:      
 https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer.
 
 Het ID van de layer met de energieproductie door kleinverbruikers is 3.
