@@ -1,4 +1,4 @@
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-02.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-03.png)
 
 Zuid-Holland beheert en publiceert haar geografische informatie met software van leverancier ESRI. Deze software bestaat uit veel verschillende onderdelen, die samen ArcGIS worden genoemd.
 
