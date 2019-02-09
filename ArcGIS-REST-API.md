@@ -1,6 +1,6 @@
-Zuid-Holland beheert en publiceert haar geografische informatie met software van leverancier ESRI. Deze software bestaat uit veel verschillende onderdelen, die samen ArcGIS worden genoemd.
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-02.png)
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-01.png)
+Zuid-Holland beheert en publiceert haar geografische informatie met software van leverancier ESRI. Deze software bestaat uit veel verschillende onderdelen, die samen ArcGIS worden genoemd.
 
 De [ArcGIS REST API](https://developers.arcgis.com/rest/) geeft toegang tot de gegevens in en functionaliteit van de ArcGIS software. De ArcGIS REST API wordt bijvoorbeeld gebruikt voor interactieve kaarten op [ArcGIS Online](https://www.esri.com/nl-nl/arcgis/products/arcgis-online/overview).
 
