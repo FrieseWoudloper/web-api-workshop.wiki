@@ -19,7 +19,7 @@
 
 1. [[PDOK REST API's]]
 
-1. Dataloket API
+1. [[Dataloket API]]
 
 ## **Handige links**
 
