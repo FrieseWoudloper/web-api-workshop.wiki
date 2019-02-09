@@ -224,6 +224,7 @@ Request:
 > GitHub interpreteert de blokhaken in de parameterwaarde van `geometry` onjuist en maakt er een ongeldige hyperlink van.
 > Dit kun je voorkomen door [HTML encoding](https://www.w3schools.com/tags/ref_urlencode.asp) toe te passen op de 'vreemde tekens' in de parameterwaarden.
 > Daarvoor kun je bijvoorbeeld deze [handige online tool](https://meyerweb.com/eric/tools/dencoder/) gebruiken. 
+> Postman past automatisch HTML encoding toe op al je requests.
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
 
