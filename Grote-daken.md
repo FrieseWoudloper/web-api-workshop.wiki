@@ -1,4 +1,4 @@
-In de volgende oefeningen zijn we op zoek naar informatie over grote daken. Ook deze kaartlaag is opgenomen in de Zonnewijzer.   
+In het volgende deel van de workshop zijn we op zoek naar informatie over grote daken. Ook deze layer is opgenomen in de Zonnewijzer.   
  
 De request URL is als volgt opgebouwd: `[URL Zonnewijzer service]/[layer ID]/[operation]`.     
 
