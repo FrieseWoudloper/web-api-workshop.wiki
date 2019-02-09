@@ -201,7 +201,7 @@ Ook deze ruimtelijke analyse is eenvoudig uit te voeren met een request.
 
 We specificeren eerst het gebied tussen de drie intercity stations in de parameterwaarden voor `geometryType`, `geometry` en `inSR`.
 
-Helaas kun je de geometrie van het vlak niet in GeoJSON opgeven, alleen in [het specifieke JSON formaat van ESRI voor geometrie](https://developers.arcgis.com/documentation/common-data-types/geometry-objects.htm).
+Helaas kunnen we de geometrie van het vlak niet in GeoJSON opgeven, alleen in [het specifieke JSON formaat van ESRI voor geometrie](https://developers.arcgis.com/documentation/common-data-types/geometry-objects.htm).
 
 Vervolgens kiezen we `spatialRel=esriSpatialRelIntersects`, omdat we alle daken willen die voor deels of geheel binnen het gebied tussen de intercity stations vallen.
 
