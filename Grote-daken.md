@@ -68,7 +68,7 @@ Het zijn er bijna 20.000!
 
 Hoe kunnen we dan alle features opvragen als de service er nooit meer dan 1.000 per request retourneert?     
 
-Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee we steeds een ander deel van de dataset opvragen, totdat we alle features hebben.
+Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee we steeds een ander deel van de features in de layer opvragen, totdat we ze allemaal hebben.
 
 ## Paginering
 
