@@ -165,7 +165,8 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 ## Gemeente waarin het punt met breedtegraad 52.080 en lengtegraad 4.313 valt
 
-In welke gemeente ligt het punt met breedtegraad 52.080 en lengtegraad 4.313? Spoiler: dit zijn de GPS-coördinaten van het Binnenhof.
+In welke gemeente ligt het punt met breedtegraad 52.080 en lengtegraad 4.313?     
+Spoiler: dit zijn de GPS-coördinaten van het Binnenhof.
 
 Dit is in de praktijk natuurlijk niet zo'n zinvolle bevraging. Maar het laat wel zien, dat we met een request ook een eenvoudige ruimtelijke analyse kunnen laten uitvoeren.
 
