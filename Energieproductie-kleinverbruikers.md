@@ -24,7 +24,7 @@ Voor een geldig request, moeten we aan de URL ook nog query parameters toevoegen
 
 Hierna volgt een aantal voorbeelden van requests. Je kunt de requests in de browser, maar ook in Postman uitvoeren.
 
-## Dataset met alle attributen en geometrie in GeoJSON 
+## Alle gegevens in de layer
 
 Met ons eerste request vragen we alle gegevens in de layer op. Alle _features_ met alle attributen. Een feature is een object, vergelijkbaar met een rij in een tabel.
 
