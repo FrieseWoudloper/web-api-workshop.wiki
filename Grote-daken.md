@@ -46,12 +46,12 @@ Daar zie je staan:
 Merk bovendien op dat voor het laatste dak in het JSON bestand geldt: `OBJECTID = 1000`.
 
 Wat is er aan de hand?     
-Er is een limiet aan het aantal rijen dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
-Het antwoord van de server bevat dus niet alle rijen in de dataset! Hoeveel rijen zijn er dan wel in totaal?   
+Er is een limiet aan het aantal features dat de Zonnewijzer service per request teruggeeft. In dit geval is dat 1.000.    
+Het antwoord van de server bevat dus niet alle features in de layer! Wat ís dan het totaal aantal features in de layer?   
 
 ## Totaal aantal grote daken
 
-Met `returnCountOnly=true` vragen we het aantal rijen op dat voldoet aan de query die we hebben gespecificeerd in ons request. We krijgen dan maar één getal terug, en niet de rijen zelf.
+Met `returnCountOnly=true` vragen we het aantal features op dat voldoet aan de query die we hebben gespecificeerd in ons request. We krijgen dan maar één getal terug, en niet de features zelf.
 
 Query parameters:    
 
@@ -66,19 +66,19 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 Het zijn er bijna 20.000! 
 
-Hoe kunnen we dan alle rijen opvragen als de service er nooit meer dan 1.000 per request retourneert?     
+Hoe kunnen we dan alle features opvragen als de service er nooit meer dan 1.000 per request retourneert?     
 
-Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee we steeds een ander deel van de dataset opvragen, totdat we alle rijen hebben.
+Dat doen we door _paginering_ toe te passen: we maken meerdere requests, waarmee we steeds een ander deel van de dataset opvragen, totdat we alle features hebben.
 
 ## Paginering
 
 Voor paginering maken we gebruik van de parameters `orderByFields`, `resultOffset` en `recordCount`.   
 
-Met `orderByFields` sorteren we de rijen op `OBJECTID`. Dit is de standaardinstelling. We kunnen de parameter dus ook weglaten.    
+Met `orderByFields` sorteren we de features op `OBJECTID`. Dit is de standaardinstelling. We kunnen de parameter dus ook weglaten.    
 
 Daarna geven we met `resultOffset` aan wat het volgnummer is van de eerste rij die opgehaald moet worden.    
 
-Met `recordCount` specificeren we hoeveel rijen het request maximaal retourneert. Bij paginering is dit meestal gelijk aan het maximum aantal rijen dat de service retourneert.
+Met `recordCount` specificeren we hoeveel features het request maximaal retourneert. Bij paginering is dit meestal gelijk aan het maximum aantal features dat de service retourneert.
 
 Laten we nu een request samenstellen dat de volgende batch ophaalt uit de layer met grote daken. Het gaat om de daken met `OBJECTID=1001` tot en met `OBJECTID=2000`.
 
@@ -105,9 +105,9 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 `exceededTransferLimit=true` betekent dat we nog niet aan het einde van de dataset zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste rij op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
 
->Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle rijen op te halen die voldoen aan de query.
+>Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle features op te halen die voldoen aan de query.
 
-:arrow_forward: Pas de waarden van de query parameters in het laatste request aan, zodat de laatste 908 rijen uit de dataset worden opgehaald. Komt de key `exceededTransferLimit` nog voor in het antwoord van de service?
+:arrow_forward: Pas de waarden van de query parameters in het laatste request aan, zodat de laatste 908 features uit de layer worden opgehaald. Komt de key `exceededTransferLimit` nog voor in het antwoord van de service?
 
 ## Grootste en kleinste dak
 
