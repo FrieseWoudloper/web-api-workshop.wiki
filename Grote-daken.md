@@ -107,7 +107,9 @@ https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/Feat
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle features op te halen die voldoen aan de query.
 
-:arrow_forward: Pas de waarden van de query parameters in het laatste request aan, zodat de laatste 908 features uit de layer worden opgehaald. Komt de key `exceededTransferLimit` nog voor in het antwoord van de service?
+:arrow_forward: Pas de waarden van de query parameters in het laatste request aan, zodat de laatste 908 features uit de layer worden opgehaald.     
+
+:arrow_forward: Komt de key `exceededTransferLimit` nog voor in het antwoord van de service?
 
 ## Grootste en kleinste dak
 
