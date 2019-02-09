@@ -5,7 +5,7 @@ PDOK ontsluit de volgende basisregistraties via een REST API:
 
 Met de REST API's kun je bijvoorbeeld alle objecten binnen een bepaald gebied en historie opvragen. Dat is functionaliteit die LocatieServer niet heeft. 
 
-De REST API's ontsluiten ook andere type objecten dan LocatieServer, bijvoorbeeld panden, functionele gebieden en inrichtingsobjecten.
+De REST API's ontsluiten ook andere type objecten dan LocatieServer, bijvoorbeeld panden, functionele gebieden en inrichtingselementen.
 
 Er zijn geen kosten verbonden aan het gebruik van de REST API's, maar je hebt wel een _token_ nodig. Een token kun je gratis aanvragen via Dataplatform@kadaster.nl.
 
