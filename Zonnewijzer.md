@@ -10,6 +10,4 @@ De Zonnewijzer ontsluit meerdere kaartlagen of _layers_. In de beschrijving van 
 
 We gaan nu eerst aan de slag met de layer met gegevens van de energieproductie door kleinverbruikers.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-09.png)   
-
 :arrow_right: Ga door naar [[Energieproductie kleinverbruikers]].
