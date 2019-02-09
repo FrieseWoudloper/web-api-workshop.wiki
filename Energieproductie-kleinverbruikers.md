@@ -61,6 +61,8 @@ We gebruiken de `outFields` parameter om aan te geven in welke attributen we ge√
 
 In de response op het vorige request kunnen we nagaan welke attributen de layer heeft. We kunnen ook de [beschrijving van de layer](https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3) in de services directory raadplegen.
 
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/arcgis-11.png)   
+
 Door voor de parameter `returnGeometry` de waarde `false` te specificeren, geven we aan dat we geen geometrie willen. 
 
 Voor de parameter `f` kiezen we in dit geval `json` of `pjson`. In beide gevallen krijg je hetzelfde JSON bestand. `pjson` staat echter voor 'pretty' JSON en is beter leesbaar.
