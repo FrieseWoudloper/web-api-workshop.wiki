@@ -17,7 +17,7 @@
     * [[free]] 
     * [[suggest & lookup | suggest-en-lookup]]
 
-1. [[BAG REST API]]
+1. [[PDOK REST API]]
 
 ## **Handige links**
 
