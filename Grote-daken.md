@@ -13,7 +13,7 @@ Maar wat is het layer ID?
 
 :arrow_forward: Bedenk wat de volledige request URL is voor het bevragen van de layer met grote daken.
 
-Je hebt nu de request URL achterhaald. Nu de juiste query parameters nog!    
+We hebben nu de request URL achterhaald. Nu de juiste query parameters nog!    
 
 >Je kunt ook de ArcGIS REST API documentatie raadplegen voor meer informatie over de [beschikbare query parameters](https://developers.arcgis.com/rest/services-reference/query-feature-service-layer-.htm#GUID-62EE7495-8688-4BD0-B433-89F7E4476673).
 
