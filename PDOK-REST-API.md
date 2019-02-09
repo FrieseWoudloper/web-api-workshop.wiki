@@ -22,7 +22,7 @@ In deze workshop besteden we verder geen aandacht aan de PDOK REST API's. PDOK h
 * BRK REST API [documentatie](https://www.pdok.nl/restful-api?articleid=1949811) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/36570d24a7d530b74f08),
 * BRT REST API [documentatie](https://brt.basisregistraties.overheid.nl/restful-api?articleid=1930029) en [voorbeelden in Postman](https://app.getpostman.com/run-collection/303dd233bef728dfea71).
 
-Mocht je hiermee tijdens de workshop aan de slag willen en nog geen token hebben, dan is een tijdelijk token beschikbaar.
+Mocht je hiermee tijdens de workshop willen experimenteren en heb je nog geen token, dan is er een tijdelijk token beschikbaar.
 
 
 
