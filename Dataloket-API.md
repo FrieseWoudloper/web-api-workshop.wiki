@@ -80,10 +80,11 @@ Query parameters:
    query:                  energie
    offset:                 1
 ```
-Met bovenstaand request halen we de eerste 10 zoekresultaten op. Met `offset=2` halen we de _volgende_ batch op.
-
+Met bovenstaand request halen we de eerste 10 zoekresultaten op. Met `offset=2` halen we de volgende batch op.
 
 Header parameters:
 ```
    Authorization:          {{token}}
 ```
+
+:arrow_forward: Voer bovenstaand request uit in Postman.
