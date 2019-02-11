@@ -159,12 +159,12 @@ Met `fq=type:weg` geven we aan dat we alleen op zoek zijn naar wegen.
 Query parameters:
 ``` 
     q:     Sint Jansstraat AND provincienaam:Zuid-Holland
-    fq:    type:weg
     fl:    weergavenaam, type, provincienaam, score
+    fq:    type:weg
 ```
 
 Request:    
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat and type:weg and provincienaam:Zuid-Holland&fl=weergavenaam, type, provincienaam, score](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20and%20type:weg%20and%20provincienaam:Zuid-Holland&fl=weergavenaam,%20type,%20provincienaam,%20score)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat AND provincienaam:Zuid-Holland&fl=weergavenaam, type, provincienaam, score&fq=type:weg](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20AND%20provincienaam:Zuid-Holland&fl=weergavenaam,%20type,%20provincienaam,%20score&type:weg)
 
 Dit gaat niet goed! We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland. Wat is er aan de hand?     
     
@@ -173,12 +173,12 @@ LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht
 Query parameters:
 ``` 
     q:     Sint Jansstraat AND provincienaam:"Zuid-Holland"
-    fq:    type:weg
     fl:    weergavenaam, type, provincienaam, score
+    fq:    type:weg
 ```
 
 Request:    
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat and type:weg and provincienaam:"Zuid-Holland"&fl=weergavenaam, type, provincienaam, score](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20and%20type:weg%20and%20provincienaam:%22Zuid-Holland%22&fl=weergavenaam,%20type,%20provincienaam,%20score)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat AND provincienaam:"Zuid-Holland"&fl=weergavenaam, type, provincienaam, score&fq=type:weg](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20AND%20provincienaam:%22Zuid-Holland%22&fl=weergavenaam,%20type,%20provincienaam,%20score&fq=type:weg)
 
 Er is dus géén Sint Jansstraat in Zuid-Holland.
 
