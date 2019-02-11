@@ -43,7 +43,8 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 Bij een request wordt het token meegegeven als _header parameter_.
 
-Open Postman. 
+Open Postman. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _environment_.
 
+Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
 
-
+Klik op _Edit_ en kopieer de token.
