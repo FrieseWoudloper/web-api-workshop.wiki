@@ -26,7 +26,7 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 1. Selecteer de _Headers_ tab.
 
-1. Scroll in de _Headers_ tab naar beneden tot je bij de _Request Headers_ komt.
+1. Scroll naar beneden tot je bij de _Request Headers_ komt.
 
 1. Kopieer de waarde van de _Authorization_ parameter.
 
