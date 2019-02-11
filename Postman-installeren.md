@@ -32,12 +32,6 @@ Installeer de Postman extensie door te klikken op _Toev. aan Chrome_.
 
 Klik vervolgens op _App toevoegen_.
 
-Je krijgt nu een scherm te zien met een snelkoppeling naar Postman. Klik met de rechter muisknop op de snelkoppeling en kies in het snelmenu voor _Snelle links maken_.
-
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-12.png) 
-
-Klik in het scherm _Applicatiesnelkoppelingen maken_ op de knop _Maken_.
-
 Open Postman door te dubbelklikken op de snelkoppeling en maak een account aan.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-09.png) 
