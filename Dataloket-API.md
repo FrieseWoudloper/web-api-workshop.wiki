@@ -38,5 +38,5 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 :arrow_forward: Hoover over de waarde van de sleutel `exp`, zodat je te zien krijgt tot wanneer de token geldig is. 
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-02.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-03.png)
 
