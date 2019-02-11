@@ -53,4 +53,4 @@ De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in
 
 ## Parameters
 
-Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path parameters, header parameters en een body. De path parameters en body variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization={{token}}'. Postman vult voor `{{token}}` automatisch de waarde van de omgevingsvariabele `token` in.
+Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path parameters, header parameters en een body. De path parameters en body variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization={{token}}`. Postman vult voor `{{token}}` automatisch de waarde van de omgevingsvariabele `token` in.
