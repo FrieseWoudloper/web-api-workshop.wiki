@@ -3,7 +3,7 @@
 ### [[Home]]
 
 ## **Voorbereiding**
-1. Get Postman
+1. [[Postman installeren]]
 1. [[Importeer workshop collectie]]
 
 ## **Workshop**
