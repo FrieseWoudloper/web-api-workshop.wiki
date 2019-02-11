@@ -140,13 +140,13 @@ We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
 Query parameters:
 ``` 
     q:     9712JN 4 
-    fq:    type:adres
     fl:    *
+    fq:    type:adres
     rows:  1 
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres&fl=*&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fq=type:adres&fl=*&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fl=*&fq=type:adres&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fl=*&fq=type:adres&rows=1)
 
 ## Zoeken binnen één provincie
 
