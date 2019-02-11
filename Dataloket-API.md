@@ -41,10 +41,14 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 ## Header parameter
 
-Bij een request wordt het token meegegeven als _header parameter_.
+Bij ieder request wordt het token meegegeven als _header parameter_.
+
+Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvariabele. Dat doe je als volgt:
 
 Open Postman. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _environment_.
 
 Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
 
-Klik op _Edit_ en kopieer de token.
+Klik op _Edit_ en maak de parameter `token` aan met de waarde die je zojuist gekopieerd hebt.
+
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-04.png)
