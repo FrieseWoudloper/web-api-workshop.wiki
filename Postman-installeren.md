@@ -35,3 +35,7 @@ Klik vervolgens op _App toevoegen_.
 Je krijgt nu een scherm te zien met een snelkoppeling naar Postman (rood omlijnd in onderstaande afbeelding).
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-07.png) 
+
+Open Postman door op de snelkoppeling te klikken en maak een account aan.
+
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-08.png) 
