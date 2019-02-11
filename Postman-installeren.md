@@ -38,7 +38,7 @@ Je krijgt nu een scherm te zien met een snelkoppeling naar Postman. Klik met de 
 
 Klik in het scherm _Applicatiesnelkoppelingen maken_ op de knop _Maken_.
 
-Open Postman via de snelkoppeling en maak een account aan.
+Open Postman door te dubbelklikken op de snelkoppeling en maak een account aan.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-09.png) 
 
