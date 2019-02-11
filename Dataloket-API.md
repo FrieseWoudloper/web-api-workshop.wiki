@@ -1,0 +1,23 @@
+Het [Dataloket](https://dataloket.zuid-holland.nl/) van Zuid-Holland is een portaal waar medewerkers datasets en informatieproducten kunnen zoeken en vinden.
+
+Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren. 
+
+## Productie- en testomgeving
+
+De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
+
+## Token
+Voor request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en korte tijd geldig. 
+
+Hoe krijgen we een autorisatietoken? De procedure is voorlopig nog als volgt:
+
+1. Ga in de browser naar https://dataloket.zuid-holland.nl. Meld je indien nodig aan met je netwerkaccount en wachtwoord.
+
+1. Druk op `F12`. _Chrome DevTools_ wordt nu geopend. 
+
+1. Ga naar de _Network_ tab.
+
+1. Selecteer het file type _XHR_.
+
+1. Ververs de pagina door op `F5` te klikken.
+
