@@ -20,7 +20,7 @@ Een computer met:
 Als je wat meer wilt experimenteren en ook de wat moeilijkere oefeningen wilt doen:
 
 * een Postman account,
-* de Postman app.
+* de Postman app of Chrome extensie.
 
 ## Hoe werkt deze workshop?
 
