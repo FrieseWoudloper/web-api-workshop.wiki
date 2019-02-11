@@ -6,7 +6,8 @@ De Postman Chrome extensie is _deprecated_ en wordt niet meer doorontwikkeld.
 Binnen een Citrix sessie, waarin medewerkers onvoldoende rechten hebben om de Postman app te installeren, is de Chrome extensie toch nog steeds een goed alternatief.
 
 ## Postman app installeren
-> Let op: dit werkt alleen als je beheerdersrechten hebt binnen je besturingssysteem. Dus wel op een VDI, maar niet binnen een Citrix sessie!
+> Let op: dit werkt alleen als je beheerdersrechten hebt binnen je besturingssysteem. 
+Dus wel op een VDI, maar niet binnen een Citrix sessie!
 
 Ga naar de website http://www.getpostman.com/downloads.     
 Download en installeer de versie van Postman die geschikt is voor jouw besturingssysteem.    
