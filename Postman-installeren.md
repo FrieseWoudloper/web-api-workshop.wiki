@@ -28,5 +28,5 @@ Zorg er voor dat Chrome geïnstalleerd is. Als je werkt binnen een Citrix sessie
 Open Chrome en ga naar http://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop/.     
 Installeer de Postman extensie door te klikken op _Toev. aan Chrome_.    
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-05.png) 
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-06.png) 
 
