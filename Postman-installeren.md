@@ -3,10 +3,10 @@ Postman is een handige tool voor het uitproberen en testen van API's. Je kunt ee
 * de Postman Chrome extensie.    
 
 De Postman Chrome extensie is _deprecated_ en wordt niet meer doorontwikkeld.
-Op de Citrix werkplek, waar medewerkers onvoldoende rechten hebben om de Postman app te installeren, is de Chrome extensie toch nog steeds een goed alternatief.
+Binnen een Citrix sessie, waarin medewerkers onvoldoende rechten hebben om de Postman app te installeren, is de Chrome extensie toch nog steeds een goed alternatief.
 
 ## Postman app installeren
-> Let op: dit werkt alleen als je beheerdersrechten hebt binnen je besturingssysteem, dus bijvoorbeeld niet op de Citrix werkplek!
+> Let op: dit werkt alleen als je beheerdersrechten hebt binnen je besturingssysteem. Dus wel op een VDI, maar niet binnen een Citrix sessie!
 
 Ga naar de website http://www.getpostman.com/downloads.     
 Download en installeer de versie van Postman die geschikt is voor jouw besturingssysteem.    
