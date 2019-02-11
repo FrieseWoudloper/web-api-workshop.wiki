@@ -133,7 +133,7 @@ Request:
 
 De score van het eerste zoekresultaat daalt weliswaar van 35.6 naar 29.31, maar ondanks dat de straatnaam is afgekort, vinden we nog steeds het juiste adres. 
 
-## Adressen vinden op basis van postcode en huisnummer
+## Zoeken op basis van postcode en huisnummer
 
 We kunnen ook naar een adres zoeken op basis van postcode en huisnummer.
 
