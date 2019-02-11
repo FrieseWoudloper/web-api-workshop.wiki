@@ -7,9 +7,9 @@ Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren.
 De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
 
 ## Token
-Voor request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en korte tijd geldig. 
+Voor een request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en maar korte tijd geldig. 
 
-Hoe krijgen we een autorisatietoken? De procedure is voorlopig nog als volgt:
+Hoe krijg je een autorisatietoken? De procedure is voorlopig nog als volgt:
 
 1. Ga in de browser naar https://dataloket.zuid-holland.nl.     
 Meld je indien nodig aan met je netwerkaccount en wachtwoord.
