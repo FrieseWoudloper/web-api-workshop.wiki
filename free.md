@@ -100,7 +100,7 @@ Request:
 :arrow_forward: Kopieer de waarde van `centroide_ll` naar de [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/)    
 :arrow_forward: Verifieer of we de juiste coördinaten terug hebben gekregen.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-03.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-14.png)
 
 LocatieServer retourneert standaard alleen een centroïde. We kunnen echter ook de volledige geometrie opvragen. Voor woonplaatsen krijg je dan een vlak, en voor wegen een lijn. 
 
