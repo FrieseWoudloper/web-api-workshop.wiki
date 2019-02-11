@@ -141,12 +141,12 @@ Query parameters:
 ``` 
     q:     9712JN 4 
     fq:    type:adres
-    fl:    weergavenaam, buurtnaam, score
+    fl:    *
     rows:  1 
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres&fl=weergavenaam, buurtnaam, score&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fq=type:adres&fl=weergavenaam,%20buurtnaam,%20score&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN 4&fq=type:adres&fl=*&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=9712JN%204&fq=type:adres&fl=*&rows=1)
 
 ## Zoekopdracht beperken tot één provincie
 
