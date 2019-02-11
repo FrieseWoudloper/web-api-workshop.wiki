@@ -35,7 +35,7 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-03.png)
 
-## Postman omgevingsvariabele
+## Omgevingsvariabele `token` in Postman
 
 Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvariabele. Dat doe je als volgt:
 
