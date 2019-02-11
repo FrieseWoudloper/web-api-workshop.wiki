@@ -107,13 +107,13 @@ LocatieServer retourneert standaard alleen een centroïde. We kunnen echter ook 
 Query parameters:
 ``` 
     q:     Sint Jansstraat Groningen 
-    fl:    weergavenaam, centroide_ll, centroide_rd, geometrie_ll, geometrie_rd, boundingbox_ll, boundingbox_rd, type
+    fl:    weergavenaam, centroide_ll, centroide_rd, geometrie_ll, geometrie_rd, type
     fq:    type:weg
     rows:  1 
 ```
 
 Request:     
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat Groningen&fl=weergavenaam, centroide_ll, centroide_rd, geometrie_ll, geometrie_rd, boundingbox_ll, boundingbox_rd, type&fq=type:weg&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20geometrie_ll,%20geometrie_rd,%20boundingbox_ll,%20boundingbox_rd,%20type&fq=type:weg&rows=1)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat Groningen&fl=weergavenaam, centroide_ll, centroide_rd, geometrie_ll, geometrie_rd, type&fq=type:weg&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20Groningen&fl=weergavenaam,%20centroide_ll,%20centroide_rd,%20geometrie_ll,%20geometrie_rd,%20type&fq=type:weg&rows=1)
 
 :arrow_forward: Check de ligging van de Sint Jansstraat in [OpenStreetMap WKT Playground](https://clydedacruz.github.io/openstreetmap-wkt-playground/).
 
