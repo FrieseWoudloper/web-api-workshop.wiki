@@ -74,7 +74,7 @@ Endpoint:
 ```
     {{URL Dataloket API}}/search
 ```
-In ons geval is de URL van de testomgeving.
+In ons geval verwijst de omgevingsvariabele `{{URL Dataloket API}}` naar de testomgeving.
 
 Query parameters:
 ```
