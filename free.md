@@ -194,12 +194,12 @@ LocatieServer heeft nog meer handigheidjes. Voor een aantal woonplaatsen kent Lo
 Query parameters:
 ``` 
     q:     woonplaatsnaam:"Den Bosch"
-    fq:    type:woonplaats
     fl:    weergavenaam, type
+    fq:    type:woonplaats
 ```
 
 Request:    
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaatsnaam:"Den Bosch"&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaatsnaam:%22Den%20Bosch%22&fq=type:woonplaats)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaatsnaam:"Den Bosch"&fl=weergavenaam, type&fq=type:woonplaats](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=woonplaatsnaam:%22Den%20Bosch%22&fq=type:woonplaats)
 
 LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonplaats wordt bedoeld.
 
