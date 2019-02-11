@@ -39,11 +39,13 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvariabele. Dat doe je als volgt:
 
-Open Postman. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _environment_.
+1. Open Postman. 
 
-Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
+1. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _environment_.
 
-Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrome DevTools_.
+1. Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
+
+1. Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrome DevTools_.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-05.png)
 
