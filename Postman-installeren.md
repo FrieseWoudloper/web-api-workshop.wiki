@@ -14,8 +14,12 @@ Download en installeer de versie van Postman die geschikt is voor jouw besturing
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-01.png)    
 
-Maak na afloop van de installatie een Postman account aan of log in met een bestaand account. 
+Maak na afloop van de installatie een Postman account aan.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-02.png)       
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-02.png) 
+
+Neem alle default instellingen over en klik op _Save My Preferences_.
+
+Klik in het scherm _Set up your Postman team_ op _Skip for now_.
 
 ## Postman Chrome extensie installeren
