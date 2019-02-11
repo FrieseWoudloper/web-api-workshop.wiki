@@ -26,5 +26,5 @@ Klik in het scherm _Set up your Postman team_ op _Skip for now_.
 
 Zorg er voor dat Chrome geïnstalleerd is. Als je werkt binnen een Citrix sessie is dit standaard het geval.
 
-Open deze pagina binnen Chrome en installeer de Postman extensie via [deze link]( http://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop/).
+Ga in Chrome naar http://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop/ en installeer de Postman extensie.
 
