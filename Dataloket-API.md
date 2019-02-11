@@ -67,18 +67,21 @@ De path parameters en body variëren per request, maar alle requests hebben deze
 
 ## Zoeken op een trefwoord
 
-Laten we beginnen met ons eerste request! We gaan zoeken op het trefwoord _energie_.
+Ons eerste request is een zoekopdracht naar het trefwoord _energie_.
 
 Endpoint:    
 ```
-    [URL Dataloket API]/search
+    {{URL Dataloket API}}/search
 ```
+In ons geval is de URL van de testomgeving.
 
 Query parameters:
 ```
    query:                  energie
    offset:                 1
 ```
+Met bovenstaand request halen we de eerste 10 zoekresultaten op. Met `offset=2` halen we de _volgende_ batch op.
+
 
 Header parameters:
 ```
