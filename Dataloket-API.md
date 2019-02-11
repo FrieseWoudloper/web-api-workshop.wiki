@@ -118,4 +118,4 @@ Header parameters:
 ```
    Authorization:          {{token}}
 ```
-:arrow_forward: Vraag de thema's op via een API request.
+:arrow_forward: Vraag de thema's op met een request in Postman.
