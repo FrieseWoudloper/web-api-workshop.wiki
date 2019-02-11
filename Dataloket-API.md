@@ -81,11 +81,29 @@ Query parameters:
    query:                  energie
    offset:                 1
 ```
-Met bovenstaand request halen we de eerste 10 zoekresultaten op. Met `offset=2` halen we de volgende batch op.
+Met bovenstaand request halen we de eerste 10 zoekresultaten op. Met `offset=2` vragen we de volgende batch op.
 
 Header parameters:
 ```
    Authorization:          {{token}}
 ```
 
+## Thesaurus opvragen
+
+Laten we nu de thesaurus opvragen. De thesaurus bevat alle geldige waarden waarmee we een item in het Dataloket kunnen _taggen_.
+
+Endpoint:    
+```
+    {{URL Dataloket API}}/thesaurus
+```
+
+Query parameters:
+```
+   offset:                 1
+```
+
+Header parameters:
+```
+   Authorization:          {{token}}
+```
 :arrow_forward: Voer bovenstaand request uit in Postman.
