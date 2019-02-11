@@ -39,3 +39,11 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-03.png)
 
+## Header parameter
+
+Bij een request wordt het token meegegeven als _header parameter_.
+
+Open Postman. 
+
+
+
