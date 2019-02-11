@@ -182,8 +182,8 @@ Request:
 
 Er is dus géén Sint Jansstraat in Zuid-Holland.
 
-:arrow_forward: Probeer zelf uit te zoeken hoe vaak de woonplaatsnaam _Hoogeveen_ voorkomt in Nederland.     
-:arrow_forward: In welke provincie(s) ligt Hoogeveen?
+:arrow_forward: Probeer zelf uit te zoeken hoe vaak de woonplaatsnaam _Winsum_ voorkomt in Nederland.     
+:arrow_forward: In welke provincie(s) ligt Winsum?
 
 ## Zoeken met behulp van synoniemen
 
