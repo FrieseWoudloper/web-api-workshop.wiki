@@ -45,7 +45,7 @@ Open Postman. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _envi
 
 Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
 
-Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrom DevTools_.
+Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrom eDevTools_.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-05.png)
 
