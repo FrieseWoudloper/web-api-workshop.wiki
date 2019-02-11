@@ -31,7 +31,7 @@ Query parameters:
 ```
 
 Request:    
-https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outFields=*&f=pjson
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson
 
 Tot zo ver niets nieuws onder de zon. Of toch wel?   
  
