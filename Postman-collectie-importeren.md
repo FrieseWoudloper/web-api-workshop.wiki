@@ -1,4 +1,4 @@
-Een Postman collectie is een verzameling requests. Voor deze workshop hebben we ook een Postman collectie gemaakt. De collectie bevat alle requests die in deze workshop voorbij komenm.
+Een Postman collectie is een verzameling requests. Voor deze workshop hebben we ook een Postman collectie gemaakt. De collectie bevat alle requests die in deze workshop voorbij komen.
 
 # Collectie importeren in Postman app
 
