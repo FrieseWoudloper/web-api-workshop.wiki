@@ -35,8 +35,7 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 :arrow_forward: Achterhaal je token via bovenstaande procedure. 
 
 :arrow_forward: Decodeer je token met behulp van de website website https://jwt.io. 
-
-:arrow_forward: Hoover over de waarde van de sleutel `exp`, zodat je te zien krijgt tot wanneer de token geldig is. 
+                 Hoover over de waarde van de sleutel `exp`, zodat je te zien krijgt tot wanneer de token geldig is. 
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-03.png)
 
