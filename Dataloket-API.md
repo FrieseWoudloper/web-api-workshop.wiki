@@ -64,3 +64,23 @@ De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebs
 Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path parameters, header parameters en een body.     
 
 De path parameters en body variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization={{token}}`. Postman vult voor `{{token}}` automatisch de waarde van de omgevingsvariabele `token` in.
+
+## Zoeken op een trefwoord
+
+Laten we beginnen met ons eerste request! We gaan zoeken op het trefwoord _energie_.
+
+Endpoint:    
+```
+    [URL Dataloket API]/search
+```
+
+Query parameters:
+```
+   query:                  energie
+   offset:                 1
+```
+
+Header parameters:
+```
+   Authorization:          {{token}}
+```
