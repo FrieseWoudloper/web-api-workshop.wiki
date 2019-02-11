@@ -44,4 +44,4 @@ Negeer de melding _The Chrome app is being depricated_ door op het kruisje recht
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-11.png) 
 
-Mocht je de Postman extensie in Chrome opnieuw willen openen, browse dan naar [chrome://apps/](chrome://apps/)
+Mocht je de Postman extensie opnieuw willen openen, browse dan in Chrome naar naar `chrome://apps/`.
