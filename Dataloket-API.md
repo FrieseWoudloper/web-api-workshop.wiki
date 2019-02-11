@@ -32,5 +32,5 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-01.png)
 
-Achterhaal je token via bovenstaande procedure. Decodeer je token met behulp van de website website https://jwt.io.
+:arrow_forward: Achterhaal je token via bovenstaande procedure. Decodeer je token met behulp van de website website https://jwt.io.
 
