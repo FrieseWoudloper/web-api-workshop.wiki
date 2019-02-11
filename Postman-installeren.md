@@ -23,3 +23,6 @@ Neem in het volgende alle default instellingen over en klik op _Save My Preferen
 Klik in het scherm _Set up your Postman team_ op _Skip for now_.
 
 ## Postman Chrome extensie installeren
+
+Zorg er voor dat Chrome geinstalleerd is. Als je werkt binnen een Citrix sessie is dit standaard het geval.
+
