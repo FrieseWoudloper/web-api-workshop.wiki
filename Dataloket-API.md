@@ -2,10 +2,6 @@ Het [Dataloket](https://dataloket.zuid-holland.nl/) van Zuid-Holland is een port
 
 Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren. 
 
-## Productie- en testomgeving
-
-De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
-
 ## Token
 Voor een request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en maar korte tijd geldig. 
 
@@ -52,3 +48,7 @@ Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een o
 Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrom DevTools_.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-05.png)
+
+## Productie- en testomgeving
+
+De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
