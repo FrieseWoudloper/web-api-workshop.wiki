@@ -32,6 +32,10 @@ Installeer de Postman extensie door te klikken op _Toev. aan Chrome_.
 
 Klik vervolgens op _App toevoegen_.
 
+Je krijgt nu een scherm te zien met een snelkoppeling naar Postman.
+
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-07.png) 
+
 Open Postman door te dubbelklikken op de snelkoppeling en maak een account aan.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-09.png) 
@@ -39,3 +43,4 @@ Open Postman door te dubbelklikken op de snelkoppeling en maak een account aan.
 Negeer de melding _The Chrome app is being depricated_ door op het kruisje rechtsboven te klikken.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-11.png) 
+
