@@ -105,7 +105,7 @@ Header parameters:
 ```
 :arrow_forward: Vraag de thesaurus op met een request in Postman.
 
-## Themas opvragen
+## Thema's opvragen
 
 Ieder item in het Dataloket is gekoppeld aan één of meerdere thema's. De thema's waaruit we kunnen kiezen, zijn ook op te vragen via de API.
 
