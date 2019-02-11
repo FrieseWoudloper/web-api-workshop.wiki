@@ -35,9 +35,7 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-03.png)
 
-## Header parameter
-
-Bij ieder request wordt het token meegegeven als _header parameter_.
+## Postman omgevingsvariabele
 
 Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvariabele. Dat doe je als volgt:
 
@@ -45,10 +43,14 @@ Open Postman. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _envi
 
 Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
 
-Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrom eDevTools_.
+Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrome DevTools_.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-05.png)
 
 ## Productie- en testomgeving
 
 De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
+
+## Parameters
+
+Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path parameters, header parameters en een body. De path parameters en body variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization=<vul hier het token in >'.
