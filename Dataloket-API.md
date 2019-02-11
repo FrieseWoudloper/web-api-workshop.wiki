@@ -88,6 +88,8 @@ Header parameters:
    Authorization:          {{token}}
 ```
 
+:arrow_forward: Voer bovenstaand request uit in Postman.
+
 ## Thesaurus opvragen
 
 Laten we nu de thesaurus opvragen. De thesaurus bevat alle geldige waarden waarmee we een item in het Dataloket kunnen _taggen_.
@@ -97,13 +99,8 @@ Endpoint:
     {{URL Dataloket API}}/thesaurus
 ```
 
-Query parameters:
-```
-   offset:                 1
-```
-
 Header parameters:
 ```
    Authorization:          {{token}}
 ```
-:arrow_forward: Voer bovenstaand request uit in Postman.
+:arrow_forward: Vraag de thesaurus op met een request in Postman.
