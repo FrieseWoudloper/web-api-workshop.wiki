@@ -52,7 +52,7 @@ Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvaria
 1. Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrome DevTools_.    
 Let op: de token begint altijd met `Bearer `.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-05.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-06.png)
 
 ## Productie- en testomgeving
 
