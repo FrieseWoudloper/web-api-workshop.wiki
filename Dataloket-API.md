@@ -2,6 +2,10 @@ Het [Dataloket](https://dataloket.zuid-holland.nl/) van Zuid-Holland is een port
 
 Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren. 
 
+Voor dit deel van de workshop heb je de Postman app of Postman Chrome extensie nodig! 
+
+Zorg er voor dat je de Postman collectie met alle requests hebt geladen.
+
 ## Token
 Voor een request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en maar korte tijd geldig. 
 
