@@ -11,7 +11,8 @@ Voor request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebo
 
 Hoe krijgen we een autorisatietoken? De procedure is voorlopig nog als volgt:
 
-1. Ga in de browser naar https://dataloket.zuid-holland.nl. Meld je indien nodig aan met je netwerkaccount en wachtwoord.
+1. Ga in de browser naar https://dataloket.zuid-holland.nl.     
+Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 1. Druk op `F12`. _Chrome DevTools_ wordt nu geopend. 
 
@@ -20,4 +21,12 @@ Hoe krijgen we een autorisatietoken? De procedure is voorlopig nog als volgt:
 1. Selecteer het file type _XHR_.
 
 1. Ververs de pagina door op `F5` te klikken.
+
+1. Selecteer _aggregation_ in de lijst met requests.
+
+1. Selecteer de _Headers_ tab.
+
+1. Scroll in de _Headers_ tab naar beneden tot je bij de _Request Headers_ komt.
+
+1. Kopieer de waarde van de _Authorization_ parameter.
 
