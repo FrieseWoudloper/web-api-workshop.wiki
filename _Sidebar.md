@@ -4,7 +4,7 @@
 
 ## **Voorbereiding**
 1. [[Postman installeren]]
-1. [[Importeer workshop collectie]]
+1. [[Postman collectie importeren]]
 
 ## **Workshop**
 
