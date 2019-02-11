@@ -49,7 +49,9 @@ Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vori
 
 ## Productie- en testomgeving
 
-De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
+De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api.     
+We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving.     
+De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
 
 ## Parameters
 
