@@ -6,9 +6,12 @@ Op de Citrix werkplek, waar medewerkers onvoldoende rechten hebben om de Postman
 
 ## Postman app installeren
 > Let op: dit werkt alleen als je beheerdersrechten hebt binnen je besturingssysteem, dus bijvoorbeeld niet op de Citrix werkplek!
+
 Ga naar de website http://www.getpostman.com/downloads.     
 Download en installeer de versie van Postman die geschikt is voor jouw besturingssysteem.    
+
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-01.png)    
+
 Maak na afloop van de installatie een Postman account aan.     
 
 ## Postman Chrome extensie installeren
