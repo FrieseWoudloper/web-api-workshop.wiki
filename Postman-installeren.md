@@ -42,4 +42,4 @@ Open Postman door op de snelkoppeling te klikken en maak een account aan.
 
 Negeer de melding _The Chrome app is being depricated_ door op het kruisje rechtsboven te klikken.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-10.png) 
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-11.png) 
