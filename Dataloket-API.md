@@ -30,5 +30,5 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 1. Kopieer de waarde van de _Authorization_ parameter.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-11.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-01.png)
 
