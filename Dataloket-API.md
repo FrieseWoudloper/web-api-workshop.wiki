@@ -203,7 +203,7 @@ Header parameters:
 ```
 :arrow_forward: Vraag met een request de items op die jij hebt aangemaakt in de testomgeving van het Dataloket.
 
-:arrow_forward: Noteer de document ID's van de items.
+:arrow_forward: Noteer het `contentUID` van de items. 
 
 ## Item verwijderen
 
