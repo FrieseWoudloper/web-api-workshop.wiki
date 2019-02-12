@@ -180,6 +180,8 @@ Als de reponse body leeg is en we HTTP status code 200 terugkrijgen, weten we da
 
 ## Items van gebruiker opvragen
 
+Het is ook mogelijk om via de API een overzicht op te vragen van items van de gebruiker waarvan het token is.
+
 HTTP methode:
 ```
     GET
@@ -192,14 +194,14 @@ Endpoint:
 
 Query parameters:
 ```
-   offset:                 1
+   offset:             1
 ```
 
 Header parameters:
 ```
-   Authorization:          {{token}}
+   Authorization:      {{token}}
 ```
-:arrow_forward: Vraag de items op die jij hebt aangemaakt in de testomgeving van het Dataloket.
+:arrow_forward: Vraag met een request de items op die jij hebt aangemaakt in de testomgeving van het Dataloket.
 
 :arrow_forward: Noteer de document ID's van de items.
 
