@@ -69,7 +69,7 @@ De _base_ URL is voor al onze requests hetzelfde, daarom slaan we deze waarde oo
 
 Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path, header en body parameters.     
 
-De path parameters en body variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization={{token}}`. Postman vult voor `{{token}}` automatisch de waarde van de omgevingsvariabele `token` in.
+De path en body parameters variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization={{token}}`. Postman vult voor `{{token}}` automatisch de waarde van de omgevingsvariabele `token` in.
 
 ## Zoeken op een trefwoord
 
