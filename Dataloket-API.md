@@ -44,8 +44,7 @@ Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvaria
 1. Open Postman. Start de Postman app of browse in Chrome naar `chrome://apps/`.
 
 1. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _environment_.
-> Komt _Web API workshop_ niet voor in de lijst, maak dan zelf deze _Environment Name_ aan. Dat doe je door op het tandwieltje te klikken, te kiezen voor _Manage Environments_ en op _Add_ te klikken. 
-Geef de Environment Name op en klik op _Add_.
+> Komt _Web API workshop_ niet voor in de lijst, maak dan zelf deze _Environment Name_ aan. Klik op het tandwieltje. Kies voor _Manage Environments_ en klik op _Add_. Geef de Environment Name op en klik opnieuw op _Add_.
 
 1. Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
 
