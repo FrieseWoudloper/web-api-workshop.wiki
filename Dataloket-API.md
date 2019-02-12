@@ -29,7 +29,7 @@ Log indien nodig aan met je gebruikersnaam en wachtwoord voor het netwerk van de
 
 1. Scroll naar beneden tot je bij de _Request Headers_ komt.
 
-1. Kopieer de waarde van de _Authorization_ parameter.
+1. Kopieer de waarde van de _Authorization_ parameter (inclusief het eerste stukje met `Bearer `).
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-07.png)
 
