@@ -201,11 +201,32 @@ Header parameters:
 ```
    Authorization:      {{token}}
 ```
+
 :arrow_forward: Vraag met een request de items op die jij hebt aangemaakt in de testomgeving van het Dataloket.
 
 :arrow_forward: Noteer het `contentUID` van de items. 
 
 ## Item verwijderen
 
-We gaan nu de items die we eerder in deze oefening hebben aangemaakt weer verwijderen.
+We gaan nu de items die we eerder in deze oefening hebben aangemaakt weer verwijderen. Merk op dat de HTTP methode wijzigt. Daarnaast gebruiken we voor het eerst een path parameter. De waarde is gelijk aan het `contentUID` van het item dat we willen verwijderen. De URL van het endpoint en de waarde van de path parameter worden bij het request 'aan elkaar geplakt'.
+
+HTTP methode:
+```
+    DELETE
+```
+
+Endpoint:    
+```
+    {{URL Dataloket API}}/documents/upload
+```
+
+Path parameter:
+```
+   {{contentUID}}
+```
+
+Header parameters:
+```
+   Authorization:      {{token}}
+```
 
