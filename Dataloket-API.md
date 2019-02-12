@@ -141,9 +141,7 @@ Header parameters:
 ```
 :arrow_forward: Vraag de thema's op met een request in Postman.
 
-## Item uploaden (alleen metadata)
-
-## Item uploaden inclusief bestand
+## Item aanmaken 
 
 HTTP methode:
 ```
@@ -169,8 +167,9 @@ Body parameters:
     sourceTags:            <tags uit de thesaurus gescheiden door een komma>
     themes:                <thema's gescheiden door een komma>
     contactPerson:         <geef hier de naam van een contactpersoon>
-    bestand:               <het bestand dat geüpload moet worden>
+    bestand:               <leeg of het bestand dat geupload moet worden>
 ```
+Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. We kunnen ook volstaan met het uploaden van alleen de metadata. In dat geval blijft `bestand` leeg.
 
 ## Items van gebruiker opvragen
 
