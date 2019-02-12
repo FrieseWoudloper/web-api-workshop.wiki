@@ -159,10 +159,10 @@ Header parameters:
 
 Body parameters:
 ```
-    access:                mogelijke waarden: Openbaar | ????
+    access:                mogelijke waarden: Openbaar | Bedrijfsvertrouwelijk
     title:                 vul hier een titel in
     description:           geef hier een omschrijving van het item
-    contentTypeName:       mogelijke waarden: Dataset | ????
+    contentTypeName:       mogelijke waarden: Document | Dataset | ????
     sourceTags:            tags uit de thesaurus gescheiden door een komma
     themes:                thema's gescheiden door een komma
     contactPerson:         geef hier de naam van een contactpersoon
