@@ -119,7 +119,10 @@ Header parameters:
 ```
    Authorization:      {{token}}
 ```
+
 :arrow_forward: Vraag de thesaurus op met een request in Postman.
+
+:arrow_forward: Zie jij toepassingen voor de thesaurus buiten het Dataloket?
 
 ## Thema's opvragen
 
@@ -139,6 +142,7 @@ Header parameters:
 ```
    Authorization:      {{token}}
 ```
+
 :arrow_forward: Vraag de thema's op met een request in Postman.
 
 ## Item aanmaken 
