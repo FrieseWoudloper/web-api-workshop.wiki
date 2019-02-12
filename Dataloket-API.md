@@ -235,3 +235,9 @@ Header parameters:
    Authorization:      {{token}}
 ```
 
+## Toepassingen van de Dataloket API
+
+Wie maakt er nou gebruik van de Dataloket API?    
+De eerste toepassing ligt voor de hand: dat is het Dataloket zelf. Zoals we hebben kunnen zien in _Chrome DevTools_ vuurt het Dataloket aan de lopende band requests af op de Dataloket API.
+
+Maar je kunt ook denken aan andere toepassingen, bijvoorbeeld voor bulk uploads van (metadata van) datasets naar het Dataloket. Daarvoor zijn al voorbeeldscripts beschikbaar in JavaScript en FME Desktop.
