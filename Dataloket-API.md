@@ -166,9 +166,9 @@ Body parameters:
     sourceTags:            tags uit de thesaurus gescheiden door een komma
     themes:                thema's gescheiden door een komma
     contactPerson:         geef hier de naam van een contactpersoon
-    file:                  leeg of het bestand dat geupload moet worden
+    document:              leeg of het bestand dat geüpload moet worden; alléén CSV, XLS, XLSX of PDF bestanden!
 ```
-Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. In het laatste geval blijft `file` leeg.
+Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. In het laatste geval blijft `document` leeg.
 
 ## Items van gebruiker opvragen
 
