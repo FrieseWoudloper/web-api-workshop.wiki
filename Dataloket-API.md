@@ -88,14 +88,14 @@ In ons geval bevat de omgevingsvariabele `{{URL Dataloket API}}` de URL van de t
 
 Query parameters:
 ```
-   query:                  energie
-   offset:                 1
+   query:              energie
+   offset:             1
 ```
 Met bovenstaand request halen we de eerste 10 zoekresultaten op. Met `offset=2` vragen we de volgende batch op.
 
 Header parameters:
 ```
-   Authorization:          {{token}}
+   Authorization:      {{token}}
 ```
 
 :arrow_forward: Voer bovenstaand request uit in Postman. Hoeveel resultaten vind je als je zoekt op _energie_?
@@ -116,7 +116,7 @@ Endpoint:
 
 Header parameters:
 ```
-   Authorization:          {{token}}
+   Authorization:      {{token}}
 ```
 :arrow_forward: Vraag de thesaurus op met een request in Postman.
 
@@ -136,7 +136,7 @@ Endpoint:
 
 Header parameters:
 ```
-   Authorization:          {{token}}
+   Authorization:      {{token}}
 ```
 :arrow_forward: Vraag de thema's op met een request in Postman.
 
@@ -154,19 +154,19 @@ Endpoint:
 
 Header parameters:
 ```
-   Authorization:          {{token}}
+   Authorization:      {{token}}
 ```
 
 Body parameters:
 ```
-    access:                mogelijke waarden: Openbaar | Bedrijfsvertrouwelijk
-    title:                 vul hier een titel in
-    description:           geef hier een omschrijving van het item
-    contentTypeName:       mogelijke waarden: Document | Dataset | ????
-    sourceTags:            tags uit de thesaurus gescheiden door een komma
-    themes:                thema's gescheiden door een komma
-    contactPerson:         geef hier de naam van een contactpersoon
-    document:              leeg of het bestand dat geüpload moet worden; alléén CSV, XLS, XLSX of PDF bestanden!
+    access:            mogelijke waarden: Openbaar | Bedrijfsvertrouwelijk
+    title:             vul hier een titel in
+    description:       geef hier een omschrijving van het item
+    contentTypeName:   mogelijke waarden: Document | Dataset | ????
+    sourceTags:        tags uit de thesaurus gescheiden door een komma
+    themes:            thema's gescheiden door een komma
+    contactPerson:     geef hier de naam van een contactpersoon
+    document:          leeg of het bestand dat geüpload moet worden; alléén CSV, XLS, XLSX of PDF bestanden!
 ```
 Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. In het laatste geval blijft `document` leeg.
 
