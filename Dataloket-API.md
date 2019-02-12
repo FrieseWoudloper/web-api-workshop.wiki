@@ -41,7 +41,7 @@ Een token is slechts een uur geldig. Daarna heb je een nieuwe nodig.
 
 Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvariabele. Dat doe je als volgt:
 
-1. Open Postman. 
+1. Open Postman. Start de Postman app of browse in Chrome naar `chrome://apps/`.
 
 1. Zorg er voor dat je _Web API workshop_ hebt geselecteerd als _environment_.
 
