@@ -160,14 +160,14 @@ Header parameters:
 
 Body parameters:
 ```
-    access:                <mogelijke waarden: Openbaar / ????>
-    title:                 <vul hier een titel in>
-    description:           <geef hier een omschrijving van het item>
-    contentTypeName:       <mogelijke waarden: Dataset / >
-    sourceTags:            <tags uit de thesaurus gescheiden door een komma>
-    themes:                <thema's gescheiden door een komma>
-    contactPerson:         <geef hier de naam van een contactpersoon>
-    file:                  <leeg of het bestand dat geupload moet worden>
+    access:                mogelijke waarden: Openbaar | ????
+    title:                 vul hier een titel in
+    description:           geef hier een omschrijving van het item
+    contentTypeName:       mogelijke waarden: Dataset | ????
+    sourceTags:            tags uit de thesaurus gescheiden door een komma
+    themes:                thema's gescheiden door een komma
+    contactPerson:         geef hier de naam van een contactpersoon
+    file:                  leeg of het bestand dat geupload moet worden
 ```
 Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. In het laatste geval blijft `file` leeg.
 
