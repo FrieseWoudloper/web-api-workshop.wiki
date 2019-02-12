@@ -176,7 +176,7 @@ Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of g
 
 Als de reponse body leeg is en we HTTP status code 200 terugkrijgen, weten we dat het request succesvol was.
 
-:arrow_forward: Verifieer in de [testomgeving van het Dataloket](https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/data) of het gelukt is om de items aan te maken.
+:arrow_forward: Verifieer in de [testomgeving van het Dataloket](https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/data) of het gelukt is om de items aan te maken. Kun je het testbestand ook downloaden?
 
 ## Items van gebruiker opvragen
 
