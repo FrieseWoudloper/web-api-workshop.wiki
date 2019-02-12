@@ -37,6 +37,8 @@ Log indien nodig aan met je gebruikersnaam en wachtwoord voor het netwerk van de
 
 ## Omgevingsvariabele `token` in Postman
 
+Een token is slechts een uur geldig. Daarna heb je een nieuwe nodig.
+
 Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvariabele. Dat doe je als volgt:
 
 1. Open Postman. 
