@@ -98,9 +98,7 @@ Header parameters:
    Authorization:          {{token}}
 ```
 
-:arrow_forward: Voer bovenstaand request uit in Postman.
-
-:arrow_forward: Hoeveel resultaten vind je als je zoekt op _energie_?
+:arrow_forward: Voer bovenstaand request uit in Postman. Hoeveel resultaten vind je als je zoekt op _energie_?
 
 ## Thesaurus opvragen
 
