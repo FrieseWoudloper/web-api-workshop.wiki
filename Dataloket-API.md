@@ -194,4 +194,9 @@ Header parameters:
 ```
 :arrow_forward: Vraag de items op die jij hebt aangemaakt in de testomgeving van het Dataloket.
 
+:arrow_forward: Noteer de document ID's van de items.
+
 ## Item verwijderen
+
+We gaan nu de items die we eerder in deze oefening hebben aangemaakt weer verwijderen.
+
