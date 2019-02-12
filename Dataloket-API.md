@@ -172,7 +172,7 @@ Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of g
 
 :arrow_forward: Maak met een request een item aan in de testomgeving van het Dataloket. Voeg alléén metadata toe, geen bestand.
 
-:arrow_forward: Maak een testbestand aan, bijvoorbeeld test.csv. Pas het vorige request aan, zodat óók het testbestand geupload wordt. Pas eventueel ook de andere parameterwaarden aan.
+:arrow_forward: Maak een testbestand aan, bijvoorbeeld test.csv. Pas het vorige request aan, zodat óók het testbestand geupload wordt. Wijzig eventueel ook de andere parameterwaarden, bijvoorbeeld de titel en tags.
 
 ## Items van gebruiker opvragen
 
