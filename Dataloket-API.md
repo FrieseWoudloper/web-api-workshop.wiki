@@ -240,4 +240,6 @@ Header parameters:
 Wie maakt er nou gebruik van de Dataloket API?    
 De eerste toepassing ligt voor de hand: dat is het Dataloket zelf. Zoals we hebben kunnen zien in _Chrome DevTools_ vuurt het Dataloket aan de lopende band requests af op de Dataloket API.
 
-Maar je kunt ook denken aan andere toepassingen, bijvoorbeeld voor bulk uploads van (metadata van) datasets naar het Dataloket. Daarvoor zijn al voorbeeldscripts beschikbaar in JavaScript en voor [FME Desktop](https://github.com/ProvZH/ddd-energie/blob/master/Hoogspanningsnet/hoogspanningsnet.com2dataloket.fmw).
+Maar je kunt ook denken aan andere toepassingen, bijvoorbeeld voor bulk uploads van (metadata van) datasets naar het Dataloket. Daarvoor zijn al voorbeeldscripts beschikbaar in JavaScript en [FME Desktop](https://github.com/ProvZH/ddd-energie/blob/master/Hoogspanningsnet/hoogspanningsnet.com2dataloket.fmw).
+
+Het endpoint voor het opvragen van de thesaurus is ook geschikt voor hergebruik. Om de vindbaarheid van gegevens en informatie te verbeteren, is het belangrijk om overal _dezelfde_ thesaurus te gebruiken. De Dataloket API kan dit een stuk makkelijker maken.
