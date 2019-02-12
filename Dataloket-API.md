@@ -141,12 +141,6 @@ Header parameters:
 ```
 :arrow_forward: Vraag de thema's op met een request in Postman.
 
-## Items opvragen
-
-## Eén specifiek item opvragen
-
-## Bestand downloaden
-
 ## Item uploaden (alleen metadata)
 
 ## Item uploaden inclusief bestand
