@@ -48,8 +48,7 @@ Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvaria
 
 1. Klik op de knop _Environment quick look_. Dat is de knop met als pictogram een oog.
 
-1. Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrome DevTools_.    
-Let op: de token begint altijd met `Bearer `.
+1. Klik op _Edit_ en maak de parameter `token` aan met de waarde die je in een vorige stap gekopieerd hebt uit _Chrome DevTools_. Let op: de token begint altijd met `Bearer `.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-06.png)
 
