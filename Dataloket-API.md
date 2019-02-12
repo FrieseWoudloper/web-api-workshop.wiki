@@ -52,6 +52,12 @@ Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvaria
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/dataloket-06.png)
 
+## HTTP GET of POST methode
+
+In deze workshop doen we HTTP requests. Tot nu toe hebben we alleen maar gegevens opgevraagd. We gebruikten steeds de HTTP GET methode. 
+
+Maar in dit deel van de workshop gaan we ook gegevens toevoegen, bewerken en verwijderen. Hiervoor moeten we de HTTP POST methode gebruiken.
+
 ## Productie- en testomgeving
 
 De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
