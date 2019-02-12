@@ -172,7 +172,7 @@ Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of g
 
 :arrow_forward: Maak met een request een item aan in de testomgeving van het Dataloket. Voeg alléén metadata toe, geen bestand.
 
-:arrow_forward: Maak een testbestand aan, bijvoorbeeld test.csv. Pas het vorige request aan, zodat óók het testbestand geupload wordt. Wijzig eventueel ook de andere parameterwaarden, bijvoorbeeld de titel en tags.
+:arrow_forward: Maak een testbestand aan, bijvoorbeeld test.csv. Pas het vorige request aan, zodat óók het testbestand geupload wordt. Wijzig eventueel ook andere parameterwaarden, bijvoorbeeld de titel en tags.
 
 Als de reponse body leeg is en we HTTP status code 200 terugkrijgen, weten we dat het request succesvol was.
 
