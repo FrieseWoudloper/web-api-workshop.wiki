@@ -12,7 +12,7 @@ Voor een request is een autorisatietoken nodig. Een autorisatietoken is persoons
 Hoe krijg je een autorisatietoken? De procedure is voorlopig nog als volgt:
 
 1. Ga in de browser naar https://dataloket.zuid-holland.nl.     
-Meld je indien nodig aan met je netwerkaccount en wachtwoord.
+Dit lukt alleen als je bent ingelogd op het netwerk van de provincie!
 
 1. Druk op `F12`. _Chrome DevTools_ wordt nu geopend. 
 
