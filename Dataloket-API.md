@@ -76,6 +76,11 @@ De path parameters en body variëren per request, maar alle requests hebben deze
 
 Ons eerste request is een zoekopdracht naar het trefwoord _energie_.
 
+HTTP methode:
+```
+    GET
+```
+
 Endpoint:    
 ```
     {{URL Dataloket API}}/search
@@ -100,6 +105,11 @@ Header parameters:
 
 Laten we nu de thesaurus opvragen. De thesaurus bevat alle geldige waarden waarmee we een item in het Dataloket kunnen _taggen_.
 
+HTTP methode:
+```
+    GET
+```
+
 Endpoint:    
 ```
     {{URL Dataloket API}}/thesaurus
@@ -114,6 +124,11 @@ Header parameters:
 ## Thema's opvragen
 
 Ieder item in het Dataloket is gekoppeld aan één of meerdere thema's. De thema's waaruit we kunnen kiezen, zijn ook op te vragen via de API.
+
+HTTP methode:
+```
+    GET
+```
 
 Endpoint:    
 ```
