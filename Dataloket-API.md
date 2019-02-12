@@ -58,7 +58,7 @@ De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. De URL van
     
 We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving.    
 
-De _base_ URL is voor al onze requests hetzelfde, daarom slaan we deze waarde ook op in een omgevingsvariabele in Postman. In `{{URL_Dataloket_API}}` om precies te zijn. 
+De _base_ URL is voor al onze requests hetzelfde, daarom slaan we deze waarde ook op in een omgevingsvariabele in Postman. De omgevingsvariabele heet `URL_Dataloket_API`. 
 
 ## Parameters
 
