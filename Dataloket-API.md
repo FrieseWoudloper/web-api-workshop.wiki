@@ -170,6 +170,10 @@ Body parameters:
 ```
 Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. In het laatste geval blijft `document` leeg.
 
+:arrow_forward: Maak met een request een item aan in de testomgeving van het Dataloket. Voeg alléén metadata toe, geen bestand.
+
+:arrow_forward: Maak een testbestand aan, bijvoorbeeld test.csv. Pas het vorige request aan, zodat óók het testbestand geupload wordt. Pas eventueel ook de andere parameterwaarden aan.
+
 ## Items van gebruiker opvragen
 
 HTTP methode:
