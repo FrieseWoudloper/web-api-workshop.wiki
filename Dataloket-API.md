@@ -158,7 +158,7 @@ HTTP methode:
 
 Endpoint:    
 ```
-    {{URL Dataloket API}}/upload
+    {{URL Dataloket API}}/documents/upload
 ```
 
 Header parameters:
