@@ -22,7 +22,7 @@ Meld je indien nodig aan met je netwerkaccount en wachtwoord.
 
 1. Ververs de pagina door op `F5` te klikken.
 
-1. Selecteer _aggregation_ in de lijst met requests.
+1. Selecteer _aggregation_ of een ander request in de lijst.
 
 1. Selecteer de _Headers_ tab.
 
