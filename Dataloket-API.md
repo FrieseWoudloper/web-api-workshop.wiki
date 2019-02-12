@@ -100,6 +100,8 @@ Header parameters:
 
 :arrow_forward: Voer bovenstaand request uit in Postman.
 
+:arrow_forward: Hoeveel resultaten vind je als je zoekt op _energie_?
+
 ## Thesaurus opvragen
 
 Laten we nu de thesaurus opvragen. De thesaurus bevat alle geldige waarden waarmee we een item in het Dataloket kunnen _taggen_.
