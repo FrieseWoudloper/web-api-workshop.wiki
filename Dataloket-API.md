@@ -174,7 +174,7 @@ Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of g
 
 :arrow_forward: Maak een testbestand aan, bijvoorbeeld test.csv. Pas het vorige request aan, zodat óók het testbestand geupload wordt. Wijzig eventueel ook de andere parameterwaarden, bijvoorbeeld de titel en tags.
 
-:arrow_forward: Verifieer in de [testomgeving van het Dataloket](https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net) of het gelukt is om de items aan te maken.
+:arrow_forward: Verifieer in de [testomgeving van het Dataloket](https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/data) of het gelukt is om de items aan te maken.
 
 ## Items van gebruiker opvragen
 
