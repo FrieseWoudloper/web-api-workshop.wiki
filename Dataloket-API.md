@@ -167,9 +167,9 @@ Body parameters:
     sourceTags:            <tags uit de thesaurus gescheiden door een komma>
     themes:                <thema's gescheiden door een komma>
     contactPerson:         <geef hier de naam van een contactpersoon>
-    bestand:               <leeg of het bestand dat geupload moet worden>
+    file:                  <leeg of het bestand dat geupload moet worden>
 ```
-Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. We kunnen ook volstaan met het uploaden van alleen de metadata. In dat geval blijft `bestand` leeg.
+Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of géén bestand te uploaden. In het laatste geval blijft `file` leeg.
 
 ## Items van gebruiker opvragen
 
