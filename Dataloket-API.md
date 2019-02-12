@@ -4,7 +4,7 @@ Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren.
 
 <u>Voor dit deel van de workshop heb je de Postman app of Postman Chrome extensie nodig!</u>
 
-Zorg er voor dat je de Postman collectie met alle requests hebt geladen.
+Zorg er voor dat je de Postman collectie met alle requests geïmporteerd hebt.
 
 ## Token
 Voor een request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en maar korte tijd geldig. 
