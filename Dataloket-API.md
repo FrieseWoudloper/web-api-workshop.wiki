@@ -173,4 +173,25 @@ Als we een item aanmaken in het Dataloket, kunnen we er voor kiezen om wél of g
 
 ## Items van gebruiker opvragen
 
+HTTP methode:
+```
+    GET
+```
+
+Endpoint:    
+```
+    {{URL Dataloket API}}/documents/user
+```
+
+Query parameters:
+```
+   offset:                 1
+```
+
+Header parameters:
+```
+   Authorization:          {{token}}
+```
+:arrow_forward: Vraag de items op die jij hebt aangemaakt in de testomgeving van het Dataloket.
+
 ## Item verwijderen
