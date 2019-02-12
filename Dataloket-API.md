@@ -68,7 +68,7 @@ De _base_ URL is voor al onze requests hetzelfde, daarom slaan we deze waarde oo
 
 ## Parameters
 
-Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path parameters, header parameters en een body.     
+Requests aan de Dataloket API hebben niet alleen query parameters, maar ook path, header en body parameters.     
 
 De path parameters en body variëren per request, maar alle requests hebben dezelfde header parameter: `Authorization={{token}}`. Postman vult voor `{{token}}` automatisch de waarde van de omgevingsvariabele `token` in.
 
@@ -150,6 +150,33 @@ Header parameters:
 ## Item uploaden (alleen metadata)
 
 ## Item uploaden inclusief bestand
+
+HTTP methode:
+```
+    POST
+```
+
+Endpoint:    
+```
+    {{URL Dataloket API}}/upload
+```
+
+Header parameters:
+```
+   Authorization:          {{token}}
+```
+
+Body parameters:
+```
+    access:                <mogelijke waarden: Openbaar / ????>
+    title:                 <vul hier een titel in>
+    description:           <geef hier een omschrijving van het item>
+    contentTypeName:       <mogelijke waarden: Dataset / >
+    sourceTags:            <tags uit de thesaurus gescheiden door een komma>
+    themes:                <thema's gescheiden door een komma>
+    contactPerson:         <geef hier de naam van een contactpersoon>
+    bestand:               <het bestand dat geüpload moet worden>
+```
 
 ## Items van gebruiker opvragen
 
