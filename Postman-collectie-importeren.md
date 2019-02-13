@@ -4,7 +4,7 @@ Een Postman collectie is een verzameling requests. Voor deze workshop hebben we 
 
 Importeer de collectie snel en eenvoudig door te klikken op onderstaande knop:
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/72b27942624d611382e9#?env%5BWeb%20API%20workshop%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoidG9rZW4iLCJ2YWx1ZSI6IiIsInR5cGUiOiJ0ZXh0In0seyJlbmFibGVkIjp0cnVlLCJrZXkiOiJVUkwgRGF0YWxva2V0IEFQSSIsInZhbHVlIjoiaHR0cHM6Ly94ZTVmOTViODI5ODlhNGI1NDlhYmMxNmEtc3RhZ2luZy5henVyZXdlYnNpdGVzLm5ldC9hcGkiLCJ0eXBlIjoidGV4dCJ9LHsiZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY29udGVudFVJRCIsInZhbHVlIjoiIiwidHlwZSI6InRleHQifV0=)
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/72b27942624d611382e9#?env%5BWeb%20API%20workshop%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoidG9rZW4iLCJ2YWx1ZSI6IiJ9LHsiZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY29udGVudFVJRCIsInZhbHVlIjoiIn0seyJrZXkiOiJVUkwgRGF0YWxva2V0IEFQSSIsInZhbHVlIjoiaHR0cHM6Ly94ZTVmOTViODI5ODlhNGI1NDlhYmMxNmEtc3RhZ2luZy5henVyZXdlYnNpdGVzLm5ldC9hcGkiLCJkZXNjcmlwdGlvbiI6IiIsInR5cGUiOiJ0ZXh0IiwiZW5hYmxlZCI6dHJ1ZX1d)
 
 # Collectie importeren in Postman Chrome extensie
 Browse in Chrome naar `chrome://apps` en open de Postman Chrome extensie.    
