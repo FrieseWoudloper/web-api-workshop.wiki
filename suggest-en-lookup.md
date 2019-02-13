@@ -69,7 +69,7 @@ Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup
 * [Ruimtelijkeplannen.nl](https://www.ruimtelijkeplannen.nl/viewer)
 * [Kadaster Webwinkel](https://www.kadaster.nl/winkel)
 * [Bodeminformatiesysteem Squit iBIS](https://roxit.nl/producten/squit-ibis) van Roxit
-* [Angular implementatie van LocatieServer](https://github.com/geogap/angular-locatieserver-geocoder) beschikbaar gesteld door Geogap
+* [Angular implementatie van LocatieServer](https://github.com/geogap/angular-locatieserver-geocoder) beschikbaar gesteld door Geogap en onder andere gebruikt in de [Ondergrondviewer](https://ondergrondviewer.nl/)
 * [nlgeocoder package voor R](https://cran.r-project.org/web/packages/nlgeocoder/index.html)
 
 De workshop repository bevat voorbeeldcode van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.   
