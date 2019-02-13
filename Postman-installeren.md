@@ -45,3 +45,5 @@ Negeer de melding _The Chrome app is being depricated_ door op het kruisje recht
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/postman-11.png) 
 
 >Wil je de Postman extensie opnieuw openen nadat je de Chrome hebt afgesloten, open dan de browser opnieuw en ga naar `chrome://apps/`.
+
+:arrow_right: Ga door naar [[Postman collectie importeren]].
