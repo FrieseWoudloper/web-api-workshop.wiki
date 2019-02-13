@@ -62,7 +62,7 @@ De lookup service geeft ons alle informatie terug die we nodig hebben!
 
 # Toepassingen van de suggest en lookup service
 
-Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup service:
+Er zijn veel voorbeelden van websites en software die gebruik maken van de suggest en lookup service:
 
 * [PDOK viewer](https://www.pdok.nl/viewer/)
 * [BAG viewer](https://bagviewer.kadaster.nl/lvbag/bag-viewer)
