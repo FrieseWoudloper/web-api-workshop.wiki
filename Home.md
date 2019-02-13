@@ -36,7 +36,6 @@ Achtergrondinformatie of tips worden in het grijs weergegeven:
 > Dit is achtergrond informatie
 > of
 > wat extra uitleg
-> Lees ons dus goed! 
 
 ## Voorbereiding
 
