@@ -5,7 +5,7 @@ Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren.
 <u>Voor dit deel van de workshop heb je het volgende nodig:</u>
 * de Postman app of Postman Chrome extensie,
 * een gebruikersnaam en wachtwoord voor het netwerk van de provincie Zuid-Holland,
-* een netwerkverbinding of verbinding met het publieke WiFi-netwerk van Zuid-Holland.
+* verbinding met het bekabelde of publieke WiFi netwerk van Zuid-Holland.
 
 Zorg er voor dat je de Postman collectie met alle requests geïmporteerd hebt.
 
