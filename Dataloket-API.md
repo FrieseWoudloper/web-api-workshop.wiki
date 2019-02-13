@@ -235,6 +235,10 @@ Header parameters:
    Authorization:      {{token}}
 ```
 
+:arrow_forward: Maak twee requests en verwijder de items die je in het vorige deel van de oefening hebt aangemaakt.
+
+:arrow_forward: Controleer of het gelukt is met een request of door het Dataloket in de testomgeving te raadplegen.
+
 ## Toepassingen van de Dataloket API
 
 Wie maakt er nou gebruik van de Dataloket API?  
