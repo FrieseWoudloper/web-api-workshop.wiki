@@ -7,7 +7,7 @@ Het Dataloket heeft een API waarmee we gegevens kunnen opvragen én beheren.
 * een gebruikersnaam en wachtwoord voor het netwerk van de provincie Zuid-Holland,
 * verbinding met het bekabelde of publieke WiFi netwerk van Zuid-Holland.
 
-Zorg er voor dat je de Postman collectie met alle requests geïmporteerd hebt.
+<u>Zorg er voor dat je de Postman collectie met alle requests geïmporteerd hebt.</u>
 
 ## Token
 Voor een request is een autorisatietoken nodig. Een autorisatietoken is persoonsgebonden en maar korte tijd geldig. 
