@@ -68,6 +68,7 @@ Er zijn veel voorbeelden van websites die gebruik maken van de suggest en lookup
 * [BAG viewer](https://bagviewer.kadaster.nl/lvbag/bag-viewer)
 * [Ruimtelijkeplannen.nl](https://www.ruimtelijkeplannen.nl/viewer)
 * [Kadaster Webwinkel](https://www.kadaster.nl/winkel)
+* [Staatsbosbeheer op de kaart](https://kaart.staatsbosbeheer.nl/#/52.16/5.39/3)
 * [InfraCAD plugin voor AutoCAD](https://www.cadaccent.nl/infracad) van CADAccent
 * [Bodeminformatiesysteem Squit iBIS](https://roxit.nl/producten/squit-ibis) van Roxit
 * [Angular implementatie van LocatieServer](https://github.com/geogap/angular-locatieserver-geocoder) beschikbaar gesteld door Geogap en onder andere gebruikt in de [Ondergrondviewer](https://ondergrondviewer.nl/)
