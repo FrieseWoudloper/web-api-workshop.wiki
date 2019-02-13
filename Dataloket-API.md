@@ -59,13 +59,13 @@ Omdat het token steeds wijzigt, slaan we het in Postman op in een omgevingsvaria
 
 In deze workshop doen we HTTP requests. Tot nu toe hebben we alleen maar gegevens opgevraagd. We gebruikten steeds de HTTP GET methode. 
 
-Maar in dit deel van de workshop gaan we ook gegevens toevoegen, bewerken en verwijderen. Hiervoor moeten we de HTTP POST of DELETE methode gebruiken.
+Maar in dit deel van de workshop gaan we ook gegevens toevoegen en verwijderen. Hiervoor moeten we de HTTP POST of DELETE methode gebruiken.
 
 ## Productie- of testomgeving?
 
 De URL van de Dataloket API is https://dataloket.zuid-holland.nl/api. De URL van de testomgeving is https://xe5f95b82989a4b549abc16a-staging.azurewebsites.net/api.
     
-We gaan in deze oefening items aanmaken, bewerken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving.    
+We gaan in deze oefening items aanmaken en verwijderen. Het is geen goed idee om te experimenteren in de productieomgeving. Daarom gebruiken we in de workshop de testomgeving.    
 
 De _base_ URL is voor al onze requests hetzelfde, daarom slaan we deze waarde ook op in een omgevingsvariabele in Postman. De omgevingsvariabele heet `URL_Dataloket_API`. 
 
