@@ -2,11 +2,12 @@
 
 ## Korte opzet van de workshop
 
-In deze workshop gaan we oefenen met twee web API's: 
+In deze workshop gaan we oefenen met de volgende API's: 
 * de ArcGIS REST API,
-* PDOK LocatieServer.
+* PDOK LocatieServer,
+* Dataloket API.
 
-Deze API's worden binnen de provincie Zuid-Holland gebruikt voor het opvragen, analyseren en presenteren van geografische informatie. 
+Deze API's worden binnen de provincie Zuid-Holland gebruikt voor het opvragen, analyseren en presenteren van informatie. 
 
 We beginnen met wat eenvoudige bevragingen en maken het stap-voor-stap een beetje ingewikkelder. 
 
