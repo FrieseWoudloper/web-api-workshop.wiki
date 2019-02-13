@@ -71,8 +71,8 @@ Er zijn veel voorbeelden van websites en software die gebruik maken van de sugge
 * [Staatsbosbeheer op de kaart](https://kaart.staatsbosbeheer.nl/#/52.16/5.39/3)
 * [InfraCAD plugin voor AutoCAD](https://www.cadaccent.nl/infracad) van CADAccent
 * [Bodeminformatiesysteem Squit iBIS](https://roxit.nl/producten/squit-ibis) van Roxit
-* [GeoWeb][https://geoweb.software/] van Sweco
-* [Plugin voor het _Find_ menu in ArcGIS Deskop] van Sweco
+* [GeoWeb](https://geoweb.software/) van Sweco
+* Plugin voor het _Find_ menu in ArcGIS Deskop van Sweco
 * [Angular implementatie van LocatieServer](https://github.com/geogap/angular-locatieserver-geocoder) beschikbaar gesteld onder een open source licentie door Geogap en onder andere gebruikt in de [Ondergrondviewer](https://ondergrondviewer.nl/)
 * [nlgeocoder package voor R](https://cran.r-project.org/web/packages/nlgeocoder/index.html)
 
