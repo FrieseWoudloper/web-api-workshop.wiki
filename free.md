@@ -240,7 +240,7 @@ _Het Binnenhof, circa 1600, door Lodovico Guicciardini._
 
 Voorbeelden van het gebruik van de free service van LocatieServer:
 * [PDOK BAG Geocoder plugin](http://plugins.qgis.org/plugins/pdokbaggeocoder/) voor QGIS
-* Geocoder in de [PDOK services plugin](https://plugins.qgis.org/plugins/pdokservicesplugin/) voor QGIS
+* [PDOK services plugin](https://plugins.qgis.org/plugins/pdokservicesplugin/) voor QGIS
 * [PDOKLocatieServer template](https://hub.safe.com/templates/pdoklocatiserver) voor FME Desktop van [Itay Bar-on](https://www.linkedin.com/in/etlsolution/)
 * [Excel-bestand voor geocoderen](https://www.pleio.nl/file/download/57897511) van [Jeroen Baltussen](https://www.linkedin.com/in/jeroenbaltussen/)
 * [Excel E-Maps PDOK](https://www.element.nl/2017/08/17/pdok-kaart-excel-e-maps/)
