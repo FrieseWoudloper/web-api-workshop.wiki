@@ -244,7 +244,7 @@ Voorbeelden van het gebruik van de free service van LocatieServer:
 * [PDOKLocatieServer template voor FME Desktop](https://hub.safe.com/templates/pdoklocatiserver) van [Itay Bar-on](https://www.linkedin.com/in/etlsolution/)
 * [Excel-bestand voor geocoderen](https://www.pleio.nl/file/download/57897511) van [Jeroen Baltussen](https://www.linkedin.com/in/jeroenbaltussen/)
 * [Excel E-Maps PDOK](https://www.element.nl/2017/08/17/pdok-kaart-excel-e-maps/)
-* [nlgeocoder package voor R](https://cran.r-project.org/web/packages/nlgeocoder/index.html)
+* [nlgeocoder package](https://cran.r-project.org/web/packages/nlgeocoder/index.html) voor R
 
 
 :arrow_right: Ga door naar het deel over de [[suggest en lookup]] services van LocatieServer.
