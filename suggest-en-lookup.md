@@ -74,7 +74,7 @@ Er zijn veel voorbeelden van websites en software die gebruik maken van de sugge
 * [GeoWeb](https://geoweb.software/) van Sweco
 * Plugin voor het _Find_ menu in ArcGIS Deskop van Sweco
 * [Angular implementatie van LocatieServer](https://github.com/geogap/angular-locatieserver-geocoder) beschikbaar gesteld onder een open source licentie door Geogap en onder andere gebruikt in de [Ondergrondviewer](https://ondergrondviewer.nl/)
-* [nlgeocoder package voor R](https://cran.r-project.org/web/packages/nlgeocoder/index.html)
+* [nlgeocoder package](https://cran.r-project.org/web/packages/nlgeocoder/index.html) voor R
 
 De workshop repository bevat voorbeeldcode van [Niene Boeijen](http://www.github.com/nieneb) voor het interactief zoeken op woonplaats met de suggest en lookup service.   
   
