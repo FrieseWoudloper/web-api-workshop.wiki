@@ -39,7 +39,7 @@ Achtergrondinformatie of tips worden in het grijs weergegeven:
 > wat extra uitleg
 
 ## Voorbereiding
-
+Je kunt eventueel eerst [Postman installeren] en de [Postman collectie importeren].
 
 ## Klaar? 
 
