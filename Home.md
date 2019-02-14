@@ -15,7 +15,7 @@ We beginnen met wat eenvoudige bevragingen en maken het stap-voor-stap een beetj
 
 Een computer met:
 
-* een web browser, bijvoorbeeld Chrome,
+* een web browser, liefst Chrome,
 * verbinding met het internet.
 
 Als je wat meer wilt experimenteren en ook de wat moeilijkere oefeningen wilt doen:
