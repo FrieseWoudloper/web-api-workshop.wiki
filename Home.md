@@ -21,7 +21,8 @@ Een computer met:
 Als je wat meer wilt experimenteren en ook de wat moeilijkere oefeningen wilt doen:
 
 * de Postman app of Chrome extensie,
-* een gebruikersnaam en wachtwoord om in te loggen op het netwerk van de provincie Zuid-Holland.
+* een gebruikersnaam en wachtwoord om in te loggen op het netwerk van de provincie Zuid-Holland,
+* verbinding met het bekabelde of wifi netwerk van Zuid-Holland.
 
 ## Hoe werkt deze workshop?
 
