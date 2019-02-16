@@ -40,8 +40,8 @@ Achtergrondinformatie of tips worden in het grijs weergegeven:
 
 ## Voorbereiding
 
-Je kunt eventueel eerst [[Postman installeren]] en de [[Postman collectie importeren]].
+Je kunt eerst [[Postman installeren]] en de [[Postman collectie importeren]].
 
 ## Klaar? 
 
-:arrow_right: Of begin meteen met het eerste onderdeel van de workshop: **[[ArcGIS REST API]]**
+:arrow_right: Ga naar het eerste deel van de workshop: **[[ArcGIS REST API]]**
