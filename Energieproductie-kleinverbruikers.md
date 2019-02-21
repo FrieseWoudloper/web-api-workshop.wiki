@@ -47,7 +47,7 @@ Query parameters:
 ```
 	
 Het request wordt dan:    
-https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&f=geojson
+https://geoservices.zuid-holland.nl/arcgis/rest/services/Ruimte/Zonnewijzer/FeatureServer/3/query?where=1=1&outFields=*&f=geojson
 
 :arrow_forward: Vraag alle gegevens van de energieproductie door kleinverbruikers op.    
 
