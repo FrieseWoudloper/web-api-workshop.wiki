@@ -21,5 +21,5 @@ request <- build_url(url)
 data <- st_read(request)
 qtm(data)
 ```
-
+Een uitgebreide beschrijving van hoe je de ArcGIS REST API gebruikt in R vind je in hoofdstuk 5 van [Spatial Analysis in R with Open Geodata](https://github.com/TWIAV/Spatial_Analysis_in_R_with_Open_Geodata)
 
