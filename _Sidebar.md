@@ -12,6 +12,7 @@
     * [[Zonnewijzer]]
     * [[Energieproductie kleinverbruikers]]
     * [[Grote daken]]
+    * [[ArcGIS REST API in R]]
 
 1. [[PDOK LocatieServer]]
     * [[free]] 
