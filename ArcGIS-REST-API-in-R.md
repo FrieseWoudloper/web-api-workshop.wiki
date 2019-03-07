@@ -1,4 +1,4 @@
-Met de ArcGIS REST API is het ook heel eenvoudig om gegevens in te lezen in R voor verdere analyse en visualisatie.
+Met de ArcGIS REST API is het eenvoudig om gegevens in te lezen in R voor verdere analyse en visualisatie.
 De gegevens over grote daken in de Zonnewijzer service lees je bijvoorbeeld op de volgende manier in:
 
 ```
