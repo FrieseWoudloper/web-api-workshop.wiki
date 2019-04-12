@@ -184,7 +184,7 @@ Er is dus géén Sint Jansstraat in Zuid-Holland.
 
 :arrow_forward: Probeer zelf uit te zoeken hoe vaak de woonplaatsnaam _Winsum_ voorkomt in Nederland.     
 :arrow_forward: In welke provincie(s) ligt Winsum?     
-:arrow_forward: Maak een request om alle gemeenten in de provincie Gelderland op te vragen. Handig als keuzelijst voor het invoeren van gemeentenaam in een formulier!
+:arrow_forward: Maak een request om alle gemeenten in de provincie Gelderland op te vragen.
 
 ## Zoeken met behulp van synoniemen
 
